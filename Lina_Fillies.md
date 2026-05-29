@@ -44,7 +44,7 @@ Durch ihre jahrzehntelange Führungsposition in der Bauwirtschaft erlangte Lina 
 
 ### 📑 Primärbeleg (Nachlassgericht):
 * **Quelle:** *Amtsgericht Detmold, Nachlassabteilung*, Testamentseröffnungsakte Lina Fillies mitsamt den historischen Grundbuchberichtigungsakten des *Amtsgerichts Lage für die Gemarkung Pottenhausen*.
-* **Faktum:** Rechtlicher Nachweis der exklusiven Erbeinsetzung von Christian und Hans-Michael Fillies und des bewussten wertmäßigen Ausgleichs für Dorothee Fillies zur Verhinderung einer Zersplitterung des Waldgrundstücks.
+* **Faktum:** Rechtlicher Nachweis der exklusiven Erbeinsetzung von Christian und Hans-Michael Fillies zur Verhinderung einer Zersplitterung des Grundstücks.
 
 ---
 
