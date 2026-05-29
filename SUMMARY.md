@@ -16,6 +16,7 @@
 * [Heinrich Adolf Fillies](Heinrich_Adolf_Fillies)
 * [Ernst-August Fillies](Ernst_August_Fillies)
 * [Lina Fillies](Lina_Fillies)
+* [Ernst Christoph Obermeier](Ernst_Christoph_Obermeier.md)
 
 
 * [Kritischer Apparat (Quellen)](Quellen_und_Archive)
