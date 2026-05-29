@@ -17,7 +17,7 @@ Diese Seite dokumentiert das Schicksal des Stammhofes Hörste Nr. 53 und das Leb
 ### Das Erbe: Das Heide-Refugium in Pottenhausen
 * **Das Grundstück:** Im Zuge ihrer jahrzehntelangen Tätigkeit für die Nebelung GmbH erwarb Lina Fillies Zugriff auf strategische Grundstücksreserven des Bauunternehmens im Umland. Sie trennte ein waldnahes Areal auf der **Pottenhauser Heide** (eine ehemalige Lehm- und Lagerstätte des Baugeschäfts) heraus und errichtete dort das Anwesen **Pottenhauser Heide 23** mitsamt einer eigenen Tannenschonung.
 * **Der Schutzraum:** Dieses Grundstück diente Ernst-Otto Fillies als wichtiges ländliches Refugium. 
-* **Das Testament:** Lina Fillies sicherte diese wertvolle Liegenschaft testamentarisch ab. Sie überging die gesetzliche Erbfolge und setzte **ausschließlich die beiden Söhne von Ernst-Otto** (die beiden Brüder der heutigen Inhaber-Generation) als gleichberechtigte Erben für die *Pottenhauser Heide 23* ein. Die Schwester Dorothee war von diesem spezifischen Lipperland-Besitz rechtlich ausgeschlossen, wurde jedoch im städtischen Gesamtnachlass wertmäßig vollständig ausgeglichen.
+* **Das Testament:** Lina Fillies sicherte diese wertvolle Liegenschaft testamentarisch ab. Sie überging die gesetzliche Erbfolge und setzte **ausschließlich die beiden Söhne von Ernst-Otto** (die beiden Brüder der heutigen Inhaber-Generation) als gleichberechtigte Erben für die *Pottenhauser Heide 23* ein. Die Schwester Dorothee war von diesem spezifischen Lipperland-Besitz rechtlich ausgeschlossen.
 
 ## 🗺️ Interne Querverweise
 * Zur väterlichen Hauptlinie: [Linie Fillies](Linie_Fillies)
