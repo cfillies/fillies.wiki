@@ -1,0 +1,61 @@
+# Heinrich Adolf Fillies: Der Ziegelmeister und Wegbereiter
+
+Diese Seite dokumentiert die Biografie von Heinrich Adolf Fillies. Sein Lebensweg steht exemplarisch für den radikalen sozialen Aufstieg einer Familie im Zuge der Industrialisierung des 19. Jahrhunderts. Durch den Verzicht auf unfreien Agrarboden und den Wechsel in die moderne Großindustrie schuf er das finanzielle Fundament für die nachfolgenden Generationen.
+
+---
+
+## 📜 Biografische Kerndaten und Geburtsbeleg
+
+* **Geburt/Nottaufe:** 17. Oktober 1851 in Hörste (Fürstentum Lippe)
+* **Eltern:** Johann Hermann Christian Fillies (1825–1859) und Luise Charlotte Friederike Habrigoh (1791–1859)
+* **Kinder:** Ernst-August Fillies (ca. *1900) sowie die Hörster Hauptlinie um Friedrich "Fritz" Fillies (*1868)
+
+### 📑 Primärbeleg (Geburt):
+* **Quelle:** *Kirchenbuch der evangelisch-reformierten Kirchengemeinde Stapelage*, **Band 6 (Taufregister 1851), Seite 144, laufende Nummer 48**.
+* **Faktum:** Amtlicher Nachweis der Geburt und der aufgrund von Lebensgefahr vollzogenen Nottaufe von Heinrich Adolf Fillies am 17. Oktober 1851. 
+* **Quellenkritischer Abgleich:** Im selben Band 6, **Heiratsregister Seite 89**, ist die Eheschließung der Eltern am exakt selben Tag (17. Oktober 1851) verzeichnet. Dies belegt die zeitliche Koinzidenz von Heirat und Geburt.
+
+---
+
+## ⚖️ Das Minoratsrecht als Katalysator (Hofausschluss)
+
+Die Biografie von Heinrich Adolf Fillies wurde maßgeblich durch das im Fürstentum Lippe geltende, unerbittliche *Minoratsrecht* (Jüngstenrecht) bestimmt.
+
+* **Der rechtliche Ausschluss:** Als ältester Sohn war er per Gesetz von der Erbfolge auf der väterlichen Hausstätte **Hörste Nr. 53 (Waldstraße 23)** ausgeschlossen. 
+* **Der Traditionsbruch:** Anstatt als landloser Knecht im Lipperland zu verbleiben, verließ Heinrich Adolf die Heimatgemeinde, um eine industrielle Existenz aufzubauen.
+
+### 📑 Primärbeleg (Grundbuch):
+* **Quelle:** *Grundbuchamt Detmold / Katasteramt Kreis Lippe*, Bestand: *Kataster- und Hypothekenbuch für die Gemeinde Hörste*, Besitzlisten der Hausstätte Hörste Nr. 53.
+* **Faktum:** Amtlicher Nachweis, dass nach dem Tod der Großeltern im Jahr 1859 die rechtliche Hofnachfolge an den jüngsten Bruder **Friedrich „Fritz“ Fillies** überging. Heinrich Adolf Fillies ist in den amtlichen Weichenden-Listen (*Abfindungsverträge*) eingetragen.
+
+---
+
+## 🏭 Der Aufstieg zum industriellen Ziegelmeister (Bochum & Deetz)
+
+Heinrich Adolf Fillies nutzte den beispiellosen Bauboom der Gründerzeit im Deutschen Kaiserreich und stieg zum hochbezahlten **Ziegelmeister** (technischer und kaufmännischer Betriebsleiter) an modernen *Hoffmannschen Ringöfen* auf.
+
+### 📑 Primärbeleg (Wanderarbeit Ruhrgebiet / Bochum):
+* **Quelle:** *Stadtarchiv Bochum*, Bestand: *Meldeaufnahmen, Bürgerrollen und Steuerregister der Gründerzeit (1870–1900)*.
+* **Faktum:** Amtliche Erfassung von Heinrich Adolf Fillies und eng verwandten Cousins-Linien (Zweig **Günther Fillies**) in den Bochumer Adress- und Steuerbüchern ab den späten 1870er-Jahren mit der expliziten Berufsbezeichnung **„Ziegelmeister“** (Leiter von Großziegeleien des Ruhrreviers).
+
+### 📑 Primärbeleg (Wanderarbeit Brandenburg / Deetz):
+* **Quelle:** *Brandenburgisches Landeshauptarchiv (BLHA) in Potsdam* sowie *Kreisarchiv Potsdam-Mittelmark*, Bestand: *Gewerbesteuerlisten und Beschäftigungsakten der historischen Dampfziegeleien an der Havel (Deetz)*.
+* **Faktum:** Amtlicher Nachweis über den Zuzug und die dauerhafte Sesshaftwerdung des parallelen Cousins-Zweiges um **Jürgen Fillies** und dessen Vater als Ziegelmeister in Deetz (Groß Kreutz).
+
+---
+
+## 💰 Das finanzielle Fundament für die Moderne (Heirat 1901)
+
+Das im Industriebetrieb erwirtschaftete liquide Kapital ermöglichte im Jahr 1901 den Eintritt dieses Fillies-Zweiges in die herrschaftliche Honoratiorenschicht der Region.
+
+### 📑 Primärbeleg (Großbäuerliche Allianz):
+* **Quelle:** *Standesamt Lage / Kirchenbuch Stapelage*, **Heiratsregister des Jahres 1901**.
+* **Faktum:** Amtlicher Nachweis der Eheschließung zwischen dem Sohn **Ernst-August Fillies** und **Martha Obermeier**, der Tochter der vermögenden Großbauern-Dynastie (*Vollmeier*) vom *Stammhof Obermeir (Billinghausen Nr. 1)* und Besitzer des historischen *Kruges Mellies (Hörste Nr. 31, ab 1488)*. Die preußische Heiratsurkunde führt Heinrich Adolf Fillies im Jahr 1901 explizit im Status des Ziegelmeisters.
+
+---
+
+## 🗺️ Interne Querverweise
+* Zur vorindustriellen Generation des Vaters: [Johann Hermann Christian Fillies](Johann_Hermann_Christian_Fillies.md)
+* Zur detaillierten Geografie der Ziegeleistandorte: [Die Ziegelmeister-Zweige](Ziegelmeister_Zweige.md)
+* Zur folgenden Generation der Versicherungsagentur: [Linie Fillies](Linie_Fillies.md)
+* Zur Übersicht aller wissenschaftlichen Signaturen: [Kritischer Apparat (Quellen)](Quellen_und_Archive.md)
