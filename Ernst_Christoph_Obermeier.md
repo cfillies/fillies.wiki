@@ -48,9 +48,9 @@ Durch den strategischen Zusammenschluss des Vollmeier-Besitzes aus Billinghausen
 ---
 
 ## 🗺️ Interne Querverweise
-* Zur Zusammenführung des Ziegelmeistergeldes mit der Tochter Martha (1901): [Linie Fillies](Linie_Fillies.md)
-* Zur ersten Mellies-Schleife der Geschwistergeneration im Jahr 1844: [Johann Hermann Christian Fillies](Johann_Hermann_Christian_Fillies.md)
-* Zum Branderbe der Tochter Caroline Obermeir an der Waldstraße: [Lina Fillies](Lina_Fillies.md)
-* Zum künstlerischen Erbe der Tochter Wilma: [Der Zweig Wiegmann](Zweig_Wiegmann.md)
-* Zur kritischen Aufarbeitung des Baugeschäfts der Tochter Frieda: [Der Zweig Nebelung](Zweig_Nebelung.md)
-* Zur Übersicht aller wissenschaftlichen Archivsignaturen: [Kritischer Apparat (Quellen)](Quellen_und_Archive.md)
+* Zur Zusammenführung des Ziegelmeistergeldes mit der Tochter Martha (1901): [Linie Fillies](Linie_Fillies)
+* Zur ersten Mellies-Schleife der Geschwistergeneration im Jahr 1844: [Johann Hermann Christian Fillies](Johann_Hermann_Christian_Fillies)
+* Zum Branderbe der Tochter Caroline Obermeir an der Waldstraße: [Lina Fillies](Lina_Fillies)
+* Zum künstlerischen Erbe der Tochter Wilma: [Der Zweig Wiegmann](Zweig_Wiegmann)
+* Zur kritischen Aufarbeitung des Baugeschäfts der Tochter Frieda: [Der Zweig Nebelung](Zweig_Nebelung)
+* Zur Übersicht aller wissenschaftlichen Archivsignaturen: [Kritischer Apparat (Quellen)](Quellen_und_Archive)
