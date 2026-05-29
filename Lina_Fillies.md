@@ -49,7 +49,7 @@ Durch ihre jahrzehntelange Führungsposition in der Bauwirtschaft erlangte Lina 
 ---
 
 ## 🗺️ Interne Querverweise
-* Zur Brandkatastrophe des Vaters Friedrich auf dem Stammhof: [Linie Fillies](Linie_Fillies.md)
-* Zur kritischen Aufarbeitung der SS-Verstrickung von Bernhard Nebelung: [Zweig Wiegmann Nebelung](Zweig_Wiegmann_Nebelung.md)
-* Zur Übersicht aller Söhne und Neffen in der Gegenwart (Christian, Hans-Michael, Nils): [Nachfolgende Generation](Nachfolgende_Generation.md)
-* Zur Archivsignatur der alliierten Spruchkammerakten: [Kritischer Apparat (Quellen)](Quellen_und_Archive.md)
+* Zur Brandkatastrophe des Vaters Friedrich auf dem Stammhof: [Linie Fillies](Linie_Fillies)
+* Zur kritischen Aufarbeitung der SS-Verstrickung von Bernhard Nebelung: [Zweig Wiegmann Nebelung](Zweig_Wiegmann_Nebelung)
+* Zur Übersicht aller Söhne und Neffen in der Gegenwart (Christian, Hans-Michael, Nils): [Nachfolgende Generation](Nachfolgende_Generation)
+* Zur Archivsignatur der alliierten Spruchkammerakten: [Kritischer Apparat (Quellen)](Quellen_und_Archive)

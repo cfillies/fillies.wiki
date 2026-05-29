@@ -43,6 +43,6 @@ Das Ehepaar verstarb im Jahr **1859** in Hörste nur wenige Monate voneinander g
 ---
 
 ## 🗺️ Interne Querverweise
-* Zur väterlichen Stammlinie des Salbuch-Kötters von 1612: [Linie Fillies](Linie_Fillies.md)
-* Zum weichenden Sohn und dem preußischen Wendepunkt: [Johann Hermann Christian Fillies](Johann_Hermann_Christian_Fillies.md)
-* Zur späteren Zäsur des Stammhofes durch den Enkel Friedrich: [Lina Fillies Hofbrand](Lina_Fillies_Hofbrand.md)
+* Zur väterlichen Stammlinie des Salbuch-Kötters von 1612: [Linie Fillies](Linie_Fillies)
+* Zum weichenden Sohn und dem preußischen Wendepunkt: [Johann Hermann Christian Fillies](Johann_Hermann_Christian_Fillies)
+* Zur späteren Zäsur des Stammhofes durch den Enkel Friedrich: [Lina Fillies Hofbrand](Lina_Fillies_Hofbrand)

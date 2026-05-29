@@ -34,6 +34,6 @@ Für eine quellenkritische Ahnenforschung ist die präzise Einordnung des Zeitra
 ---
 
 ## 🗺️ Interne Querverweise
-* Zur Fortführung des Hauptstammes nach dem Krieg: [Joannes Henricus Fillies](Joannes_Henricus_Fillies.md)
-* Zur Übersicht aller wissenschaftlichen Signaturen: [Kritischer Apparat (Quellen)](Quellen_und_Archive.md)
-* Zum grafischen Gesamtstammbaum: [Home / Startseite](README.md)
+* Zur Fortführung des Hauptstammes nach dem Krieg: [Joannes Henricus Fillies](Joannes_Henricus_Fillies)
+* Zur Übersicht aller wissenschaftlichen Signaturen: [Kritischer Apparat (Quellen)](Quellen_und_Archive)
+* Zum grafischen Gesamtstammbaum: [Home / Startseite](README)

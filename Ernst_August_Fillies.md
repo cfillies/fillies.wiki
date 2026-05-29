@@ -54,7 +54,7 @@ Während des Zweiten Weltkriegs blieb Ernst-August Fillies von einem direkten Fr
 ---
 
 ## 🗺️ Interne Querverweise
-* Zum Vater und dessen Ziegelmeister-Aufstieg: [Heinrich Adolf Fillies](Heinrich_Adolf_Fillies.md)
-* Zur Fortführung der Agentur in Bielefeld durch Ernst-Otto: [Linie Fillies](Linie_Fillies.md)
-* Zu den berühmten Obermeier-Schwägerinnen (Wilma Wiegmann, Frieda Nebelung): [Zweig Wiegmann Nebelung](Zweig_Wiegmann_Nebelung.md)
-* Zu den mündlich überlieferten Berichten über die Gestapo-Haftzeit und das HAPAG-Dampfergemälde von Th. Becher im Heideweg 4: [Anhang: Mündliche Überlieferungen](Unbestaetigte_Ueberlieferungen.md)
+* Zum Vater und dessen Ziegelmeister-Aufstieg: [Heinrich Adolf Fillies](Heinrich_Adolf_Fillies)
+* Zur Fortführung der Agentur in Bielefeld durch Ernst-Otto: [Linie Fillies](Linie_Fillies)
+* Zu den berühmten Obermeier-Schwägerinnen (Wilma Wiegmann, Frieda Nebelung): [Zweig Wiegmann Nebelung](Zweig_Wiegmann_Nebelung)
+* Zu den mündlich überlieferten Berichten über die Gestapo-Haftzeit und das HAPAG-Dampfergemälde von Th. Becher im Heideweg 4: [Anhang: Mündliche Überlieferungen](Unbestaetigte_Ueberlieferungen)

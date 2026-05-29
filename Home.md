@@ -13,18 +13,18 @@ Willkommen im digitalen Familienarchiv. Dieses Wiki dokumentiert die historisch 
 8. [Anhang: Mündliche Überlieferungen](Unbestaetigte_Ueberlieferungen)
 9. [Der Zweig Dolleschel](Zweig_Dolleschel) – Das industrielle Erbe von Union Knopf in Bielefeld-Sennestadt, Manfred Dolleschel und die Söhne Jörg und Martin.
 10. [Die Ziegelmeister-Zweige: Fillies & Mellies](Ziegelmeister_Zweige) – Die Wanderarbeit im Ruhrgebiet (Bochum) und in Brandenburg (Deetz sowie Glindow bei Werder an der Havel).
-11. [Johann Hermann Christian Fillies: Der Wendepunkt](Johann_Hermann_Christian_Fillies.md) – Die Biografie des weichenden Erben, die preußische Heiratsachse von 1851 und die Keimzelle der Ziegelmeister-Ära.
-12. [Johann Heinrich Christoph Fillies: Der agrarische Anker](Johann_Heinrich_Christoph_Fillies.md) – Die Behauptung des Altkottens Hörste Nr. 53 durch die Napoleonischen Kriege, die Ehe mit den Schlingdahs von 1815 und das Überleben im Pauperismus.
+11. [Johann Hermann Christian Fillies: Der Wendepunkt](Johann_Hermann_Christian_Fillies) – Die Biografie des weichenden Erben, die preußische Heiratsachse von 1851 und die Keimzelle der Ziegelmeister-Ära.
+12. [Johann Heinrich Christoph Fillies: Der agrarische Anker](Johann_Heinrich_Christoph_Fillies) – Die Behauptung des Altkottens Hörste Nr. 53 durch die Napoleonischen Kriege, die Ehe mit den Schlingdahs von 1815 und das Überleben im Pauperismus.
 
-13. [Joannes Henricus Fillies: Der Urvater des Wiederaufbaus](Joannes_Henricus_Fillies.md) – Das älteste Stapelager Kirchendokument von 1704, die Konsolidierung des Kottens nach dem Dreißigjährigen Krieg und das Phänomen der Namensverfestigung.
-14. [Herman Fillius: Der urkundliche Ursprung von 1612](Herman_Fillius.md) – Das gräfliche Salbuch des Amtes Lage, der Status der persönlichen Freiheit im vorindustriellen Lippe und die methodische Dokumentenlücke des Dreißigjährigen Krieges.
-15. [Heinrich Adolf Fillies: Der Ziegelmeister](Heinrich_Adolf_Fillies.md) – Die Biografie des Urgroßvaters, der Ausbruch aus dem Minoratsrecht und der wirtschaftliche Aufstieg im Ruhrgebiet und in Brandenburg.
-17. [Ernst-August Fillies: Die kaufmännische Weichenstellung](Ernst_August_Fillies.md) – Die Heirat in die Obermeier-Dynastie (1901), die Leitung der Winterthur-Geschäftsstelle in Kassel (Heideweg 4) und die UK-Stellung im Zweiten Weltkrieg.
-18. [Lina Fillies: Die Managerin des Wiederaufbaus](Lina_Fillies.md) – Die Bewältigung des Hofbrandes von 1910, die jahrzehntelange Führung der Nebelung GmbH als Prokuristin und die testamentarische Weichenstellung für die Pottenhauser Heide 23.
+13. [Joannes Henricus Fillies: Der Urvater des Wiederaufbaus](Joannes_Henricus_Fillies) – Das älteste Stapelager Kirchendokument von 1704, die Konsolidierung des Kottens nach dem Dreißigjährigen Krieg und das Phänomen der Namensverfestigung.
+14. [Herman Fillius: Der urkundliche Ursprung von 1612](Herman_Fillius) – Das gräfliche Salbuch des Amtes Lage, der Status der persönlichen Freiheit im vorindustriellen Lippe und die methodische Dokumentenlücke des Dreißigjährigen Krieges.
+15. [Heinrich Adolf Fillies: Der Ziegelmeister](Heinrich_Adolf_Fillies) – Die Biografie des Urgroßvaters, der Ausbruch aus dem Minoratsrecht und der wirtschaftliche Aufstieg im Ruhrgebiet und in Brandenburg.
+17. [Ernst-August Fillies: Die kaufmännische Weichenstellung](Ernst_August_Fillies) – Die Heirat in die Obermeier-Dynastie (1901), die Leitung der Winterthur-Geschäftsstelle in Kassel (Heideweg 4) und die UK-Stellung im Zweiten Weltkrieg.
+18. [Lina Fillies: Die Managerin des Wiederaufbaus](Lina_Fillies) – Die Bewältigung des Hofbrandes von 1910, die jahrzehntelange Führung der Nebelung GmbH als Prokuristin und die testamentarische Weichenstellung für die Pottenhauser Heide 23.
 
 
 
-16. [Kritischer Apparat: Quellen, Signaturen und Primärbelege](Quellen_und_Archive.md) – Der wissenschaftliche Nachweis sämtlicher Aktenkörper, Kirchenbuch-Bände und Online-Verifizierungen für Jan und Claas.
+16. [Kritischer Apparat: Quellen, Signaturen und Primärbelege](Quellen_und_Archive) – Der wissenschaftliche Nachweis sämtlicher Aktenkörper, Kirchenbuch-Bände und Online-Verifizierungen für Jan und Claas.
 
 
 ## 🔗 Externe Forschungsquellen & Archive

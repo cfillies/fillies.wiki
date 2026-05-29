@@ -43,6 +43,6 @@ Die historisch bemerkenswerteste Koinzidenz liegt exakt auf dem Hochzeitsdatum d
 ---
 
 ## 🗺️ Interne Querverweise
-* Zur väterlichen Stammlinie des Vaters und des Großvaters: [Linie Fillies](Linie_Fillies.md)
-* Zur Fortführung der Ziegelmeister-Produktion in Bochum und Deetz: [Die Ziegelmeister-Zweige](Ziegelmeister_Zweige.md)
-* Zur späteren Zäsur des Stammhofes durch den Bruder Friedrich: [Lina Fillies Hofbrand](Lina_Fillies_Hofbrand.md)
+* Zur väterlichen Stammlinie des Vaters und des Großvaters: [Linie Fillies](Linie_Fillies)
+* Zur Fortführung der Ziegelmeister-Produktion in Bochum und Deetz: [Die Ziegelmeister-Zweige](Ziegelmeister_Zweige)
+* Zur späteren Zäsur des Stammhofes durch den Bruder Friedrich: [Lina Fillies Hofbrand](Lina_Fillies_Hofbrand)
