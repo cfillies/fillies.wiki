@@ -3,7 +3,7 @@ Willkommen im digitalen Familienarchiv. Dieses Wiki dokumentiert die historisch 
 
 ## 🗂️ Inhaltsverzeichnis (Wiki-Seiten)
 
-1. [Der Stamm Fillies](./Linie_Fillies.md) – Von den lippischen Salbüchern (1612) über die Ziegelmeister-Ära zur Bielefelder Generalagentur.
+1. [Der Stamm Fillies](Linie_Fillies.md) [text](Linie_Fillies.md) – Von den lippischen Salbüchern (1612) über die Ziegelmeister-Ära zur Bielefelder Generalagentur.
 2. [Der Zweig Schultze & Köhler](Zweig_Schultze.md) – Vom Jenaer Ökonomen über die Festung Königsberg und das Sauerland zum Bielefelder Wiederaufbau.
 3. [Die Familie Hoepner & Steffen](Linie_Hoepner_Steffen.md) – Die städtebauliche LEG-Planung im Wellensiek und das Erbe der Hoberger Höfe.
 4. [Der Hofbrand von 1910 & Lina Fillies](Lina_Fillies_Hofbrand.md) – Die Tragödie an der Waldstraße und die Führung der Nebelung GmbH.
