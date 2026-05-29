@@ -37,6 +37,6 @@ Aus der Ehe von Elisabeth und Dr. Jürgen Dedring ging eine akademisch hocherfol
 ---
 
 ## 🗺️ Interne Querverweise
-* Zur Verbindung der Schwestern in der Familienbibel von 1901: [Linie Fillies](Linie_Fillies.md)
-* Zur Absicherung des lippischen Nachlasses: [Lina Fillies](Lina_Fillies.md)
-* Zum Gesamtstammbaum auf der Startseite: [Home / Startseite](README.md)
+* Zur Verbindung der Schwestern in der Familienbibel von 1901: [Linie Fillies](Linie_Fillies)
+* Zur Absicherung des lippischen Nachlasses: [Lina Fillies](Lina_Fillies)
+* Zum Gesamtstammbaum auf der Startseite: [Home / Startseite](README)

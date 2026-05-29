@@ -7,8 +7,8 @@ Willkommen im digitalen Familienarchiv. Dieses Wiki dokumentiert die historisch 
 2. [Der Zweig Schultze & Köhler](Zweig_Schultze) – Vom Jenaer Ökonomen über die Festung Königsberg und das Sauerland zum Bielefelder Wiederaufbau.
 3. [Die Familie Hoepner & Steffen](Linie_Hoepner_Steffen) – Die städtebauliche LEG-Planung im Wellensiek und das Erbe der Hoberger Höfe.
 4. [Der Hofbrand von 1910 & Lina Fillies](Lina_Fillies_Hofbrand) – Die Tragödie an der Waldstraße und die Führung der Nebelung GmbH.
-5. [Der Zweig Wiegmann](Zweig_Wiegmann.md) – Das Atelier in der Rohrteichstraße 56, die UN-Diplomatie in New York und die Infrastrukturpolitik in London.
-6. [Der Zweig Nebelung](Zweig_Nebelung.md) – Das Baugeschäft in Bielefeld, die historische NS-Verstrickung und die administrative Firmenführung durch Lina Fillies.
+5. [Der Zweig Wiegmann](Zweig_Wiegmann) – Das Atelier in der Rohrteichstraße 56, die UN-Diplomatie in New York und die Infrastrukturpolitik in London.
+6. [Der Zweig Nebelung](Zweig_Nebelung) – Das Baugeschäft in Bielefeld, die historische NS-Verstrickung und die administrative Firmenführung durch Lina Fillies.
 7. [Das Ostsee-Refugium: Boltoft 7](Boltoft_Sterup) – Die Geschichte des 1979 erworbenen Angeliter Altenteils in Sterup.
 8. [Die nachfolgende Generation](Nachfolgende_Generation) – Die Fortführung des akademisch-analytischen Erbes in der modernen Wissenschaft.
 9. [Anhang: Mündliche Überlieferungen](Unbestaetigte_Ueberlieferungen)
