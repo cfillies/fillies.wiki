@@ -21,6 +21,8 @@ Diese Seite dokumentiert den nachweisbaren Werdegang der väterlichen Stammlinie
 * **Der Aufstieg:** Heinrich Adolf nutzte diese scheinbare Benachteiligung als Katalysator: Er verließ die landlose Scholle, erlernte das boomende Handwerk der Ziegelbrennerei und stieg zum hochbezahlten, gefragten **Ziegelmeister** an fremden Großwerken auf [From previous turns]. Er holte das erste große, liquide Industriekapital in die Familie und ebnete den Weg für den sozialen Aufstieg [From previous turns].
 * *Richtigstellung:* Er war technischer Leiter, kein "Ziegeleibesitzer" [From previous turns].
 
+![alt](../images/hoerste58.png)
+
 ---
 
 ## 🔥 Die Zäsur: Der Hofbrand von 1910 (Hörste Nr. 53)
