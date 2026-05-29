@@ -9,7 +9,7 @@ Als Gegenpol zur rein kaufmännischen und verwaltungstechnischen Prägung frühe
 ### 1. Nachkommen von Christian Fillies & Stella Hoepner-Fillies
 
 #### Dr. Jan Fillies
-* **Fakten:** Erzielte im Jahr 2025 erfolgreich seine **Promotion (PhD) im Fachbereich Informatik (Computer Science)**. Heiratete im August desselben Jahres seine Ehefrau.
+* **Fakten:** Erzielte im Jahr 2025 erfolgreich seine **Promotion (PhD) im Fachbereich Informatik (Computer Science)**.
 * **Forschungsfokus:** Seine wissenschaftliche Arbeit konzentriert sich auf die hochaktuelle, rechnergestützte Analyse und linguistische Detektion von **Hate Speech** in digitalen Netzwerken. Seine Arbeit verbindet modernste IT-Strukturen mit gesellschaftlicher Verantwortung – ein direkter, moderner Widerhall der kommunikativen und scharfen analytischen Fähigkeiten seiner Großmutter Heide.
 
 #### Claas Fillies
