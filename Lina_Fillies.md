@@ -37,7 +37,7 @@ Nach dem Zusammenbruch des NS-Regimes 1945 stand das expandierende Bielefelder H
 
 ## 🌲 Die testamentarische Sicherung der Pottenhauser Heide 23
 
-Durch ihre jahrzehntelange Führungsposition in der Bauwirtschaft erlangte Lina Fillies Zugriff auf strategische Liegenschaften im lippischen Umland. Sie erwarb ein waldnahes, weitläufiges Areal auf der **Pottenhauser Heide** (eine ehemalige Lehm- und Lagerstätte der Bauindustrie) und errichtete dort das private Wohn- und Forsthaus **Pottenhauser Heide 23** mitsamt einer eigenen Tannenschonung.
+Durch ihre jahrzehntelange Führungsposition in der Bauwirtschaft erlangte Lina Fillies Zugriff auf strategische Liegenschaften im lippischen Umland. Sie erwarb ein waldnahes, weitläufiges Areal auf der **Pottenhauser Heide** (eine ehemalige Lehm- und Lagerstätte der Bauindustrie) und errichtete dort das private Wohnhaus **Pottenhauser Heide 23** mitsamt einer eigenen Tannenschonung.
 
 * **Die testamentarische Exklusion:** Da sie selbst kinderlos blieb, regelte sie ihren Nachlass mit juristischer Präzision. In ihrem Testament überging sie die allgemeine gesetzliche Erbfolge.
 * **Die Erbeinsetzung:** Sie setzte **ausschließlich Christian Fillies und dessen Bruder Hans-Michael Fillies** als gleichberechtigte Erben zu gleichen Teilen für die Liegenschaft *Pottenhauser Heide 23* ein. Die Schwester Dorothee Fillies wurde von diesem spezifischen Lipperland-Besitz rechtlich bewusst ausgeschlossen, jedoch im städtischen Gesamtnachlass wertmäßig vollständig ausgeglichen.
