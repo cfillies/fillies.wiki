@@ -23,7 +23,7 @@ Willkommen im digitalen Familienarchiv. Dieses Wiki dokumentiert die historisch 
 * [Historische Verfolgungsbiografien des Landtags NRW](https://nrw.de)
 
 
-
+```text
                                   [STAMMBAUM DER FAMILIENLINIEN]
                                   ==============================
 
@@ -103,3 +103,4 @@ Willkommen im digitalen Familienarchiv. Dieses Wiki dokumentiert die historisch 
                       │                                               │
                       ▼                                               ▼ (Söhne)
          [Siehe Hauptstamm Oben]                         Jörg Dolleschel  &  Martin Dolleschel
+```
