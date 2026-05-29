@@ -1,5 +1,5 @@
 # Familienchronik Fillies - Obermeier - Schultze
-Willkommen im digitalen Familienarchiv. Dieses Wiki dokumentiert die historisch verifizierte, generationenübergreifende Chronik der Familienzweige Fillies, Hoepner, Schultze, Obermeier und Steffen. Spekulativen Nebenlinien und unbestätigten Mythen wurden weitgehend entfernt.
+Willkommen im digitalen Familienarchiv. Dieses Wiki dokumentiert die historisch verifizierte, generationenübergreifende Chronik der Familienzweige Fillies, Schultze und Obermeier. Spekulativen Nebenlinien und unbestätigten Mythen wurden weitgehend entfernt.
 
 ## 🗂️ Inhaltsverzeichnis (Wiki-Seiten)
 
