@@ -34,6 +34,6 @@ Diese Seite dokumentiert die mitteleuropäische Flucht- und Vertriebenenbiografi
     3. **Dorothee Fillies:** Als gleichberechtigte Miterbin im städtischen Gesamtnachlass aufgeführt.
 
 ## 🗺️ Interne Querverweise
-* Zur väterlichen Hauptlinie des Vaters Ernst-Otto Fillies: [Linie Fillies](Linie_Fillies.md)
-* Zur Verknüpfung mit dem künstlerischen Erbe der Tanten (Wilma Wiegmann): [Zweig Wiegmann Nebelung](Zweig_Wiegmann_Nebelung.md)
-* Zur Fortführung durch die nächste Generation (Jan, Claas & Nils): [Nachfolgende Generation](Nachfolgende_Generation.md)
+* Zur väterlichen Hauptlinie des Vaters Ernst-Otto Fillies: [Linie Fillies](Linie_Fillies)
+* Zur Verknüpfung mit dem künstlerischen Erbe der Tanten (Wilma Wiegmann): [Zweig Wiegmann Nebelung](Zweig_Wiegmann_Nebelung)
+* Zur Fortführung durch die nächste Generation (Jan, Claas & Nils): [Nachfolgende Generation](Nachfolgende_Generation)

@@ -23,5 +23,5 @@ Aus der Ehe von Manfred Dolleschel und Birgit Schultze gingen zwei Söhne hervor
 * **Der Schlusspunkt (Mai 2026):** Mit dem Tod von Manfred Dolleschel im Mai 2026 ging die Ära der Generation zu Ende, die den rasanten Aufstieg des Unternehmens im westfälischen Wirtschaftswunder physisch gestaltete.
 
 ## 🗺️ Interne Querverweise
-* Zur Fluchtgeschichte der Mutter Lilli und der Schwester Heide: [Zweig Schultze](Zweig_Schultze.md)
-* Zur Verknüpfung mit der Familie Fillies über die Schwester Heide: [Linie Fillies](Linie_Fillies.md)
+* Zur Fluchtgeschichte der Mutter Lilli und der Schwester Heide: [Zweig Schultze](Zweig_Schultze)
+* Zur Verknüpfung mit der Familie Fillies über die Schwester Heide: [Linie Fillies](Linie_Fillies)

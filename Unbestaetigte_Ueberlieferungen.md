@@ -34,6 +34,6 @@ Dieses Kapitel dokumentiert zentrale Erzählungen und Berichte, die über Genera
 * **Fehlender Faktenschatz:** Ein urkundlicher Beweis erfordert die Einsicht in die alten, gesperrten Nachlass- und Auseinandersetzungsakten des zuständigen Amtsgerichts Bielefeld oder des Westfälischen Kottenregisters.
 
 ## 🗺️ Interne Querverweise zu den gesicherten Hauptkapiteln
-* Zum verifizierten Lebenslauf von Ernst-August Fillies in Kassel: [Linie Fillies](Linie_Fillies.md)
-* Zu den gesicherten Fakten der Flucht aus Königsberg: [Zweig Schultze](Zweig_Schultze.md)
-* Zum städtebaulichen Umfeld im Wellensiek: [Linie Hoepner Steffen](Linie_Hoepner_Steffen.md)
+* Zum verifizierten Lebenslauf von Ernst-August Fillies in Kassel: [Linie Fillies](Linie_Fillies)
+* Zu den gesicherten Fakten der Flucht aus Königsberg: [Zweig Schultze](Zweig_Schultze)
+* Zum städtebaulichen Umfeld im Wellensiek: [Linie Hoepner Steffen](Linie_Hoepner_Steffen)

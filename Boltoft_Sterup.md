@@ -17,4 +17,4 @@ Diese Seite dokumentiert die mikrotopografische Geschichte des familiären Ferie
 * Sämtliche exakten Flurbereinigungen, dänischen Volkszählungsdaten und die lückenlose Eigentümerkette der Familie Asmussen vor 1979 sind gedruckt im **Band 2 (Teil I u. II) der „Chronik des Kirchspiels Sterup“ (erschienen 2006)** verzeichnet [From previous turn]. Dieses monumentale zweibändige Chronikwerk befindet sich physisch im direkten Besitz der Familie im Haus in Boltoft [From previous turn].
 
 ## 🗺️ Interne Querverweise
-* Zum Lebenslauf des Käufers Ernst-Otto: [Linie Fillies](Linie_Fillies.md)
+* Zum Lebenslauf des Käufers Ernst-Otto: [Linie Fillies](Linie_Fillies)

@@ -49,8 +49,8 @@ Da Heinrich Adolf Fillies als älterer Sohn durch das Jüngstenrecht weichen mus
 * **September 2005:** Nach dem Tod des Vaters schloss sich dieser Kreis der hanseatischen Kaufmannsloyalität: Die drei Geschwister **Christian Fillies**, **Hans-Michael Fillies** und **Dorothee Fillies** übergaben das Winterthur-Kernportfolio als gleichberechtigte Erben an die neu eröffnete Niederlassung von LEUE & NILL in Bielefeld [From previous turns].
 
 ## 🗺️ Interne Querverweise
-* Zur detaillierten Lebensleistung und Nachlassverwaltung der Hoftochter Lina Fillies: [Lina Fillies Hofbrand](Lina_Fillies_Hofbrand.md)
-* Zu den berühmten Obermeier-Schwestern (Wilma Wiegmann, Frieda Nebelung, Erna) und der New York-Auswanderung: [Zweig Wiegmann Nebelung](Zweig_Wiegmann_Nebelung.md)
-* Zur Herkunft der Mutter Heide Schultze und den Bielefelder Geschwistern: [Zweig Schultze](Zweig_Schultze.md)
-* Zur Fortführung durch die nächste Generation (Jan, Claas & Nils): [Nachfolgende Generation](Nachfolgende_Generation.md)
-* Zu den mündlichen Überlieferungen über die Gestapo-Haft und das Theodor-Becher-Gemälde: [Anhang: Mündliche Überlieferungen](Unbestaetigte_Ueberlieferungen.md)
+* Zur detaillierten Lebensleistung und Nachlassverwaltung der Hoftochter Lina Fillies: [Lina Fillies Hofbrand](Lina_Fillies_Hofbrand)
+* Zu den berühmten Obermeier-Schwestern (Wilma Wiegmann, Frieda Nebelung, Erna) und der New York-Auswanderung: [Zweig Wiegmann Nebelung](Zweig_Wiegmann_Nebelung)
+* Zur Herkunft der Mutter Heide Schultze und den Bielefelder Geschwistern: [Zweig Schultze](Zweig_Schultze)
+* Zur Fortführung durch die nächste Generation (Jan, Claas & Nils): [Nachfolgende Generation](Nachfolgende_Generation)
+* Zu den mündlichen Überlieferungen über die Gestapo-Haft und das Theodor-Becher-Gemälde: [Anhang: Mündliche Überlieferungen](Unbestaetigte_Ueberlieferungen)

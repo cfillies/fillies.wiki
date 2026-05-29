@@ -37,6 +37,6 @@ Direkt benachbart zu Deetz liegt das traditionsreiche Ziegeleizentrum **Glindow*
 * **Das Glindower Tonrevier:** Die historischen Wirkungsstätten der alten lippischen Ziegelmeister Mellies in den Glindower Alpen liegen in unmittelbarer Nachbarschaft zum heutigen Familienwohnsitz der Kernfamilie von Christian Fillies in **Werder an der Havel**.
 
 ## 🗺️ Interne Querverweise
-* Zum Ziegelmeister-Aufstieg von Heinrich Adolf Fillies: [Linie Fillies](Linie_Fillies.md)
+* Zum Ziegelmeister-Aufstieg von Heinrich Adolf Fillies: [Linie Fillies](Linie_Fillies)
 * Zur Verschwägerung mit der Familie Mellies ab 1844: [Linie_Fillies.md](Linie_Fillies.md#1844-erste-mellies-schleife)
-* Zur Integration der heutigen Generation (Christian, Jan, Claas) in Werder an der Havel: [Nachfolgende Generation](Nachfolgende_Generation.md)
+* Zur Integration der heutigen Generation (Christian, Jan, Claas) in Werder an der Havel: [Nachfolgende Generation](Nachfolgende_Generation)

@@ -23,6 +23,6 @@ Als Gegenpol zur rein kaufmännischen und verwaltungstechnischen Prägung frühe
 * **Fakten:** Vertritt die nächste Generation der Linie von **Hans-Michael Fillies** im modernen Berufsgefüge. Zusammen mit seinen Cousins Jan und Claas führt er den Namen Fillies in das 21. Jahrhundert.
 
 ## 🗺️ Interne Querverweise
-* Zur väterlichen Linie von Christian, Hans-Michael und Dorothee Fillies: [Linie Fillies](Linie_Fillies.md)
-* Zum Urgroßvater Dr. Fritz Schultze: [Zweig Schultze](Zweig_Schultze.md)
-* Zur Absicherung der Pottenhauser Heide durch Lina Fillies: [Lina Fillies Hofbrand](Lina_Fillies_Hofbrand.md)
+* Zur väterlichen Linie von Christian, Hans-Michael und Dorothee Fillies: [Linie Fillies](Linie_Fillies)
+* Zum Urgroßvater Dr. Fritz Schultze: [Zweig Schultze](Zweig_Schultze)
+* Zur Absicherung der Pottenhauser Heide durch Lina Fillies: [Lina Fillies Hofbrand](Lina_Fillies_Hofbrand)

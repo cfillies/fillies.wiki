@@ -27,5 +27,5 @@ Diese Seite dokumentiert die akademisch-künstlerische Verwandtschaft der mütte
 * **Die Nachkommen:** Aus dieser Ehe ging eine akademische Geschwisterreihe in den USA und Europa hervor, darunter **Isabel Dedring**, die als Spitzenmanagerin und Verkehrspolitikerin in **London** Karriere machte.
 
 ## 🗺️ Interne Querverweise
-* Zur Sicherung des Heide-Grundstücks durch Lina Fillies: [Lina Fillies Hofbrand](Lina_Fillies_Hofbrand.md)
-* Zum familiären Versicherungsschutz: [Linie Fillies](Linie_Fillies.md)
+* Zur Sicherung des Heide-Grundstücks durch Lina Fillies: [Lina Fillies Hofbrand](Lina_Fillies_Hofbrand)
+* Zum familiären Versicherungsschutz: [Linie Fillies](Linie_Fillies)

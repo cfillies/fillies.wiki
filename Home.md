@@ -5,14 +5,14 @@ Willkommen im digitalen Familienarchiv. Dieses Wiki dokumentiert die historisch 
 
 1. [Der Stamm Fillies](Linie_Fillies) – Von den lippischen Salbüchern (1612) über die Ziegelmeister-Ära zur Bielefelder Generalagentur.
 2. [Der Zweig Schultze & Köhler](Zweig_Schultze) – Vom Jenaer Ökonomen über die Festung Königsberg und das Sauerland zum Bielefelder Wiederaufbau.
-3. [Die Familie Hoepner & Steffen](Linie_Hoepner_Steffen.md) – Die städtebauliche LEG-Planung im Wellensiek und das Erbe der Hoberger Höfe.
-4. [Der Hofbrand von 1910 & Lina Fillies](Lina_Fillies_Hofbrand.md) – Die Tragödie an der Waldstraße und die Führung der Nebelung GmbH.
-5. [Der Zweig Wiegmann & Nebelung](Zweig_Wiegmann_Nebelung.md) – Das Atelier in der Rohrteichstraße, das Baugeschäft und die UN-Diplomatie in New York.
-6. [Das Ostsee-Refugium: Boltoft 7](Boltoft_Sterup.md) – Die Geschichte des 1979 erworbenen Angeliter Altenteils in Sterup.
-7. [Die nachfolgende Generation](Nachfolgende_Generation.md) – Die Fortführung des akademisch-analytischen Erbes in der modernen Wissenschaft.
-8. [Anhang: Mündliche Überlieferungen](Unbestaetigte_Ueberlieferungen.md)
-9. [Der Zweig Dolleschel](Zweig_Dolleschel.md) – Das industrielle Erbe von Union Knopf in Bielefeld-Sennestadt, Manfred Dolleschel und die Söhne Jörg und Martin.
-10. [Die Ziegelmeister-Zweige: Fillies & Mellies](Ziegelmeister_Zweige.md) – Die Wanderarbeit im Ruhrgebiet (Bochum) und in Brandenburg (Deetz sowie Glindow bei Werder an der Havel).
+3. [Die Familie Hoepner & Steffen](Linie_Hoepner_Steffen) – Die städtebauliche LEG-Planung im Wellensiek und das Erbe der Hoberger Höfe.
+4. [Der Hofbrand von 1910 & Lina Fillies](Lina_Fillies_Hofbrand) – Die Tragödie an der Waldstraße und die Führung der Nebelung GmbH.
+5. [Der Zweig Wiegmann & Nebelung](Zweig_Wiegmann_Nebelung) – Das Atelier in der Rohrteichstraße, das Baugeschäft und die UN-Diplomatie in New York.
+6. [Das Ostsee-Refugium: Boltoft 7](Boltoft_Sterup) – Die Geschichte des 1979 erworbenen Angeliter Altenteils in Sterup.
+7. [Die nachfolgende Generation](Nachfolgende_Generation) – Die Fortführung des akademisch-analytischen Erbes in der modernen Wissenschaft.
+8. [Anhang: Mündliche Überlieferungen](Unbestaetigte_Ueberlieferungen)
+9. [Der Zweig Dolleschel](Zweig_Dolleschel) – Das industrielle Erbe von Union Knopf in Bielefeld-Sennestadt, Manfred Dolleschel und die Söhne Jörg und Martin.
+10. [Die Ziegelmeister-Zweige: Fillies & Mellies](Ziegelmeister_Zweige) – Die Wanderarbeit im Ruhrgebiet (Bochum) und in Brandenburg (Deetz sowie Glindow bei Werder an der Havel).
 
 
 ## 🔗 Externe Forschungsquellen & Archive
