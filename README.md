@@ -1,0 +1,105 @@
+# Familienchronik Fillies - Obermeier - Schultze
+Willkommen im digitalen Familienarchiv. Dieses Wiki dokumentiert die historisch verifizierte, generationenübergreifende Chronik der Familienzweige Fillies, Hoepner, Schultze, Obermeier und Steffen. Spekulativen Nebenlinien und unbestätigten Mythen wurden weitgehend entfernt.
+
+## 🗂️ Inhaltsverzeichnis (Wiki-Seiten)
+
+1. [Der Stamm Fillies](Linie_Fillies.md) – Von den lippischen Salbüchern (1612) über die Ziegelmeister-Ära zur Bielefelder Generalagentur.
+2. [Der Zweig Schultze & Köhler](Zweig_Schultze.md) – Vom Jenaer Ökonomen über die Festung Königsberg und das Sauerland zum Bielefelder Wiederaufbau.
+3. [Die Familie Hoepner & Steffen](Linie_Hoepner_Steffen.md) – Die städtebauliche LEG-Planung im Wellensiek und das Erbe der Hoberger Höfe.
+4. [Der Hofbrand von 1910 & Lina Fillies](Lina_Fillies_Hofbrand.md) – Die Tragödie an der Waldstraße und die Führung der Nebelung GmbH.
+5. [Der Zweig Wiegmann & Nebelung](Zweig_Wiegmann_Nebelung.md) – Das Atelier in der Rohrteichstraße, das Baugeschäft und die UN-Diplomatie in New York.
+6. [Das Ostsee-Refugium: Boltoft 7](Boltoft_Sterup.md) – Die Geschichte des 1979 erworbenen Angeliter Altenteils in Sterup.
+7. [Die nachfolgende Generation](Nachfolgende_Generation.md) – Die Fortführung des akademisch-analytischen Erbes in der modernen Wissenschaft.
+8. [Anhang: Mündliche Überlieferungen](Unbestaetigte_Ueberlieferungen.md)
+9. [Der Zweig Dolleschel](Zweig_Dolleschel.md) – Das industrielle Erbe von Union Knopf in Bielefeld-Sennestadt, Manfred Dolleschel und die Söhne Jörg und Martin.
+10. [Die Ziegelmeister-Zweige: Fillies & Mellies](Ziegelmeister_Zweige.md) – Die Wanderarbeit im Ruhrgebiet (Bochum) und in Brandenburg (Deetz sowie Glindow bei Werder an der Havel).
+
+
+## 🔗 Externe Forschungsquellen & Archive
+* [Landesarchiv NRW Abteilung Ostwestfalen-Lippe (Detmold)](https://nrw.de)
+* [Evangelisch-reformierte Kirche Stapelage / Archion Portal](https://genealogy.net)
+* [LWL-Museum Ziegelei Lage](https://lwl.org)
+* [Arolsen Archives - International Center on Nazi Persecution](https://arolsen-archives.org)
+* [Historische Verfolgungsbiografien des Landtags NRW](https://nrw.de)
+
+
+
+                                  [STAMMBAUM DER FAMILIENLINIEN]
+                                  ==============================
+
+   [LINIE HOEPNER / STEFFEN]                                           [LINIE FILLIES / AGRAR-URSTAMM]
+   Caspar Heinrich Hoepner                                             Herman Fillius (Salbuch 1612)
+   oo A. M. Elsabein Tiemann                                                         │
+             │                                                                       ▼
+             ▼ (Sohn)                                                  Joannes Henricus Fillius (1704)
+   Johann Friedrich Wilhelm (*1804)                                                  │
+             │                                                                       ▼
+             ▼ (Sohn)                                                  Johann Heinrich Christoph (1787)
+   Johann Heinrich Hoepner (1822-1867)                                 oo Anna Margarethe Schlingdah
+   oo 1848 Anne Marie Luise Huchzermeyer                                             │
+             │                                                 ┌─────────────────────┴─────────────────────┐
+             ▼ (Sohn)                                          ▼ (Älterer Sohn)                            ▼ (Ur-Ur-Großvater)
+   Johann Friedrich Wilhelm (1866-1927)                [1844: ERSTE MELLIES-SCHLEIFE]              Johann Hermann Christian (*1825)
+   oo 1889 Beata Bader (-> Kanada)                     Johann Heinrich Christoph II                oo Luise Charlotte F. Habrigoh
+             │                                         oo FRIEDERIKE WILHELMINE MELLIES                            │
+             ▼ (Sohn)                                  (Billinghauser Krüger-Dynastie)                             ▼
+   Reinhold Friedrich Hoepner (1889-1955)                                                      Heinrich Adolf Fillies (*1851)
+   (Mng. Dir. Ravensberger Heimstätten)                                                            (Ziegelmeister-Aufstieg)
+             │                                                                                             │
+             ▼ (Sohn)                                                                                      ├──────────────────────────┐
+   Gerhard "Gerd" Hoepner                                                                                  ▼ (Älterer Sohn)           ▼ (Jüngster Sohn)
+   (Executive Head LEG / Heimstätten)                                                          Ernst-August Fillies (~1900)   Friedrich "Fritz" Fillies
+   oo Hanna Steffen (Hoberge Nr. 11)                                                                       │                  (Verursachte Hofbrand 1910)
+             │                                                                                             │                  oo CAROLINE OBERMEIR
+             │                                                                                             │                  │  (Hoferben an Waldstraße)
+             │   ==========================================================================================╡                  │
+             │   [DIE DYNASTIE OBERMEIER / MELLIES (Vollmeier Billinghausen Nr. 1 / Krug Mellies 1488)]    │                  ▼
+             │   Ernst Christoph Obermeier (Heiratete Hoftochter Mellies & nahm den Hofnamen "Mellies" an) │            Lina Fillies (*1904)
+             │   │                                                                                         │            (Prokuristin Nebelung GmbH)
+             │   ├─► MARTHA OBERMEIER ═════════════════════════ GEHEIRATET ════════════════════════════════╝            (Stammhof-Branderbe)
+             │   │   (Mutter von Ernst-Otto)
+             │   │
+             │   ├─► CAROLINE OBERMEIR ════════════════════════════════════════════════════════════════════════════════► oo Friedrich "Fritz" Fillies
+             │   │
+             │   ├─► WILMA OBERMEIER oo Hans Wiegmann (Die Bielefelder Malerin, Rohrteichstraße 56)
+             │   │   │
+             │   │   └─► Elisabeth Wiegmann oo Dr. Jürgen Dedring (Harvard Ph.D. / UN-Diplomat NYC)
+             │   │       │
+             │   │       └─► Isabel Dedring (Spitzenmanagerin & Verkehrspolitikerin in London)
+             │   │
+             │   ├─► FRIEDA OBERMEIER oo Bernhard Nebelung (Dipl.-Ing. / Baugeschäft Nebelung GmbH / SS)
+             │   │   │
+             │   │   └─► Gisela Nebelung oo Höhner ──► Marc Höhner (Lehrer in Lage)
+             │   │
+             │   └─► ERNA OBERMEIER (Frühe Transatlantik-Auswanderin in den 1920er-Jahren nach NYC)
+             │
+             │                                                             │
+             │                                                             ▼
+             │                                                 Ernst-Otto Fillies (*1938)
+             │                                                 (Ernst O. Fillies & Co.)
+             │                                                 oo Heide Schultze
+             │                                                           │
+             │                                   ┌───────────────────────┼───────────────────────────────┐
+             │                                   ▼                       ▼                               ▼
+             │                           CHRISTIAN FILLIES       Hans-Michael Fillies            Dorothee Fillies
+             │                                   oo                      │
+             └──────────────────────────────────►│                       ▼
+                                                 ▼                  Nils Fillies
+                                       Stella Hoepner-Fillies
+                                                 │
+                                      ┌──────────┴──────────┐
+                                      ▼                     ▼
+                              Dr. Jan Fillies         Claas Fillies
+
+
+   [LINIE SCHULTZE / KÖHLER] & [LINIE DOLLESCHEL]
+   ==============================================
+   Dr. Fritz Schultze (Jena, ~1920 Volkswirt) oo Lilli Köhler (Flucht aus Tannenwalde 1945)
+                                              │
+                      ┌───────────────────────┴───────────────────────┐
+                      ▼ (Tochter)                                     ▼ (Tochter)
+               Heide Schultze                                  Birgit Schultze
+               oo Ernst-Otto Fillies                           oo Manfred Dolleschel (Union Knopf)
+                      │                                               │
+                      ▼                                               ▼ (Söhne)
+         [Siehe Hauptstamm Oben]                         Jörg Dolleschel  &  Martin Dolleschel
