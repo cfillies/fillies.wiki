@@ -1,4 +1,4 @@
-# Der väterliche Stamm: Linie Fillies
+# Linie Fillies
 
 Diese Seite dokumentiert den nachweisbaren Werdegang der väterlichen Stammlinie vom Beginn der lippischen Schriftüberlieferung bis zur Übergabe des Bielefelder Versicherungswesens.
 
