@@ -36,6 +36,18 @@ Dieses Kapitel dokumentiert zentrale Erzählungen und Berichte, die über Genera
 * **Historischer Kontext & Plausibilität:** Hoch. Der Kampf um Sachwerte gegen Geldabfindungen war während der Währungsreform auf westfälischen Höfen an der Tagesordnung.
 * **Fehlender Faktenschatz:** Ein urkundlicher Beweis erfordert die Einsicht in die alten, gesperrten Nachlass- und Auseinandersetzungsakten des zuständigen Amtsgerichts Bielefeld oder des Westfälischen Kottenregisters.
 
+---
+
+## 🧭 Onomastik und Migrationsgeschichte
+
+### 5. Die angebliche Abstammung der Familie Fillies von den Hugenotten
+* **Die Überlieferung:** Aufgrund des frankophonen Klangs und der lateinisch-französisch anmutenden Endung des Familiennamens existiert die mündliche Erzählung, dass die Familie Fillies ursprünglich von den Hugenotten abstamme. Die Vorfahren seien demnach protestantische Glaubensflüchtlinge gewesen, die nach der Aufhebung du Edikts von Nantes (1685) durch Ludwig XIV. aus Frankreich fliehen mussten und über Brandenburg oder Hessen in die Grafschaft Lippe eingewandert seien.
+* **Historischer Kontext & Plausibilität:** Keine. Während das Fürstentum Lippe (reformiert) und insbesondere die Landgrafschaft Hessen-Kassel sowie Brandenburg-Preußen ab 1685 tausende Hugenotten aufnahmen, lässt sich diese Migrationsachse für den Namen Fillies archivalisch und chronologisch vollständig ausschließen.
+* **Der unumstößliche Gegenbeweis (Chronologie):** Die Hugenottenflucht setzte massiv nach dem **Jahr 1685** ein. Wie jedoch im Hauptstamm der Chronik durch die Salbücher der Grafschaft Lippe nachgewiesen ist, war der Urvater **Herman Fillius bereits im Jahr 1612** – also 73 Jahre *vor* der großen Hugenottenvertreibung – als etablierter, freier Kötter im Amt Lage registriert.
+* **Die sprachwissenschaftliche (onomastische) Realität:** Der Name leitet sich nicht vom französischen Wort für Tochter (*fille*) oder Sohn (*fils*) ab. Es handelt sich um eine klassische humanistische Latinisierung eines ursprünglich niederdeutschen Rufsnamens (vermutlich abgeleitet von *Vil-*, *Phili-* oder dem Vornamen *Philipp*), die im Zuge der Renaissance im 16. und frühen 17. Jahrhundert in Gelehrten- und Klerikerkreisen üblich war. Die akustische Schwankung in den Stapelager Kirchenbüchern zwischen *Fillius*, *Philius* und *Fillis* belegt diesen rein westfälisch-lippischen Sprachentwicklungsprozess vor Ort.
+* **Fazit:** Die Hugenotten-Theorie ist ein reiner onomastischer Mythos, der durch die Detmolder Salbuch-Urkunde von 1612 quellenkritisch absolut unmissverständlich widerlegt ist.
+
+
 ## 🗺️ Interne Querverweise zu den gesicherten Hauptkapiteln
 * Zum verifizierten Lebenslauf von Ernst-August Fillies in Kassel: [Linie Fillies](Linie_Fillies)
 * Zu den gesicherten Fakten der Flucht aus Königsberg: [Zweig Schultze](Zweig_Schultze)
