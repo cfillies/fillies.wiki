@@ -42,8 +42,8 @@ Durch die strikte Einhaltung dieser Generationenebenen löst sich das Verwandtsc
 ---
 
 ## 🗺️ Interne Querverweise
-* Zum Ehemann und dessen Ziegelmeister-Aufstieg: [Heinrich Adolf Fillies](Heinrich_Adolf_Fillies.md)
-* Zur großbäuerlichen Biografie des Vaters: [Ernst Christoph Obermeier](Ernst_Christoph_Obermeier.md)
+* Zum Ehemann und dessen Ziegelmeister-Aufstieg: [Heinrich Adolf Fillies](Heinrich_Adolf_Fillies)
+* Zur großbäuerlichen Biografie des Vaters: [Ernst Christoph Obermeier](Ernst_Christoph_Obermeier)
 * Zum Bruder und Vater der Schwestern: [Ernst Christoph Obermeier](Ernst_Christoph_Obermeier.md#1-die-unmittelbaren-kinder-aeltere-generation-des-19-jahrhunderts)
-* Zum Sohn und dessen Lebensdaten laut Grabmal: [Ernst-August Fillies](Ernst_August_Fillies.md)
-* Zur Nichte und späteren Schwiegertochter: [Martha Obermeier (Fillies)](Martha_Obermeier_Fillies.md)
+* Zum Sohn und dessen Lebensdaten laut Grabmal: [Ernst-August Fillies](Ernst_August_Fillies)
+* Zur Nichte und späteren Schwiegertochter: [Martha Obermeier (Fillies)](Martha_Obermeier_Fillies)

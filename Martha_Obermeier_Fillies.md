@@ -25,5 +25,5 @@ Diese Seite dokumentiert die historisch bewiesenen Lebensdaten von Martha Oberme
 * **Faktum:** Lebensdaten dokumentiert durch den unbestechlichen, meißelreinen Steinbefehl: *21.12.1907 – 15.02.1944*, Todesursache: Lungentuberkulose (TBC).
 
 ## 🗺️ Interne Querverweise
-* Zum Lebenslauf des überlebenden Ehemanns: [Ernst-August Fillies](Ernst_August_Fillies.md)
-* Zum Lebenslauf des Sohnes und Agenturgründers: [Ernst-Otto Fillies](Ernst_Otto_Fillies.md)
+* Zum Lebenslauf des überlebenden Ehemanns: [Ernst-August Fillies](Ernst_August_Fillies)
+* Zum Lebenslauf des Sohnes und Agenturgründers: [Ernst-Otto Fillies](Ernst_Otto_Fillies)

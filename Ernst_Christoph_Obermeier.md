@@ -67,10 +67,10 @@ Durch den strategischen Zusammenschluss des Vollmeier-Besitzes aus Billinghausen
 ## 🗺️ Interne Querverweise
 
 ## 🗺️ Interne Querverweise
-* Zur älteren Tochter und dem Ziegelmeister-Zweig: [Friederike Karoline W. A. Mellies](Friederike_Mellies.md) und [Heinrich Adolf Fillies](Heinrich_Adolf_Fillies.md)
-* Zur Enkelgeneration und der Versicherungsleitung in Kassel: [Ernst-August Fillies](Ernst_August_Fillies.md)
-* Zur Enkeltochter und späteren Schwiegertochter: [Martha Obermeier (Fillies)](Martha_Obermeier_Fillies.md)
-* Zur Parallel-Ehe der Tochter Caroline an der Waldstraße: [Friedrich "Fritz" Fillies](Friedrich_Fritz_Fillies.md)
+* Zur älteren Tochter und dem Ziegelmeister-Zweig: [Friederike Karoline W. A. Mellies](Friederike_Mellies) und [Heinrich Adolf Fillies](Heinrich_Adolf_Fillies)
+* Zur Enkelgeneration und der Versicherungsleitung in Kassel: [Ernst-August Fillies](Ernst_August_Fillies)
+* Zur Enkeltochter und späteren Schwiegertochter: [Martha Obermeier (Fillies)](Martha_Obermeier_Fillies)
+* Zur Parallel-Ehe der Tochter Caroline an der Waldstraße: [Friedrich "Fritz" Fillies](Friedrich_Fritz_Fillies)
 * Zur Zusammenführung des Ziegelmeistergeldes mit der Tochter Martha (1901): [Linie Fillies](Linie_Fillies)
 * Zur ersten Mellies-Schleife der Geschwistergeneration im Jahr 1844: [Johann Hermann Christian Fillies](Johann_Hermann_Christian_Fillies)
 * Zum Branderbe der Tochter Caroline Obermeir an der Waldstraße: [Lina Fillies](Lina_Fillies)
