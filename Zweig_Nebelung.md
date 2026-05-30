@@ -4,6 +4,19 @@ Diese Seite dokumentiert das wirtschaftlich-politische Erbe des Bielefelder Baug
 
 ---
 
+# Der Zweig Nebelung: Bauwirtschaft und die familiäre Doppelschleife
+
+Diese Seite dokumentiert das wirtschaftliche Erbe des Bielefelder Baugeschäfts Nebelung GmbH sowie die engen, generationenübergreifenden Verwandtschaftsverknüpfungen mit der Familie Obermeier/Mellies.
+
+## 📜 Die Nebelung-Obermeier-Allianz: Tante und Neffe
+
+Die Verbindung zwischen den Familien Nebelung und Obermeier ist durch eine seltene genealogische Doppelschleife über zwei Generationen hinweg geprägt:
+
+* **Die ältere Generation:** **Marie Karoline Wilhelmine Nebelung** heiratete den Hoferben *Ernst August Obermeier genannt Mellies* (Hörste Nr. 31).
+* **Die jüngere Generation:** Ihre gemeinsame Tochter **Frieda Obermeier** heiratete im 20. Jahrhundert den Diplom-Ingenieur und Baumeister **Bernhard Nebelung** (Inhaber der Nebelung GmbH).
+* **Das Verwandtschaftsverhältnis:** Da Marie Karoline Nebelung die leibliche Schwester von Bernhards Vater war, stand sie zu Bernhard im exakten Verhältnis der **leiblichen Tante väterlicherseits**. Folglich handelte es sich bei der Ehe zwischen Frieda Obermeier und Bernhard Nebelung um eine Verbindung zwischen **leiblichen Cousins 1. Grades**. Diese strategische Allianz diente im lippisch-westfälischen Bürgertum der gezielten Sicherung und Konzentration von industriellem Baukapital und herrschaftlichem Grundbesitz.
+
+
 ## 📜 Historische Fakten
 
 ### Bernhard Nebelung: Aufstieg, NS-Aktivismus und SS-Mitgliedschaft

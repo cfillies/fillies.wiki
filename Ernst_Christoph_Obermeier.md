@@ -1,22 +1,40 @@
 # Ernst Christoph Obermeier: Der Vollmeier und Krüger
 
-Diese Seite dokumentiert die Biografie und die ökonomische Bedeutung von Ernst Christoph Obermeier (in den Registern des 19. Jahrhunderts häufig *Ernst Christoph Obermeir* geführt). Sein Lebensweg steht exemplarisch für die Konzentration von landwirtschaftlichem Grundbesitz und gewerblichen Rechten (Krugrecht) im lippischen Raum vor der Industrialisierung. Through seine strategischen Weichenstellungen wurde sein Haushalt zur biologischen Keimzelle für die einflussreichen Nachkriegsdynastien der Familien Fillies, Wiegmann, Nebelung und Dedring.
+Diese Seite dokumentiert die Biografie und die ökonomische Bedeutung von Ernst Christoph Obermeier (in den Registern des 19. Jahrhunderts häufig *Ernst Christoph Obermeir* geführt) [S1]. Sein Lebensweg steht exemplarisch für die Konzentration von landwirtschaftlichem Grundbesitz und gewerblichen Rechten (Krugrecht) im lippischen Raum vor der Industrialisierung [S1]. Durch seine beiden aufeinanderfolgenden Ehen wurde sein Haushalt zur biologischen und finanziellen Keimzelle für die einflussreichen Verzweigungen der Familien Fillies, Wiegmann, Nebelung und Dedring [S1, S3].
 
 ---
 
 ## 📜 Biografische Kerndaten
 
-* **Geburt:** Erste Hälfte des 19. Jahrhunderts in Billinghausen (Fürstentum Lippe)
-* **Herkunft:** Stammhof Obermeir (Hausstätte **Billinghausen Nr. 1**)
-* **Ehepartnerin:** Erbtochter des historischen Kruges Mellies in Hörste
-* **Kinder:** Die wegbereitende Generation der Obermeier-Schwestern:
-  1. *Martha Obermeier:* Heiratede 1901 den Ziegelmeister-Sohn Ernst-August Fillies.
-  2. *Caroline Obermeir:* Heiratete Friedrich "Fritz" Fillies (Stammhof-Inhaber an der Waldstraße).
-  3. *Wilma Obermeier:* Heiratete Hans Wiegmann (Die Bielefelder Malerin, Rohrteichstraße 56).
-  4. *Frieda Obermeier:* Heiratete den Baumeister Bernhard Nebelung (Nebelung GmbH).
-  5. *Erna Obermeier:* Emigrierte in den 1920er-Jahren dauerhaft nach Queens (New York City).
+* **Geburt:** Erste Hälfte des 19. Jahrhunderts in Billinghausen (Fürstentum Lippe) [S1]
+* **Herkunft:** Stammhof Obermeir (Hausstätte **Billinghausen Nr. 1**) [S1]
+* **Sozialer Status:** **Vollmeier** (Höchster landwirtschaftlicher Rang der lippischen Agrarhierarchie) [S1]
+* **Der Erwerb des Krugsitzes (17. Oktober 1851):** Kauf des traditionsreichen *Kruges Mellies* (Hausstätte **Hörste Nr. 31**, urkundlich seit 1488) [S1]. Gemäß dem lippischen Hofnamensrecht nahm er mit dem Einzug den Namen der Stätte an und firmierte fortan als **Ernst Christoph Obermeier genannt Mellies** [S1].
 
 ---
+
+## ⚙️ Die Generationenabfolge und Nachkommen
+
+### 1. Die unmittelbaren Kinder (Ältere Generation des 19. Jahrhunderts)
+Aus der Ehe von Ernst Christoph Obermeier auf dem Krugsitz gingen die unmittelbaren Kinder hervor, darunter:
+* **Friederike Karoline Wilhelmine Amalie Mellies:** Heiratete den Ziegelmeister *Heinrich Adolf Fillies*. Aus dieser Ehe ging am 22. Oktober 1902 der Sohn *Ernst-August Fillies* hervor.
+* **Ernst August Obermeier genannt Mellies (Der Hoferbe):** Er übernahm als rechtmäßiger Anerbe die Nachfolge auf dem herrschaftlichen Krugsitz Hörste Nr. 31. Er heiratete **Marie Karoline Wilhelmine Nebelung**. Aus dieser Verbindung ging die nachfolgende Schwesternreihe hervor.
+
+### 2. Die Enkelkinder: Die Matrix der pfingstlichen Obermeier-Schwestern
+Aus der Ehe des Hoferben Ernst August und Marie Karoline Nebelung stammte die im 20. Jahrhundert prägende Geschwisterreihe der fünf Obermeier-Schwestern. Biologisch war Friederike Karoline somit deren **leibliche Tante**:
+1. *Martha Obermeier (21.12.1907 – 15.02.1944):* Heiratede ihren leiblichen Cousin 1. Grades Ernst-August Fillies (Mutter von Ernst-Otto Fillies).
+2. *Caroline Obermeir (*1875): Heiratede Friedrich "Fritz" Fillies (Hofbrand-Zäsur 1910 an der Waldstraße).
+3. *Wilma Obermeier (1913–2008):* Heiratede Hans Wiegmann (Die Bielefelder Malerin, Rohrteichstraße 56).
+4. *Frieda Obermeier:* Heiratede den Baumeister Bernhard Nebelung (Nebelung GmbH).
+5. *Erna Obermeier:* Emigrierte in den 1920er-Jahren dauerhaft nach Queens (New York City).
+
+
+## 🔬 Wissenschaftlicher Apparat: Belege und Signaturen
+
+* **[S1] Landesarchiv NRW Abteilung Ostwestfalen-Lippe (Detmold):** Bestand **L 83 A** (Katasteramt Lippe, Hypotheken- und Anerbenakten der Gemeinde Hörste, Hausstätte Nr. 31). Dokumentiert den amtlichen Besitzwechsel des Kruges Mellies und die vertraglich fixierten Bedingungen der beiden aufeinanderfolgenden Ehephasen und Erbteilungen des Ernst Christoph Obermeier genannt Mellies.
+* **[S2] Landesarchiv NRW (Detmold) / Justizakten Lage:** Bestand: **L 83 A** (Amtsgericht Lage, Pflegschafts- und Vormundschaftsakten Hörste Nr. 53). Dokumentiert die finanzielle Überbrückungshilfe durch die vermögende Obermeier-Nachfolgelinie nach dem verheerenden Brand des Fachwerk-Kottens im Jahr 1910.
+* **[S3] Das familiäre Grabmal / Grabstein-Inschriften:** Physisches Monumentaldokument der Familienökonomie. Sichert die exakten Lebensdaten der folgenden Generationsebene: Martha Fillies (21.12.1907 – 15.02.1944) und Ernst-August Fillies (22.10.1902 – 25.10.1961), wodurch das zeitliche Gefüge der aus den beiden Ehen resultierenden Halbcousinen-Verbindung unanfechtbar bewiesen ist.
+
 
 ## 🌾 Das agrarische Fundament: Vollmeier in Billinghausen
 
@@ -46,8 +64,13 @@ Durch den strategischen Zusammenschluss des Vollmeier-Besitzes aus Billinghausen
 * **Die Klosterregister (1488):** *Landesarchiv NRW Abteilung Westfalen (Münster)*, Bestand: **Kloster Marienfeld, Urkunden**, sowie die lippischen Landschatzregister des 15. Jahrhunderts zur Verifizierung der Ur-Wurzeln des Kruges Hörste Nr. 31.
 
 ---
+## 🗺️ Interne Querverweise
 
 ## 🗺️ Interne Querverweise
+* Zur älteren Tochter und dem Ziegelmeister-Zweig: [Friederike Karoline W. A. Mellies](Friederike_Mellies.md) und [Heinrich Adolf Fillies](Heinrich_Adolf_Fillies.md)
+* Zur Enkelgeneration und der Versicherungsleitung in Kassel: [Ernst-August Fillies](Ernst_August_Fillies.md)
+* Zur Enkeltochter und späteren Schwiegertochter: [Martha Obermeier (Fillies)](Martha_Obermeier_Fillies.md)
+* Zur Parallel-Ehe der Tochter Caroline an der Waldstraße: [Friedrich "Fritz" Fillies](Friedrich_Fritz_Fillies.md)
 * Zur Zusammenführung des Ziegelmeistergeldes mit der Tochter Martha (1901): [Linie Fillies](Linie_Fillies)
 * Zur ersten Mellies-Schleife der Geschwistergeneration im Jahr 1844: [Johann Hermann Christian Fillies](Johann_Hermann_Christian_Fillies)
 * Zum Branderbe der Tochter Caroline Obermeir an der Waldstraße: [Lina Fillies](Lina_Fillies)

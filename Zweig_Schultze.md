@@ -18,9 +18,6 @@ Diese Seite dokumentiert die mitteleuropäische Flucht- und Vertriebenenbiografi
 * **Der Widerspruch der Quellen:** Seine offizielle Nachkriegs-Todeserklärung (*Amtsgericht*) fixiert den Todesort starr auf **Stalingrad**. Dies widerspricht jedoch seinen erhaltenen, privaten Briefen. Während ein erster Brief im Sommer 1942 optimistisch behauptete, der Krieg sei "in wenigen Wochen vorbei", zeigt ein zweiter, verzweifelter Abschiedsbrief ("Kümmere dich um die Mädchen") das Bewusstsein des nahenden Endes an einer sich zurückziehenden Front. Er verstarb sehr wahrscheinlich erst in den chaotischen Rückzugsschlachten der Jahre 1943/1944 weiter westlich; die Justiz nutzte "Stalingrad" nach 1945 als bürokratischen Sammelbegriff für im Osten Vermisste.
 * **Das Beziehungsgeheimnis:** Hinter der offiziellen Ehe stand das lebenslange, stille Geheimnis der Großmutter Lilli: Ihre wahre Liebe gehörte nicht Fritz, sondern dessen Bruder Hans Schultze.
 
-### Januar 1945: Die Flucht nach Oberense
-* Mitten im eisigen Winter 1945 musste die junge Witwe Lilli Schultze mit ihren beiden kleinen Töchtern – Heide und Birgit – die lebensgefährliche Flucht aus Tannenwalde nach Westen antreten.
-
 ### Januar 1945: Die Flucht nach Ober-Ense (Hessen)
 Mitten im eisigen Winter 1945 musste die junge Witwe Lilli Schultze mit ihren beiden kleinen Töchtern – Heide und Birgit – die lebensgefährliche Flucht aus Königsberg-Tannenwalde nach Westen antreten.
 
