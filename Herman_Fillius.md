@@ -12,6 +12,8 @@ Diese Seite dokumentiert die älteste historische Erwähnung des Familiennamens 
 * **Erstellungsjahr:** 1612
 * **Wissenschaftliche Edition:** *Die Salbücher der Grafschaft Lippe von 1612*, bearbeitet von Herbert Stöwer und Fritz Verdenhalven, Detmold 1969, **Registernummer 1033** (Kapitel: Dorf Hörste).
 
+
+![alt](images/hermann_fillius.png)
 ---
 
 ## ⚖️ Das sozialrechtliche Dokument: "Herman Fillius ist frey"
