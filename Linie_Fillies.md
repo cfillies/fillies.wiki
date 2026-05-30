@@ -6,7 +6,7 @@ Diese Seite dokumentiert den nachweisbaren Werdegang der väterlichen Stammlinie
 
 ### 1612: Die älteste Wurzel (Herman Fillius)
 * **Quelle:** *Salbücher der Grafschaft Lippe (Amt Lage)*, ediert von Herbert Stöwer und Fritz Verdenhalven, **Registernummer 1033**.
-* **Faktum:** **![Herman Fillius](Herman_Fillius.md)** ist als freier Mann und Kötter (*"Herman Fillius ist frey"*) am Waldrand im Amt Lage steuerlich fixiert. Er leistet Abgaben direkt an die gräfliche Rentkammer im Schloss zu Detmold und ist zu lediglich 3 Tagen Handfrondienst pro Jahr verpflichtet.
+* **Faktum:** **[Herman Fillius](Herman_Fillius)** ist als freier Mann und Kötter (*"Herman Fillius ist frey"*) am Waldrand im Amt Lage steuerlich fixiert. Er leistet Abgaben direkt an die gräfliche Rentkammer im Schloss zu Detmold und ist zu lediglich 3 Tagen Handfrondienst pro Jahr verpflichtet.
 
 ### Ab 1704: Die Stapelager Kirchenbuch-Ära
 * **Quelle:** *Kirchenbücher des reformierten Kirchspiels Stapelage* (Band 1).
