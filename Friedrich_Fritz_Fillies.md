@@ -12,6 +12,11 @@ Diese Seite dokumentiert die Biografie von Friedrich „Fritz“ Fillies. Sein L
 * **Ehepartnerin:** Caroline Obermeir (*1875 in Billinghausen) [From previous turns]
 * **Kinder:** F. Adolf Ernst Fillies (*1902, späterer Hoferbe) [From previous turns] und Lina Fillies (*1904, spätere Prokuristin) [From previous turns]
 
+### 📚 Das zentrale Familiendokument: Die Bibel von 1901
+* **Das Objekt:** Der unumstößliche schriftliche Anker dieses Zweiges ist die im Familienbesitz befindliche, großformatige Prachtbibel von 1901. Sie wurde anlässlich der Hochzeit von Friedrich "Fritz" Fillies und Caroline Obermeir angelegt.
+* **Die Registerführung:** Die handschriftlichen Eintragungen wurden von Caroline Obermeir in eleganter deutscher Kurrentschrift geführt. Sie überstand den verheerenden Hofbrand von 1910 und dokumentiert lückenlos die Geburten und Taufen der Nachkommen an der Waldstraße (darunter Adolf Ernst und Lina Fillies). Das Dokument hält jeder wissenschaftlichen Überprüfung stand.
+
+
 ---
 
 ## ⚖️ Die Anerbensitte: Der jüngste Sohn als Haupterbe

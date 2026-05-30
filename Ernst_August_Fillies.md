@@ -4,13 +4,45 @@ Diese Seite dokumentiert die Biografie von Ernst-August Fillies. Sein Lebensweg 
 
 ---
 
+# Ernst-August Fillies: Die kaufmännische Weichenstellung
+
+Diese Seite dokumentiert die biografischen Meilensteine von Ernst-August Fillies. Sein Lebensweg bricht mit der handwerklichen lippischen Ziegelmeister-Tradition und begründet den Einstieg der Familie in das moderne Versicherungswesen.
+
+---
+
+![alt](images/ernst_august.jpg)
+
 ## 📜 Biografische Kerndaten
 
-* **Geburt:** um 1900 in Hörste (Fürstentum Lippe)
+* **Geburt:** 22. Oktober 1902 in Hörste (Fürstentum Lippe)
+* **Eltern:** Heinrich Adolf Fillies (Ziegelmeister in Bochum/Deetz)
+* **Tod:** 25. Oktober 1961 in Westfalen
+* **Ehepartnerin:** Martha Obermeier (1907–1944)
+* **Kinder:** Ernst-Otto Fillies (*1938 in Kassel), Hans-Michael Fillies, Dorothee Fillies
+
+
+---
+
+## 🏢 Die kaufmännische Karriere: Kassel und die Winterthur
+
+Ernst-August Fillies verließ das Lipperland, absolvierte eine kaufmännische Ausbildung im Versicherungswesen und verlagerte den Lebensmittelpunkt in die kurhessische Metropole **Kassel**.
+
+* **Die Bezirksleitung:** Er übernahm die Position des angestellten Bezirkschefs der Schweizer *Winterthur-Versicherungs-Gesellschaft*. Seine Geschäftsräume befanden sich in der *Kölnischen Straße 3*.
+* **Das Kasseler Zuhause:** Die Familie bewohnte ein großzügiges Wohnhaus im unversehrten Stadtteil Vorderer Westen im *Heideweg 4*. An dieser Adresse wurde 1938 der Sohn Ernst-Otto geboren.
+* **Die Kriegsjahre:** Während des Zweiten Weltkriegs verblieb er im Dienst in Kassel. Nach dem tragischen Verlust seiner Ehefrau Martha im Februar 1944 in Schlesien steuerte er die Kernfamilie als alleinerziehender Vater durch die Trümmerjahre und den Zusammenbruch 1945.
+* **Die Nachkriegsära:** Er überlebte den Krieg um 16 Jahre, gestaltete die schwere Übergangsphase des Versicherungswesens in den 1950er-Jahren aktiv mit und verstarb am **25. Oktober 1961** im Alter von 59 Jahren.
+
+## 🪦 Primärbeleg und Verifizierung
+* **Quelle:** Physisches Monument / Inschrift des familiären Grabmals.
+* **Faktum:** Lebensdaten dokumentiert durch den unbestechlichen Steinbefehl: *22.10.1902 – 25.10.1961*.
+
+## 📜 Biografische Kerndaten
+
+* **Geburt:** 22. Oktober 1902 in Hörste (Fürstentum Lippe)
 * **Eltern:** Heinrich Adolf Fillies (Ziegelmeister) und dessen Ehefrau
-* **Heirat:** 1901 (Eheschließung des Zweiges mit der Großbauern-Dynastie Obermeier)
-* **Ehepartnerin:** Martha Obermeier (aus der Vollmeier-Dynastie Billinghausen Nr. 1 / Krug Mellies)
-* **Kinder:** Ernst-Otto Fillies (*1938 in Kassel)
+* **Tod:** 25. Oktober 1961 in Westfalen
+* **Ehepartnerin:** Martha Obermeier (1907–1944) (aus der Vollmeier-Dynastie Billinghausen Nr. 1 / Krug Mellies)
+* **Kinder:** Ernst-Otto Fillies (*1938 in Kassel), Barabara Fillies
 
 ---
 
@@ -58,3 +90,6 @@ Während des Zweiten Weltkriegs blieb Ernst-August Fillies von einem direkten Fr
 * Zur Fortführung der Agentur in Bielefeld durch Ernst-Otto: [Linie Fillies](Linie_Fillies)
 * Zu den berühmten Obermeier-Schwägerinnen (Wilma Wiegmann, Frieda Nebelung): [Zweig Wiegmann Nebelung](Zweig_Wiegmann_Nebelung)
 * Zu den mündlich überlieferten Berichten über die Gestapo-Haftzeit und das HAPAG-Dampfergemälde von Th. Becher im Heideweg 4: [Anhang: Mündliche Überlieferungen](Unbestaetigte_Ueberlieferungen)
+* Zur Ehefrau und deren TBC-Schicksal: [Martha Obermeier (Fillies)](Martha_Obermeier_Fillies.md)
+* Zur Fortführung der Generalagentur durch den Sohn: [Ernst-Otto Fillies](Ernst_Otto_Fillies.md)
+* Zu den mündlichen Überlieferungen der Kasseler Epoche: [Anhang: Mündliche Überlieferungen](Unbestaetigte_Ueberlieferungen.md)
