@@ -29,7 +29,7 @@ Die Expansion der Reichshauptstadt Berlin im späten 19. und frühen 20. Jahrhun
 
 ### Die Deetzer Stammfolge: Friedrich Wilhelm, Hermann Heinrich und Jürgen Fillies
 Innerhalb der Brandenburger Ziegelmeister-Struktur verfestigte sich eine direkte familiäre Linie, welche die lippische Handwerkskunst über Generationen an den märkischen Haveltonbunkern etablierte:
-* **Der Großvater von Jürgen Fillies (Friedrich Wilhelm Fillies, 1858–1931):** Geboren am 3. Februar 1858 in Hörste als leiblicher, jüngerer Bruder des Urgroßvaters Heinrich Adolf Fillies. Er wanderte in den späten 1880er-Jahren als ausgebildeter Ziegelmeister nach Deetz an der Havel aus, um dort die großindustrielle Produktion Hoffmannscher Ringöfen technisch zu leiten.
+* **Der Großvater von Jürgen Fillies (Friedrich Wilhelm Fillies, 1858–1931):** Geboren am 3. Februar 1858 in Hörste als leiblicher, jüngerer Bruder des Urgroßvaters ![Heinrich Adolf Fillies](Heinrich_Adolf_Fillies). Er wanderte in den späten 1880er-Jahren als ausgebildeter Ziegelmeister nach Deetz an der Havel aus, um dort die großindustrielle Produktion Hoffmannscher Ringöfen technisch zu leiten.
 * **Der Vater (Hermann Heinrich Fillies, 1894–1968):** Geboren am 12. Juli 1894 in Deetz. Er übernahm das hochspezialisierte handwerkliche Wissen seines Vaters Friedrich Wilhelm und leitete als Ziegelmeister über Jahrzehnte die märkischen Dampfziegeleien. Er war der Cousin 1. Grades des Kasseler Bezirkschefs Ernst-August Fillies.
 * **Jürgen Fillies:** Aus der Linie von Hermann Heinrich ging der Sohn Jürgen Fillies (Deetz) hervor. Er war ein direkter Cousin 2. Grades von Ernst-Otto Fillies (Bielefeld).
 

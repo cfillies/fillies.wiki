@@ -23,6 +23,8 @@ Willkommen im digitalen Familienarchiv. Dieses Wiki dokumentiert die historisch 
 17. [Ernst-August Fillies: Die kaufmännische Weichenstellung](Ernst_August_Fillies) – Die Heirat in die Obermeier-Dynastie (1901), die Leitung der Winterthur-Geschäftsstelle in Kassel (Heideweg 4) und die UK-Stellung im Zweiten Weltkrieg.
 18. [Lina Fillies: Die Managerin des Wiederaufbaus](Lina_Fillies) – Die Bewältigung des Hofbrandes von 1910, die jahrzehntelange Führung der Nebelung GmbH als Prokuristin und die testamentarische Weichenstellung für die Pottenhauser Heide 23.
 19. [Ernst Christoph Obermeier: Der Vollmeier und Krüger](Ernst_Christoph_Obermeier) – Der herrschaftliche Stammhof Billinghausen Nr. 1, der Erwerb des historischen Kruges Mellies (1488) im Jahr 1851 und die Keimzelle der Obermeier-Schwestern.
+20. [Friedrich "Fritz" Fillies: Das Branderbe](Friedrich_Fritz_Fillies) – Das lippische Minoratsrecht, die Ehe mit Caroline Obermeir und die Katastrophe des Hofbrandes von 1910 auf der Hausstätte Hörste Nr. 53.
+
 
 
 16. [Kritischer Apparat: Quellen, Signaturen und Primärbelege](Quellen_und_Archive) – Der wissenschaftliche Nachweis sämtlicher Aktenkörper, Kirchenbuch-Bände und Online-Verifizierungen für Jan und Claas.
