@@ -24,7 +24,7 @@ Das im Besitz der Familie Fillies befindliche Land umfasst die wesentlichen land
   1. *Ivar Asmussen* (Ur-Wurzel, * um 1740): Begründete die Katenstelle in der Mitte des 18. Jahrhunderts.
   2. *Asmus Iversen* (ca. 1770–1838): Etablierte die ländliche Stellmacherei auf dem Areal.
   3. *Ivar Asmussen der Ältere* (1805–1882): Steuerte den Hof als Kätner durch die königlich-dänische Epoche der Nieharde.
-  4. *Hans Asmussen* (1844–1921): Vater des späteren Ivar Asmussen. Er betrieb auf dem Areal neben der Landwirtschaft die bedeutende Radmacherei für die umliegenden Dörfer.
+  4. *Hans Asmussen* (1844–1921): Vater des späteren Ivar Asmussen.
   5. *Ivar Asmussen* (Der Jüngere): Letzter aktiver Landwirt der Familie auf diesem Boden vor der Stilllegung des Agrarbetriebes.
 
 ### Die Haushaltsgröße in der landwirtschaftlichen Epoche
