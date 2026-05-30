@@ -68,3 +68,4 @@ Diese Seite dient dem wissenschaftlichen Nachweis sämtlicher in dieser Chronik 
 
 * **Brandenburgisches Ziegeleiwesen (Deetz/Glindow):** [Ziegeleimuseum Glindow / Neue Ziegel-Manufaktur Glindow GmbH](https://ziegeleimuseum-glindow.de). Verwahrt die historischen Listen und Musterbücher der lippischen Wanderarbeiter, die im späten 19. Jahrhundert die Hoffmannschen Ringöfen an der Havel (Deetz und Glindow) leiteten (Zweige Fillies und Mellies).
 * **Ruhrgebiets-Ziegeleiwesen (Bochum):** Bergbau-Archiv im [Deutschen Bergbau-Museum Bochum](https://bergbaumuseum.de). Dokumentiert den Ziegelbedarf der Zechen- und Ringofen-Infrastruktur, die durch lippische Ziegelmeister (Zweig Günther Fillies) betreut wurde.
+

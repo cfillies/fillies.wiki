@@ -20,7 +20,14 @@ Diese Seite dokumentiert die mitteleuropäische Flucht- und Vertriebenenbiografi
 
 ### Januar 1945: Die Flucht nach Oberense
 * Mitten im eisigen Winter 1945 musste die junge Witwe Lilli Schultze mit ihren beiden kleinen Töchtern – Heide und Birgit – die lebensgefährliche Flucht aus Tannenwalde nach Westen antreten.
-* **Die unerträglichen Verhältnisse in Oberense:** Die Flucht führte nach **Oberense (Sauerland, Kreis Soest)**. Obwohl Lilli aus der tief im Raum Ense verwurzelten Handwerkerfamilie **Köhler** stammte (die im übergeordneten katholischen Kirchspiel *St. Lambertus in Bremen bei Werl* registriert ist), kam es auf dem dortigen Bauernhof zu schweren sozialen Konflikten. Die stolze, intellektuelle Königsberger Professorenwitwe wurde von der rauen, misstrauischen Landbevölkerung als mittellose „evakuierte Stadt-Dame“ herablassend behandelt.
+
+### Januar 1945: Die Flucht nach Ober-Ense (Hessen)
+Mitten im eisigen Winter 1945 musste die junge Witwe Lilli Schultze mit ihren beiden kleinen Töchtern – Heide und Birgit – die lebensgefährliche Flucht aus Königsberg-Tannenwalde nach Westen antreten.
+
+### Die Lebensverhältnisse in Ober-Ense bei Korbach
+Die Flucht führte gezielt nach **Ober-Ense (heute ein Ortsteil der Hansestadt Korbach im Landkreis Waldeck-Frankenberg, Hessen)**. Lilli Schultze suchte hier Zuflucht bei der im Raum Korbach ansässigen Familie **Köhler**. 
+
+Auf dem dortigen Hof kam es im Frühjahr 1945 zu schweren menschlichen und sozialen Spannungen. Die vom großstädtisch-akademischen Milieu Königsbergs geprägte Witwe und ihre Töchter lebten unter drückenden, beengten Bedingungen. Die geflüchtete Familie wurde von Teilen der lokalen Bevölkerung distanziert behandelt. 
 
 ### Der Neustart in Bielefeld & das Erbe von Union Knopf
 * **Die Rettung durch Knorr-Bremse:** Ein hochrangiger, industrieller Vertrauter der Berliner *Knorr-Bremse-Führung* (mit dem Fritz Schultze über die Treibstoffforschung vernetzt war) organisierte den Befreiungsschlag. Er holte Lilli und die Töchter mit einem der damals streng reglementierten Privatfahrzeuge aus dem Sauerland heraus und evakuierte sie nach **Bielefeld**.
