@@ -18,5 +18,6 @@
 * [Lina Fillies](Lina_Fillies)
 * [Ernst Christoph Obermeier](Ernst_Christoph_Obermeier)
 * [Friedrich "Fritz" Fillies](Friedrich_Fritz_Fillies)
+* [Die Nebelung-Urahnen](Zweig_Nebelung_Urahnen.md)
 
 * [Kritischer Apparat (Quellen)](Quellen_und_Archive)

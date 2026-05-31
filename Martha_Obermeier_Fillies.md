@@ -12,6 +12,7 @@ Diese Seite dokumentiert die historisch bewiesenen Lebensdaten von Martha Oberme
 * **Ehepartner:** Ernst-August Fillies (1902–1961)
 * **Kinder:** Ernst-Otto Fillies (*1938 in Kassel), Barabara Fillies
 
+![alt](images/martha.jpg)
 ---
 
 ## ⏳ Das Schicksal im Zweiten Weltkrieg: TBC-Erkrankung und Heilstättentod
