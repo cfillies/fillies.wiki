@@ -18,7 +18,7 @@ Diese Seite dokumentiert die Biografie und die ökonomische Bedeutung von Ernst 
 ### 1. Die unmittelbaren Kinder (Ältere Generation des 19. Jahrhunderts)
 Aus der Ehe von Ernst Christoph Obermeier auf dem Krugsitz gingen die unmittelbaren Kinder hervor, darunter:
 * **Friederike Karoline Wilhelmine Amalie Mellies:** Heiratete den Ziegelmeister *Heinrich Adolf Fillies*. Aus dieser Ehe ging am 22. Oktober 1902 der Sohn *Ernst-August Fillies* hervor.
-* **Ernst August Obermeier genannt Mellies (Der Hoferbe):** Er übernahm als rechtmäßiger Anerbe die Nachfolge auf dem herrschaftlichen Krugsitz Hörste Nr. 31. Er heiratete **Marie Karoline Wilhelmine Nebelung**. Aus dieser Verbindung ging die nachfolgende Schwesternreihe hervor.
+* **Ernst August Obermeier genannt Mellies (Der Hoferbe):** Er übernahm als rechtmäßiger Anerbe die Nachfolge auf dem herrschaftlichen Krugsitz Hörste Nr. 31.
 
 ### 2. Die Enkelkinder: Die Matrix der pfingstlichen Obermeier-Schwestern
 Aus der Ehe des Hoferben Ernst August und Marie Karoline Nebelung stammte die im 20. Jahrhundert prägende Geschwisterreihe der fünf Obermeier-Schwestern. Biologisch war Friederike Karoline somit deren **leibliche Tante**:

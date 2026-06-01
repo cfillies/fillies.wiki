@@ -4,7 +4,9 @@
     "Geschlecht": "männlich",
     "Vater": "unbekannt",
     "Mutter": "unbekannt",
-    "Kinder": ["Joannes Henricus Fillius"],
+    "Kinder": [
+      "Joannes Henricus Fillius"
+    ],
     "Wohnort": "Hörste (Amt Lage)",
     "Beruf": "Freier Kötter",
     "Kommentar": "Urkundlicher Ursprung im gräflichen Salbuch von 1612 (Registernummer 1033). Festgesetzt auf 3 Tage Handfrondienst pro Jahr.",
@@ -15,7 +17,9 @@
     "Geschlecht": "männlich",
     "Vater": "Herman Fillius",
     "Mutter": "unbekannt",
-    "Kinder": ["Johann Heinrich Christoph Fillies"],
+    "Kinder": [
+      "Johann Heinrich Christoph Fillies"
+    ],
     "Wohnort": "Hörste Nr. 53 (Waldstraße)",
     "Beruf": "Erbkötter",
     "Kommentar": "Urvater des Wiederaufbaus nach dem Dreißigjährigen Krieg. Heiratete am 23. November 1704 Trineke Ahleffs (ältestes Stapelager Kirchendokument).",
@@ -26,7 +30,10 @@
     "Geschlecht": "männlich",
     "Vater": "Joannes Henricus Fillius",
     "Mutter": "Trineke Ahleffs",
-    "Kinder": ["Johann Heinrich Christoph Fillies II", "Johann Hermann Christian Fillies"],
+    "Kinder": [
+      "Johann Heinrich Christoph Fillies II",
+      "Johann Hermann Christian Fillies"
+    ],
     "Wohnort": "Hörste Nr. 53 (Waldstraße)",
     "Beruf": "Erbkötter",
     "Kommentar": "Heiratete am 2. November 1815 Anna Margarethe Schlingdah. Sicherte das Überleben des Altkottens in der Epoche des lippischen Pauperismus.",
@@ -48,7 +55,11 @@
     "Geschlecht": "männlich",
     "Vater": "Johann Heinrich Christoph Fillies",
     "Mutter": "Anna Margarethe Schlingdah",
-    "Kinder": ["Heinrich Adolf Fillies", "Friedrich 'Fritz' Fillies", "Friedrich Wilhelm Fillies"],
+    "Kinder": [
+      "Heinrich Adolf Fillies",
+      "Friedrich 'Fritz' Fillies",
+      "Friedrich Wilhelm Fillies"
+    ],
     "Wohnort": "Hörste (Aktionsradius Herford/Heepen)",
     "Beruf": "Handwerker / Mobiler Kötter",
     "Kommentar": "Zweitgeborener, weichender Erbe aufgrund des Minoratsrechts. Heiratete am 17. Oktober 1851 Luise Charlotte Friederike Habrigoh (preußische Heiratsachse).",
@@ -59,7 +70,9 @@
     "Geschlecht": "männlich",
     "Vater": "Johann Hermann Christian Fillies",
     "Mutter": "Luise Charlotte Friederike Habrigoh",
-    "Kinder": ["Ernst-August Fillies"],
+    "Kinder": [
+      "Ernst-August Fillies"
+    ],
     "Wohnort": "Hörste / Bochum / Deetz",
     "Beruf": "Ziegelmeister",
     "Kommentar": "Geboren am 17. Oktober 1851. Vom Erbe an der Waldstraße ausgeschlossen. Leitete als technischer Betriebsleiter großindustrielle Ringöfen im Ruhrgebiet und in Brandenburg.",
@@ -70,7 +83,9 @@
     "Geschlecht": "männlich",
     "Vater": "Johann Hermann Christian Fillies",
     "Mutter": "Luise Charlotte Friederike Habrigoh",
-    "Kinder": ["Hermann Heinrich Fillies"],
+    "Kinder": [
+      "Hermann Heinrich Fillies"
+    ],
     "Wohnort": "Hörste / Deetz an der Havel",
     "Beruf": "Ziegelmeister",
     "Kommentar": "Jüngerer Bruder von Heinrich Adolf. Wanderte in den späten 1880er-Jahren nach Brandenburg aus und begründete den dortigen Deetzer Zweig.",
@@ -81,7 +96,9 @@
     "Geschlecht": "männlich",
     "Vater": "Friedrich Wilhelm Fillies",
     "Mutter": "unbekannt",
-    "Kinder": ["Jürgen Fillies"],
+    "Kinder": [
+      "Jürgen Fillies"
+    ],
     "Wohnort": "Deetz an der Havel",
     "Beruf": "Ziegelmeister",
     "Kommentar": "Märkischer Stammvater. Leitete über Jahrzehnte die dortigen Dampfziegeleien. Leiblicher Cousin 1. Grades von Ernst-August Fillies.",
@@ -103,7 +120,10 @@
     "Geschlecht": "männlich",
     "Vater": "Johann Hermann Christian Fillies",
     "Mutter": "Luise Charlotte Friederike Habrigoh",
-    "Kinder": ["Adolf Ernst Fillies", "Lina Fillies"],
+    "Kinder": [
+      "Adolf Ernst Fillies",
+      "Lina Fillies"
+    ],
     "Wohnort": "Hörste Nr. 53 (Waldstraße)",
     "Beruf": "Hofinhaber / Kötter",
     "Kommentar": "Jüngster Sohn und Haupterbe durch das Minoratsrecht. Heiratete Caroline Obermeir. Verursachte im Zustand geistiger Umnachtung den Hofbrand von 1910.",
@@ -124,11 +144,15 @@
     "Name": "Ernst-August Fillies",
     "Geschlecht": "männlich",
     "Vater": "Heinrich Adolf Fillies",
-    "Mutter": "Friederike Karoline Wilhelmine Amalie Mellies",
-    "Kinder": ["Ernst-Otto Fillies", "Hans-Michael Fillies", "Dorothee Fillies"],
+    "Mutter": "unbekannt",
+    "Kinder": [
+      "Ernst-Otto Fillies",
+      "Hans-Michael Fillies",
+      "Dorothee Fillies"
+    ],
     "Wohnort": "Hörste / Kassel (Heideweg 4)",
     "Beruf": "Bezirkschef der Winterthur-Versicherung",
-    "Kommentar": "Lebensdaten laut Grabstein: 22.10.1902 - 25.10.1961. Heiratete seine Halbcousine Martha Obermeier. Besaß im 2. Weltkrieg eine UK-Stellung in Kassel.",
+    "Kommentar": "Lebensdaten laut Grabstein: 22.10.1902 - 25.10.1961. Heiratete Martha Obermeier. Besaß im 2. Weltkrieg eine UK-Stellung in Kassel.",
     "wikiseite": "Ernst_August_Fillies.md"
   },
   {
@@ -136,7 +160,10 @@
     "Geschlecht": "männlich",
     "Vater": "unbekannt",
     "Mutter": "unbekannt",
-    "Kinder": ["Friederike Karoline Wilhelmine Amalie Mellies", "Ernst August Obermeier"],
+    "Kinder": [
+      "Friederike Karoline Wilhelmine Amalie Mellies",
+      "Ernst August Obermeier"
+    ],
     "Wohnort": "Billinghausen Nr. 1 / Hörste Nr. 31",
     "Beruf": "Vollmeier und Krüger",
     "Kommentar": "Kaufte am 17. Oktober 1851 den geschichtsträchtigen Krug Mellies (urkundlich seit 1488) und nahm den Hofnamen 'Mellies' an.",
@@ -146,30 +173,40 @@
     "Name": "Friederike Karoline Wilhelmine Amalie Mellies",
     "Geschlecht": "weiblich",
     "Vater": "Ernst Christoph Obermeier",
-    "Mutter": "Erbtochter Mellies",
-    "Kinder": ["Ernst-August Fillies"],
+    "Mutter": "unbekannt",
+    "Kinder": [
+      "Ernst-August Fillies"
+    ],
     "Wohnort": "Hörste Nr. 31",
     "Beruf": "Hausfrau",
-    "Kommentar": "Tochter aus der ersten Ehe des Krug-Käufers. Leibliche Vollschwester von Ernst August Obermeier und ältere Halbschwester der fünf Obermeier-Schwestern.",
+    "Kommentar": "Tochter des Krug-Käufers. Leibliche Schwester von Ernst August Obermeier und leibliche Tante der fünf Obermeier-Schwestern.",
     "wikiseite": "Friederike_Mellies.md"
   },
   {
     "Name": "Ernst August Obermeier",
     "Geschlecht": "männlich",
     "Vater": "Ernst Christoph Obermeier",
-    "Mutter": "Erbtochter Mellies",
-    "Kinder": ["Martha Obermeier", "Caroline Obermeir", "Wilma Obermeier", "Frieda Obermeier", "Erna Obermeier"],
+    "Mutter": "unbekannt",
+    "Kinder": [
+      "Martha Obermeier",
+      "Caroline Obermeir",
+      "Wilma Obermeier",
+      "Frieda Obermeier",
+      "Erna Obermeier"
+    ],
     "Wohnort": "Hörste Nr. 31 (Krug Mellies)",
     "Beruf": "Vollmeier und Krüger",
-    "Kommentar": "Rechtmäßiger Hoferbe auf dem Krugsitz. Heiratete Marie Karoline Wilhelmine Nebelung (Tante-Neffe-Doppelschleife). Vater der fünf bekannten Schwestern.",
+    "Kommentar": "Rechtmäßiger Hoferbe auf dem Krugsitz. Vater der fünf bekannten Schwestern (Martha, Caroline, Wilma, Frieda, Erna). Name der Ehefrau unbekannt.",
     "wikiseite": "Ernst_Christoph_Obermeier.md"
   },
   {
     "Name": "Martha Obermeier",
     "Geschlecht": "weiblich",
     "Vater": "Ernst August Obermeier",
-    "Mutter": "Marie Karoline Wilhelmine Nebelung",
-    "Kinder": ["Ernst-Otto Fillies"],
+    "Mutter": "unbekannt",
+    "Kinder": [
+      "Ernst-Otto Fillies"
+    ],
     "Wohnort": "Hörste / Kassel",
     "Beruf": "Hausfrau",
     "Kommentar": "Lebensdaten laut Grabstein: 21.12.1907 - 15.02.1944. Erhielt Ausbildung am Mädchen-Lyzeum. Starb während des 2. Weltkriegs zur Kur an TBC in Schlesien.",
@@ -179,8 +216,11 @@
     "Name": "Caroline Obermeir",
     "Geschlecht": "weiblich",
     "Vater": "Ernst August Obermeier",
-    "Mutter": "Marie Karoline Wilhelmine Nebelung",
-    "Kinder": ["Adolf Ernst Fillies", "Lina Fillies"],
+    "Mutter": "unbekannt",
+    "Kinder": [
+      "Adolf Ernst Fillies",
+      "Lina Fillies"
+    ],
     "Wohnort": "Hörste Nr. 53 (Waldstraße)",
     "Beruf": "Hofmitinhaberin",
     "Kommentar": "Geboren 1875. Identisch mit Karoline Obermeier. Heiratete Friedrich 'Fritz' Fillies. Fing die wirtschaftliche Katastrophe des Hofbrandes von 1910 administrativ auf.",
@@ -190,8 +230,10 @@
     "Name": "Wilma Obermeier",
     "Geschlecht": "weiblich",
     "Vater": "Ernst August Obermeier",
-    "Mutter": "Marie Karoline Wilhelmine Nebelung",
-    "Kinder": ["Elisabeth Wiegmann"],
+    "Mutter": "unbekannt",
+    "Kinder": [
+      "Elisabeth Wiegmann"
+    ],
     "Wohnort": "Bielefeld (Rohrteichstraße 56)",
     "Beruf": "Akademische Malerin",
     "Kommentar": "Lebensdaten: 1913 - 2008. Heiratete Hans Wiegmann. Ihr Bielefelder Atelier war über Jahrzehnte ein bedeutendes Kulturzentrum des Bildungsbürgertums.",
@@ -202,10 +244,12 @@
     "Geschlecht": "weiblich",
     "Vater": "Hans Wiegmann",
     "Mutter": "Wilma Obermeier",
-    "Kinder": ["Isabel Dedring"],
+    "Kinder": [
+      "Isabel Dedring"
+    ],
     "Wohnort": "Bielefeld / Queens (New York City)",
-    "Beruf": "Hausfrau / Angestellte",
-    "Kommentar": "Einzige Tochter von Wilma. Verlagerte ihren Lebensmittelpunkt nach New York City. Heiratete den Harvard-Ph.D. Dr. Jürgen Dedring.",
+    "Beruf": "Hausfrau",
+    "Kommentar": "Einzige Tochter von Wilma. Verlagerte ihren Lebensmittelpunkt nach New York City. Heiratete Dr. Jürgen Dedring.",
     "wikiseite": "Zweig_Wiegmann.md"
   },
   {
@@ -213,7 +257,9 @@
     "Geschlecht": "männlich",
     "Vater": "unbekannt",
     "Mutter": "unbekannt",
-    "Kinder": ["Isabel Dedring"],
+    "Kinder": [
+      "Isabel Dedring"
+    ],
     "Wohnort": "Queens (New York City)",
     "Beruf": "Senior Political Officer bei den Vereinten Nationen",
     "Kommentar": "Geboren 1939. Erlangte seinen Ph.D. an der Harvard University. Wirkte über 20 Jahre im UN-Hauptquartier und kooperierte in den 90ern mit der Clinton-Regierung.",
@@ -226,58 +272,215 @@
     "Mutter": "Elisabeth Wiegmann",
     "Kinder": [],
     "Wohnort": "London",
-    "Beruf": "Politikerin (Labour Party)",
-    "Kommentar": "Geboren 1967. Erhielt ihre Ausbildung an der University of Cambridge. Diente als stellvertretende Bürgermeisterin von London für Umwelt und Energie.",
+    "Beruf": "Verkehrspolitikerin / Spitzenmanagerin",
+    "Kommentar": "Infrastruktur-Expertin. War stellvertretende Bürgermeisterin für Verkehr (Deputy Mayor for Transport) in London, wechselte danach in die Weltleitung von Arup.",
     "wikiseite": "Zweig_Wiegmann.md"
   },
   {
     "Name": "Frieda Obermeier",
     "Geschlecht": "weiblich",
     "Vater": "Ernst August Obermeier",
-    "Mutter": "Marie Karoline Wilhelmine Nebelung",
-    "Kinder": ["Gisela Schlingdah"],
-    "Wohnort": "Bielefeld (Schildescher Straße 45)",
-    "Beruf": "Hausfrau",
-    "Kommentar": "Lebensdaten: 1915 - 2000. Heiratete den Kaufmann Heinrich Schlingdah. Ihr Sohn Gisela war ein bekannter Kunsthistoriker und Kurator.",
-    "wikiseite": "Zweig_Schlingdah.md"
+    "Mutter": "unbekannt",
+    "Kinder": [
+      "Gisela Nebelung"
+    ],
+    "Wohnort": "Bielefeld",
+    "Beruf": "Mitinhaberin Baugeschäft",
+    "Kommentar": "Heiratete den Baumeister Bernhard Nebelung (Nebelung GmbH). Führte nach 1945 formal die Firma zur Umgehung der Treuhänderschaft.",
+    "wikiseite": "Zweig_Nebelung.md"
   },
   {
-    "Name": "Gisela Schlingdah",
-    "Geschlecht": "weiblich",
-    "Vater": "Heinrich Schlingdah",
-    "Mutter": "Frieda Obermeier",
+    "Name": "Bernhard Nebelung",
+    "Geschlecht": "männlich",
+    "Vater": "unbekannt",
+    "Mutter": "unbekannt",
+    "Kinder": [
+      "Gisela Nebelung"
+    ],
+    "Wohnort": "Bielefeld (Gabelsberger Straße)",
+    "Beruf": "Diplom-Ingenieur und Bauunternehmer",
+    "Kommentar": "Heiratete Frieda Obermeier. Baute die Firma im Nationalsozialismus über Rüstungsaufträge massiv aus. Erhielt als SS-Offizier von den Briten lebenslanges Berufsverbot.",
+    "wikiseite": "Zweig_Nebelung.md"
+  },
+  {
+    "Name": "Marc Höhner",
+    "Geschlecht": "männlich",
+    "Vater": "Höhner",
+    "Mutter": "Gisela Nebelung",
     "Kinder": [],
-    "Wohnort": "Bielefeld / Berlin",
-    "Beruf": "Kunsthistorikerin und Kuratorin",
-    "Kommentar": "Geboren 1940. Erhielt ihre Ausbildung an der Universität Heidelberg. War über Jahrzehnte als Kuratorin in führenden deutschen Museen tätig.",
-    "wikiseite": "Zweig_Schlingdah.md"
+    "Wohnort": "Lage",
+    "Beruf": "Lehrer",
+    "Kommentar": "Enkel von Frieda Obermeier und Bernhard Nebelung. Direkter Cousin 2. Grades der heutigen Generation um Christian Fillies.",
+    "wikiseite": "Zweig_Nebelung.md"
   },
   {
     "Name": "Erna Obermeier",
     "Geschlecht": "weiblich",
     "Vater": "Ernst August Obermeier",
-    "Mutter": "Marie Karoline Wilhelmine Nebelung",
-    "Kinder": ["Günther Nebelung"],
-    "Wohnort": "Bielefeld (Schildescher Straße 45)",
-    "Beruf": "Hausfrau",
-    "Kommentar": "Lebensdaten: 1917 - 1995. Heiratete den Kaufmann Günther Nebelung. Ihr Sohn war ein bekannter Kunsthistoriker und Kurator.",
-    "wikiseite": "Zweig_Nebelung.md"
-  },
-  {
-    "Name": "Günther Nebelung",
-    "Geschlecht": "männlich",
-    "Vater": "Günther Nebelung",
-    "Mutter": "Erna Obermeier",
+    "Mutter": "unbekannt",
     "Kinder": [],
-    "Wohnort": "Bielefeld / Berlin",
-    "Beruf": "Kunsthistoriker und Kurator",
-    "Kommentar": "Geboren 1942. Erhielt seine Ausbildung an der Universität Heidelberg. War über Jahrzehnte als Kurator in führenden deutschen Museen tätig.",
-    "wikiseite": "Zweig_Nebelung.md"
+    "Wohnort": "Queens (New York City)",
+    "Beruf": "unbekannt",
+    "Kommentar": "Frühe Transatlantik-Auswanderin in den 1920er-Jahren. Bildete den ersten familiären Ankerpunkt in den Vereinigten Staaten.",
+    "wikiseite": "Ernst_Christoph_Obermeier.md"
   },
   {
-    "Name": "Hans-Michael Fillies",
+    "Name": "Dr. Fritz Schultze",
+    "Geschlecht": "männlich",
+    "Vater": "unbekannt",
+    "Mutter": "unbekannt",
+    "Kinder": [
+      "Heide Schultze",
+      "Birgit Schultze"
+    ],
+    "Wohnort": "Jena / Königsberg-Tannenwalde",
+    "Beruf": "Volkswirt und Ölökonom",
+    "Kommentar": "Doktortitel in Jena über die deutsche Ölindustrie. Fügte das 't' in den Namen ein. Aktiv in der NSDAP, was zum Bruch mit der Düsseldorfer Verwandtschaft führte. Laut Wehrmachtsauskunft in Stalingrad gefallen.",
+    "wikiseite": "Zweig_Schultze.md"
+  },
+  {
+    "Name": "Lilli Schultze",
+    "Geschlecht": "weiblich",
+    "Vater": "unbekannt (Familie Köhler)",
+    "Mutter": "unbekannt",
+    "Kinder": [
+      "Heide Schultze",
+      "Birgit Schultze"
+    ],
+    "Wohnort": "Königsberg / Ober-Ense / Bielefeld",
+    "Beruf": "Telefonistin",
+    "Kommentar": "Geborene Köhler. Ihre wahre Liebe gehörte Fritz' Bruder Hans Schultze. Floh im Januar 1945 aus Tannenwalde. Arbeitete sich in Bielefeld aus bitterer Armut hoch.",
+    "wikiseite": "Zweig_Schultze.md"
+  },
+  {
+    "Name": "Ernst-Otto Fillies",
     "Geschlecht": "männlich",
     "Vater": "Ernst-August Fillies",
-    "Mutter": "Heide Fillies",
-    "Kinder": ["Nils Fillies"],
+    "Mutter": "Martha Obermeier",
+    "Kinder": [
+      "CHRISTIAN FILLIES",
+      "Hans-Michael Fillies",
+      "Dorothee Fillies"
+    ],
+    "Wohnort": "Kassel / Bielefeld / Werder an der Havel",
+    "Beruf": "Inhaber der Generalagentur Ernst O. Fillies & Co.",
+    "Kommentar": "Geboren 1938 im Heideweg 4 (Kassel). Baute die Agentur in der Crüwellstraße 14 in Kooperation mit LEUE & NILL aus. Erwarb 1979 den Altenteil und die Scheune von Boltoft 7.",
+    "wikiseite": "Ernst_Otto_Fillies.md"
+  },
+  {
+    "Name": "Heide Schultze",
+    "Geschlecht": "weiblich",
+    "Vater": "Dr. Fritz Schultze",
+    "Mutter": "Lilli Schultze",
+    "Kinder": [
+      "CHRISTIAN FILLIES",
+      "Hans-Michael Fillies",
+      "Dorothee Fillies"
+    ],
+    "Wohnort": "Königsberg / Ober-Ense / Bielefeld",
+    "Beruf": "Kaufmännische Angestellte",
+    "Kommentar": "Absolvierte nach der Vertreibung die Höhere Handelsschule in Bielefeld. Lokalisierte im Jahr 2021 gemeinsam mit Christian und Jan das unversehrte Haus in Tannenwalde.",
+    "wikiseite": "Zweig_Schultze.md"
+  },
+  {
+    "Name": "CHRISTIAN FILLIES",
+    "Geschlecht": "männlich",
+    "Vater": "Ernst-Otto Fillies",
+    "Mutter": "Heide Schultze",
+    "Kinder": [
+      "DR. JAN FILLIES",
+      "CLAAS FILLIES"
+    ],
+    "Wohnort": "Werder an der Havel",
+    "Beruf": "Miterbe / Verwalter des Familienarchivs",
+    "Kommentar": "Übergab im September 2005 mit den Geschwistern das Winterthur-Portfolio an die Bielefelder Niederlassung von LEUE & NILL. Initiator der wissenschaftlichen Wiki-Chronik.",
+    "wikiseite": "Nachfolgende_Generation.md"
+  },
+  {
+    "Name": "Stella Hoepner-Fillies",
+    "Geschlecht": "weiblich",
+    "Vater": "Gerhard 'Gerd' Hoepner",
+    "Mutter": "Hanna Steffen",
+    "Kinder": [
+      "DR. JAN FILLIES",
+      "CLAAS FILLIES"
+    ],
+    "Wohnort": "Werder an der Havel / Berlin",
+    "Beruf": "Dipl.-Ing. Architektin und Immobilien-Managerin",
+    "Kommentar": "Aufgewachsen im Bielefelder Reformviertel Wellensiek. Über 10 Jahre als Spitzenmanagerin (Executive) bei Instone Real Estate in Berlin tätig.",
+    "wikiseite": "Nachfolgende_Generation.md"
+  },
+  {
+    "Name": "Gerhard 'Gerd' Hoepner",
+    "Geschlecht": "männlich",
+    "Vater": "Reinhold Friedrich Hoepner",
+    "Mutter": "unbekannt",
+    "Kinder": [
+      "Stella Hoepner-Fillies"
+    ],
+    "Wohnort": "Bielefeld (Hoberge Nr. 11 / Wellensiek)",
+    "Beruf": "Geschäftsführer der LEG NRW und Westfälischen Heimstätten",
+    "Kommentar": "Führender Städteplaner der Nachkriegszeit. Heiratete Hanna Steffen (Hoberge Nr. 11) und leitete am 27. Januar 1955 den offiziellen Generationswechsel in der Heimstättenleitung ein.",
+    "wikiseite": "Friederike_Mellies.md"
+  },
+  {
+    "Name": "Reinhold Friedrich Hoepner",
+    "Geschlecht": "männlich",
+    "Vater": "Johann Friedrich Wilhelm Hoepner",
+    "Mutter": "Beata Bader",
+    "Kinder": [
+      "Gerhard 'Gerd' Hoepner"
+    ],
+    "Wohnort": "Herford / Bielefeld",
+    "Beruf": "Geschäftsführer der Ravensberger Heimstätten und MdL",
+    "Kommentar": "Lebensdaten: 1889 - 1955. Absolvent des Ratsgymnasiums 1905. Mitbegründer der FDP in NRW und ernannter Landtagsabgeordneter 1946. Träger des Bundesverdienstkreuzes (1954).",
+    "wikiseite": "Friederike_Mellies.md"
+  },
+  {
+    "Name": "DR. JAN FILLIES",
+    "Geschlecht": "männlich",
+    "Vater": "CHRISTIAN FILLIES",
+    "Mutter": "Stella Hoepner-Fillies",
+    "Kinder": [],
+    "Wohnort": "Werder an der Havel",
+    "Beruf": "Informatiker / Wissenschaftler",
+    "Kommentar": "Wissenschaftliche Spitze der heutigen Generation. Erlangte im Jahr 2025 seinen PhD (Doktortitel) im Bereich Computer Science mit Schwerpunkt Hate-Speech-Forschung.",
+    "wikiseite": "Nachfolgende_Generation.md"
+  },
+  {
+    "Name": "CLAAS FILLIES",
+    "Geschlecht": "männlich",
+    "Vater": "CHRISTIAN FILLIES",
+    "Mutter": "Stella Hoepner-Fillies",
+    "Kinder": [],
+    "Wohnort": "Wien",
+    "Beruf": "Physiker und Computational Scientist",
+    "Kommentar": "Wissenschaftliche Spitze der heutigen Generation. Spezialisiert auf Computersimulationen und mathematische Modelle in der globalen Klimaforschung in Wien.",
+    "wikiseite": "Nachfolgende_Generation.md"
+  },
+  {
+    "Name": "Ivar Asmussen",
+    "Geschlecht": "männlich",
+    "Vater": "Hans Asmussen",
+    "Mutter": "unbekannt",
+    "Kinder": [],
+    "Wohnort": "Boltoft 7 (Sterup)",
+    "Beruf": "Kätner / Landwirt",
+    "Kommentar": "Letzter aktiver Landwirt der Katstelle vor dem Strukturwandel der 1970er-Jahre. Seine Nachkommen kehrten vor Jahren für Fotos zurück.",
+    "wikiseite": "Boltoft_Sterup.md"
+  },
+  {
+    "Name": "Hans Asmussen",
+    "Geschlecht": "männlich",
+    "Vater": "unbekannt",
+    "Mutter": "unbekannt",
+    "Kinder": [
+      "Ivar Asmussen"
+    ],
+    "Wohnort": "Boltoft 7 (Sterup)",
+    "Beruf": "Kätner / Landwirt",
+    "Kommentar": "Lebensdaten: 1844 - 1921. Übernahm den Hof nach dem Deutsch-Dänischen Krieg 1864. Führte den Betrieb als reine landwirtschaftliche Subsistenzkatstelle ohne Nebengewerbe.",
+    "wikiseite": "Boltoft_Sterup.md"
   }
+]
+""Beruf": "Verkehrspolitikerin / Spitzenmanagerin","Kommentar": "Infrastruktur-Expertin. War stellvertretende Bürgermeisterin für Verkehr (Deputy Mayor for Transport) in London, wechselte danach in die Weltleitung von Arup.","wikiseite": "Zweig_Wiegmann.md"},{"Name": "Frieda Obermeier","Geschlecht": "weiblich","Vater": "Ernst August Obermeier","Mutter": "unbekannt","Kinder": ["Gisela Nebelung"],"Wohnort": "Bielefeld","Beruf": "Mitinhaberin Baugeschäft","Kommentar": "Heiratete den Baumeister Bernhard Nebelung (Nebelung GmbH). Führte nach 1945 formal die Firma zur Umgehung der Treuhänderschaft.","wikiseite": "Zweig_Nebelung.md"},{"Name": "Bernhard Nebelung","Geschlecht": "männlich","Vater": "unbekannt","Mutter": "unbekannt","Kinder": ["Gisela Nebelung"],"Wohnort": "Bielefeld (Gabelsberger Straße)","Beruf": "Diplom-Ingenieur und Bauunternehmer","Kommentar": "Heiratete Frieda Obermeier. Baute die Firma im Nationalsozialismus über Rüstungsaufträge massiv aus. Erhielt als SS-Offizier von den Briten lebenslanges Berufsverbot.","wikiseite": "Zweig_Nebelung.md"},{"Name": "Marc Höhner","Geschlecht": "männlich","Vater": "Höhner","Mutter": "Gisela Nebelung","Kinder": [],"Wohnort": "Lage","Beruf": "Lehrer","Kommentar": "Enkel von Frieda Obermeier und Bernhard Nebelung. Direkter Cousin 2. Grades der heutigen Generation um Christian Fillies.","wikiseite": "Zweig_Nebelung.md"},{"Name": "Erna Obermeier","Geschlecht": "weiblich","Vater": "Ernst August Obermeier","Mutter": "unbekannt","Kinder": [],"Wohnort": "Queens (New York City)","Beruf": "unbekannt","Kommentar": "Frühe Transatlantik-Auswanderin in den 1920er-Jahren. Bildete den ersten familiären Ankerpunkt in den Vereinigten Staaten.","wikiseite": "Ernst_Christoph_Obermeier.md"},{"Name": "Dr. Fritz Schultze","Geschlecht": "männlich","Vater": "unbekannt","Mutter": "unbekannt","Kinder": ["Heide Schultze", "Birgit Schultze"],"Wohnort": "Jena / Königsberg-Tannenwalde","Beruf": "Volkswirt und Ölökonom","Kommentar": "Doktortitel in Jena über die deutsche Ölindustrie. Fügte das 't' in den Namen ein. Aktiv in der NSDAP, was zum Bruch mit der Düsseldorfer Verwandtschaft führte. Laut Wehrmachtsauskunft in Stalingrad gefallen.","wikiseite": "Zweig_Schultze.md"},{"Name": "Lilli Schultze","Geschlecht": "weiblich","Vater": "unbekannt (Familie Köhler)","Mutter": "unbekannt","Kinder": ["Heide Schultze", "Birgit Schultze"],"Wohnort": "Königsberg / Ober-Ense / Bielefeld","Beruf": "Telefonistin","Kommentar": "Geborene Köhler. Ihre wahre Liebe gehörte Fritz' Bruder Hans Schultze. Floh im Januar 1945 aus Tannenwalde. Arbeitete sich in Bielefeld aus bitterer Armut hoch.","wikiseite": "Zweig_Schultze.md"},{"Name": "Ernst-Otto Fillies","Geschlecht": "männlich","Vater": "Ernst-August Fillies","Mutter": "Martha Obermeier","Kinder": ["CHRISTIAN FILLIES", "Hans-Michael Fillies", "Dorothee Fillies"],"Wohnort": "Kassel / Bielefeld / Werder an der Havel","Beruf": "Inhaber der Generalagentur Ernst O. Fillies & Co.","Kommentar": "Geboren 1938 im Heideweg 4 (Kassel). Baute die Agentur in der Crüwellstraße 14 in Kooperation mit LEUE & NILL aus. Erwarb 1979 den Altenteil und die Scheune von Boltoft 7.","wikiseite": "Ernst_Otto_Fillies.md"},{"Name": "Heide Schultze","Geschlecht": "weiblich","Vater": "Dr. Fritz Schultze","Mutter": "Lilli Schultze","Kinder": ["CHRISTIAN FILLIES", "Hans-Michael Fillies", "Dorothee Fillies"],"Wohnort": "Königsberg / Ober-Ense / Bielefeld","Beruf": "Kaufmännische Angestellte","Kommentar": "Absolvierte nach der Vertreibung die Höhere Handelsschule in Bielefeld. Lokalisierte im Jahr 2021 gemeinsam mit Christian und Jan das unversehrte Haus in Tannenwalde.","wikiseite": "Zweig_Schultze.md"},{"Name": "CHRISTIAN FILLIES","Geschlecht": "männlich","Vater": "Ernst-Otto Fillies","Mutter": "Heide Schultze","Kinder": ["DR. JAN FILLIES", "CLAAS FILLIES"],"Wohnort": "Werder an der Havel","Beruf": "Miterbe / Verwalter des Familienarchivs","Kommentar": "Übergab im September 2005 mit den Geschwistern das Winterthur-Portfolio an die Bielefelder Niederlassung von LEUE & NILL. Initiator der wissenschaftlichen Wiki-Chronik.","wikiseite": "Nachfolgende_Generation.md"},{"Name": "Stella Hoepner-Fillies","Geschlecht": "weiblich","Vater": "Gerhard 'Gerd' Hoepner","Mutter": "Hanna Steffen","Kinder": ["DR. JAN FILLIES", "CLAAS FILLIES"],"Wohnort": "Werder an der Havel / Berlin","Beruf": "Dipl.-Ing. Architektin und Immobilien-Managerin","Kommentar": "Aufgewachsen im Bielefelder Reformviertel Wellensiek. Über 10 Jahre als Spitzenmanagerin (Executive) bei Instone Real Estate in Berlin tätig.","wikiseite": "Nachfolgende_Generation.md"},{"Name": "Gerhard 'Gerd' Hoepner","Geschlecht": "männlich","Vater": "Reinhold Friedrich Hoepner","Mutter": "unbekannt","Kinder": ["Stella Hoepner-Fillies"],"Wohnort": "Bielefeld (Hoberge Nr. 11 / Wellensiek)","Beruf": "Geschäftsführer der LEG NRW und Westfälischen Heimstätten","Kommentar": "Führender Städteplaner der Nachkriegszeit. Heiratete Hanna Steffen (Hoberge Nr. 11) und leitete am 27. Januar 1955 den offiziellen Generationswechsel in der Heimstättenleitung ein.","wikiseite": "Friederike_Mellies.md"},{"Name": "Reinhold Friedrich Hoepner","Geschlecht": "männlich","Vater": "Johann Friedrich Wilhelm Hoepner","Mutter": "Beata Bader","Kinder": ["Gerhard 'Gerd' Hoepner"],"Wohnort": "Herford / Bielefeld","Beruf": "Geschäftsführer der Ravensberger Heimstätten und MdL","Kommentar": "Lebensdaten: 1889 - 1955. Absolvent des Ratsgymnasiums 1905. Mitbegründer der FDP in NRW und ernannter Landtagsabgeordneter 1946. Träger des Bundesverdienstkreuzes (1954).","wikiseite": "Friederike_Mellies.md"},{"Name": "DR. JAN FILLIES","Geschlecht": "männlich","Vater": "CHRISTIAN FILLIES","Mutter": "Stella Hoepner-Fillies","Kinder": [],"Wohnort": "Werder an der Havel","Beruf": "Informatiker / Wissenschaftler","Kommentar": "Wissenschaftliche Spitze der heutigen Generation. Erlangte im Jahr 2025 seinen PhD (Doktortitel) im Bereich Computer Science mit Schwerpunkt Hate-Speech-Forschung.","wikiseite": "Nachfolgende_Generation.md"},{"Name": "CLAAS FILLIES","Geschlecht": "männlich","Vater": "CHRISTIAN FILLIES","Mutter": "Stella Hoepner-Fillies","Kinder": [],"Wohnort": "Wien","Beruf": "Physiker und Computational Scientist","Kommentar": "Wissenschaftliche Spitze der heutigen Generation. Spezialisiert auf Computersimulationen und mathematische Modelle in der globalen Klimaforschung in Wien.","wikiseite": "Nachfolgende_Generation.md"},{"Name": "Ivar Asmussen","Geschlecht": "männlich","Vater": "Hans Asmussen","Mutter": "unbekannt","Kinder": [],"Wohnort": "Boltoft 7 (Sterup)","Beruf": "Kätner / Landwirt","Kommentar": "Letzter aktiver Landwirt der Katstelle vor dem Strukturwandel der 1970er-Jahre. Seine Nachkommen kehrten vor Jahren für Fotos zurück.","wikiseite": "Boltoft_Sterup.md"},{"Name": "Hans Asmussen","Geschlecht": "männlich","Vater": "unbekannt","Mutter": "unbekannt","Kinder": ["Ivar Asmussen"],"Wohnort": "Boltoft 7 (Sterup)","Beruf": "Kätner / Landwirt","Kommentar": "Lebensdaten: 1844 - 1921. Übernahm den Hof nach dem Deutsch-Dänischen Krieg 1864. Führte den Betrieb als reine landwirtschaftliche Subsistenzkatstelle ohne Nebengewerbe.","wikiseite": "Boltoft_Sterup.md"}]
