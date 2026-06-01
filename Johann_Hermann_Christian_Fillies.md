@@ -11,7 +11,7 @@ Diese Seite dokumentiert die detaillierte Biografie und die strategische Bedeutu
 * **Eltern:** Johann Heinrich Christoph Fillies (1787–1859) und Anna Margarethe Schlingdah (1791–1859)
 * **Heirat:** 17. Oktober 1851 in Stapelage
 * **Ehepartnerin:** Luise Charlotte Friederike Habrigoh (in preußischen Zivilakten oft *Havergoh* oder *Habergo*)
-
+* **Kinder:** [Heinrich Adolf Fillies](Heinrich_Adolf_Fillies) und [Friedrich Wilhelm Fillies](Ziegelmeister_Zweige) und .. 
 ---
 
 ## ⚖️ Das Minorat und das Schicksal des weichenden Erben
@@ -36,7 +36,7 @@ Am **17. Oktober 1851** schloss Johann Hermann Christian Fillies die Ehe mit **L
 ## 🏭 Das Fundament der Ziegelmeister-Dynastie
 
 Die historisch bemerkenswerteste Koinzidenz liegt exakt auf dem Hochzeitsdatum der Familie: Am Tag der Eheschließung, dem **17. Oktober 1851**, wurde der Sohn **Heinrich Adolf Fillies** in Stapelage geboren.
-Ein jüngerer Sohn war ![Friedrich Wilhelm Fillies](Ziegelmeister_Zweige)
+Ein jüngerer Sohn war [Friedrich Wilhelm Fillies](Ziegelmeister_Zweige)
 
 * **Der Kulturwechsel:** Da Johann Hermann Christian Fillies als mobiler Handwerker an der Grenze zwischen Lippe und Preußen agieren musste, vermittelte er seinen Kindern eine völlig neue Lebensweise. Nicht mehr der Besitz von unfreiem Agrarboden zählte, sondern die handwerkliche und geografische Mobilität.
 * **Die Auswirkung:** Diese Prägung erlaubte es seinem Sohn Heinrich Adolf Fillies, die landlose Scholle endgültig zu verlassen. Er erlernte das hochinnovative Handwerk der industriellen Ringöfen und stieg zu jenem hochbezahlten Ziegelmeister auf, der später die Großproduktionen in **Bochum (Ruhrgebiet)** und **Deetz (Brandenburg)** leitete.
