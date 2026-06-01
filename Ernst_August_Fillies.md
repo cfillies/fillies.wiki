@@ -83,11 +83,14 @@ Während des Zweiten Weltkriegs blieb Ernst-August Fillies von einem direkten Fr
 * **Quelle:** *Bundesarchiv (Abt. PA, ehem. Wehrmachtsauskunftsstelle WASt)* sowie regionale Notdienst-Verzeichnisse der Stadt Kassel.
 * **Faktum:** Fehlen eines aktiven Truppen-Stammrollen-Eintrags bei gleichzeitiger Erfassung in den zivilen Pflichtdienstregistern zur Aufrechterhaltung der regionalen Wirtschaftsorganisation in Kassel.
 
+## 🏢 Die kaufmännische Karriere: Von Kassel zur Firmengründung
+
+* **Die Nachkriegs-Gründung (Fillies & Co.):** In der Wiederaufbauphase nach 1945 nutzte er seine umfassende Branchenexpertise und gründete die eigenständige Makler- und Agenturgesellschaft **Fillies & Co.** im westfälischen Raum. Er gestaltete die Transformation des Versicherungswesens in den 1950er-Jahren aktiv mit und leitete das Unternehmen bis zu seinem plötzlichen Tod am **25. Oktober 1961** im Alter von 59 Jahren.
+
 ---
 
 ## 🗺️ Interne Querverweise
 * Zum Vater und dessen Ziegelmeister-Aufstieg: [Heinrich Adolf Fillies](Heinrich_Adolf_Fillies)
-* Zur Fortführung der Agentur in Bielefeld durch Ernst-Otto: [Linie Fillies](Linie_Fillies)
 * Zu den berühmten Obermeier-Schwägerinnen (Wilma Wiegmann, Frieda Nebelung): [Zweig Wiegmann Nebelung](Zweig_Wiegmann_Nebelung)
 * Zu den mündlich überlieferten Berichten über die Gestapo-Haftzeit und das HAPAG-Dampfergemälde von Th. Becher im Heideweg 4: [Anhang: Mündliche Überlieferungen](Unbestaetigte_Ueberlieferungen)
 * Zur Ehefrau und deren TBC-Schicksal: [Martha Obermeier (Fillies)](Martha_Obermeier_Fillies)

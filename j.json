@@ -367,15 +367,13 @@
     "Ehepartner": "Lilli Schultze",
     "Vater": "unbekannt",
     "Mutter": "unbekannt",
-    "Kinder": [
-      "Heide Schultze",
-      "Birgit Schultze"
-    ],
-    "Wohnort": "Jena / Königsberg-Tannenwalde",
+    "Kinder": ["Heide Schultze", "Birgit Schultze"],
+    "Wohnort": "Jena / Düsseldorf / Königsberg-Tannenwalde",
     "Beruf": "Volkswirt und Ölökonom",
-    "Kommentar": "Doktortitel in Jena über die deutsche Ölindustrie. Fügte das 't' in den Namen ein. Aktiv in der NSDAP, was zum Bruch mit der Düsseldorfer Verwandtschaft führte. Laut Wehrmachtsauskunft in Stalingrad gefallen.",
+    "Kommentar": "Promovierte in Düsseldorf als Volkswirt über die Zukunft der deutschen Ölindustrie. Trat aktiv in die NSDAP ein, was zum unheilbaren Bruch mit der bürgerlich-antifaschistischen Düsseldorfer Verwandtschaft seiner Frau führte. Laut Wehrmachtsauskunft in Stalingrad gefallen.",
     "wikiseite": "Zweig_Schultze.md"
-  },
+  }
+
   {
     "Name": "Lilli Schultze",
     "Geschlecht": "weiblich",
