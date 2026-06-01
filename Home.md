@@ -55,7 +55,7 @@ graph TD
     HAF[Heinrich Adolf Fillies<br><i>geb. 1851 - Ziegelmeister</i>]:::fillies
     FWF[Friedrich Wilhelm Fillies<br><i>geb. 1858 - Ziegelmeister Deetz</i>]:::fillies
     HHF[Hermann Heinrich Fillies<br><i>geb. 1894 - Ziegelmeister Deetz</i>]:::fillies
-    JF[Jürgen Fillies<br><i>Deetz - Phänotyp-Ähnlichkeit</i>]:::fillies
+    JF[Jürgen Fillies<br><i>Deetz</i>]:::fillies
     FFF[Friedrich 'Fritz' Fillies<br><i>geb. 1868 - Hofbrand 1910</i>]:::fillies
     LF[Lina Fillies<br><i>geb. 1904 - Prokuristin Nebelung GmbH</i>]:::fillies
     EAF[Ernst-August Fillies<br><i>geb. 1902 - gest. 1961 - Gründer Fillies - Co</i>]:::fillies
@@ -80,7 +80,7 @@ graph TD
     %% --- LINIE NEBELUNG ---
     ZN[Zimmermeister Nebelung<br><i>19. Jh. - Lippischer Urahn</i>]:::nebelung
     BN_Vater[Baumeister Nebelung<br><i>Expansion nach Bielefeld</i>]:::nebelung
-    BN[Bernhard Nebelung<br><i>Dipl.-Ing. - SS-Offizier - Berufsverbot</i>]:::nebelung
+    BN[Bernhard Nebelung<br><i>Dipl.-Ing.</i>]:::nebelung
     MH[Marc Höhner<br><i>Lehrer in Lage - Cousin 2. Grades</i>]:::nebelung
 
     %% --- LINIE HOEPNER / STEFFEN ---
@@ -168,4 +168,89 @@ graph TD
     FS --> BS
     HS == Verheiratet ==> EOF
     BS == Verheiratet ==> MD
+```
+
+
+
+```text
+                                  [STAMMBAUM DER FAMILIENLINIEN]
+                                  ==============================
+
+   [LINIE HOEPNER / STEFFEN]                                           [LINIE FILLIES / AGRAR-URSTAMM]
+   Caspar Heinrich Hoepner                                             Herman Fillius (Salbuch 1612)
+   oo A. M. Elsabein Tiemann                                                         │
+             │                                                                       ▼
+             ▼ (Sohn)                                                  Joannes Henricus Fillius (1704)
+   Johann Friedrich Wilhelm (*1804)                                                  │
+             │                                                                       ▼
+             ▼ (Sohn)                                                  Johann Heinrich Christoph (1787)
+   Johann Heinrich Hoepner (1822-1867)                                 oo Anna Margarethe Schlingdah
+   oo 1848 Anne Marie Luise Huchzermeyer                                             │
+             │                                                 ┌─────────────────────┴─────────────────────┐
+             ▼ (Sohn)                                          ▼ (Älterer Sohn)                            ▼ (Ur-Ur-Großvater)
+   Johann Friedrich Wilhelm (1866-1927)                [1844: ERSTE MELLIES-SCHLEIFE]              Johann Hermann Christian (*1825)
+   oo 1889 Beata Bader (-> Kanada)                     Johann Heinrich Christoph II                oo Luise Charlotte F. Habrigoh
+             │                                         oo FRIEDERIKE WILHELMINE MELLIES                            │
+             ▼ (Sohn)                                  (Billinghauser Krüger-Dynastie)                             ▼
+   Reinhold Friedrich Hoepner (1889-1955)                                                      Heinrich Adolf Fillies (*1851)
+   (Mng. Dir. Ravensberger Heimstätten)                                                            (Ziegelmeister-Aufstieg)
+             │                                                                                             │
+             ▼ (Sohn)                                                                                      ├──────────────────────────┐
+   Gerhard "Gerd" Hoepner                                                                                  ▼ (Älterer Sohn)           ▼ (Jüngster Sohn)
+   (Executive Head LEG / Heimstätten)                                                          Ernst-August Fillies (~1900)   Friedrich "Fritz" Fillies
+   oo Hanna Steffen (Hoberge Nr. 11)                                                                       │                  (Verursachte Hofbrand 1910)
+             │                                                                                             │                  oo CAROLINE OBERMEIR
+             │                                                                                             │                  │  (Hoferben an Waldstraße)
+             │   ==========================================================================================╡                  │
+             │   [DIE DYNASTIE OBERMEIER / MELLIES (Vollmeier Billinghausen Nr. 1 / Krug Mellies 1488)]    │                  ▼
+             │   Ernst Christoph Obermeier (Heiratete Hoftochter Mellies & nahm den Hofnamen "Mellies" an) │            Lina Fillies (*1904)
+             │   │                                                                                         │            (Prokuristin Nebelung GmbH)
+             │   ├─► MARTHA OBERMEIER ═════════════════════════ GEHEIRATET ════════════════════════════════╝            (Stammhof-Branderbe)
+             │   │   (Mutter von Ernst-Otto)
+             │   │
+             │   ├─► CAROLINE OBERMEIR ════════════════════════════════════════════════════════════════════════════════► oo Friedrich "Fritz" Fillies
+             │   │
+             │   ├─► WILMA OBERMEIER oo Hans Wiegmann (Die Bielefelder Malerin, Rohrteichstraße 56)
+             │   │   │
+             │   │   └─► Elisabeth Wiegmann oo Dr. Jürgen Dedring (Harvard Ph.D. / UN-Diplomat NYC)
+             │   │       │
+             │   │       └─► Isabel Dedring (Spitzenmanagerin & Verkehrspolitikerin in London)
+             │   │
+             │   ├─► FRIEDA OBERMEIER oo Bernhard Nebelung (Dipl.-Ing. / Baugeschäft Nebelung GmbH / SS)
+             │   │   │
+             │   │   └─► Gisela Nebelung oo Höhner ──► Marc Höhner (Lehrer in Lage)
+             │   │
+             │   └─► ERNA OBERMEIER (Frühe Transatlantik-Auswanderin in den 1920er-Jahren nach NYC)
+             │
+             │                                                             │
+             │                                                             ▼
+             │                                                 Ernst-Otto Fillies (*1938)
+             │                                                 (Ernst O. Fillies & Co.)
+             │                                                 oo Heide Schultze
+             │                                                           │
+             │                                   ┌───────────────────────┼───────────────────────────────┐
+             │                                   ▼                       ▼                               ▼
+             │                           CHRISTIAN FILLIES       Hans-Michael Fillies            Dorothee Fillies
+             │                                   oo                      │
+             └──────────────────────────────────►│                       ▼
+                                                 ▼                  Nils Fillies
+                                       Stella Hoepner-Fillies
+                                                 │
+                                      ┌──────────┴──────────┐
+                                      ▼                     ▼
+                              Dr. Jan Fillies         Claas Fillies
+
+
+   [LINIE SCHULTZE / KÖHLER] & [LINIE DOLLESCHEL]
+   ==============================================
+   Dr. Fritz Schultze (Jena, ~1920 Volkswirt) oo Lilli Köhler (Flucht aus Tannenwalde 1945)
+                                              │
+                      ┌───────────────────────┴───────────────────────┐
+                      ▼ (Tochter)                                     ▼ (Tochter)
+               Heide Schultze                                  Birgit Schultze
+               oo Ernst-Otto Fillies                           oo Manfred Dolleschel (Union Knopf)
+                      │                                               │
+                      ▼                                               ▼ (Söhne)
+         [Siehe Hauptstamm Oben]                         Jörg Dolleschel  &  Martin Dolleschel
+
 ```
