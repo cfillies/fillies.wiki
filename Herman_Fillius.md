@@ -31,7 +31,8 @@ Der originale Eintrag im Salbuch von 1612 enthält den expliziten behördlichen 
 Für eine quellenkritische Ahnenforschung ist die präzise Einordnung des Zeitraums zwischen 1612 und 1704 zwingend erforderlich:
 
 * **Die Zerstörung durch den Krieg:** Durch die flächendeckenden Verwüstungen des Dreißigjährigen Krieges (1618–1648) und die Zerstörung fast aller ländlichen Pfarrei-Archive im Amt Lage existieren für die dazwischenliegenden drei Generationen keinerlei Kirchenbücher oder Steuerakten.
-* **Die geografische Kontinuität:** Eine lückenlose biologische Kette zwischen Herman Fillius (1612) und dem nach dem Krieg einsetzenden Urvater Joannes Henricus Fillies (1704) ist archivalisch nicht mehr beweisbar. Die Verbindung ist jedoch über die geografische Kontinuität der Hausstätte gesichert: Die von Joannes Henricus ab 1704 bewirtschaftete und stabilisierte Stätte **Hörste Nr. 53 (Waldstraße 23)** steht exakt auf den gerodeten Waldparzellen, die Herman Fillius 1612 als freier Mann steuerlich begründete.
+* **Die geografische Kontinuität:** Eine lückenlose biologische Kette zwischen Herman Fillius (1612) und dem nach dem Krieg einsetzenden Urvater Joannes Henricus Fillies (1704) ist archivalisch nicht mehr beweisbar. Die Verbindung ist jedoch über die geografische Kontinuität der Hausstätte gesichert: Die von Joannes Henricus ab 1704 bewirtschaftete und stabilisierte Stätte **Hörste Nr. 53 (Waldstraße 23)** 
+* Die Verbindung ist eine geografische Wahrscheinlichkeit. Die von Joannes Henricus ab 1704 lückenlos dokumentierte Hausstätte Nr. 53 liegt auf denselben herrschaftlichen Waldrand-Rodeflächen, die 1612 für Herman Fillius steuerlich erfasst wurden. Die rechtlich gesicherte Chronik der Familie und des Hofes beginnt somit unanfechtbar mit dem Stapelager Kirchenbucheintrag vom **23. November 1704**.
 
 ---
 
