@@ -19,19 +19,37 @@ Im Zuge der rasanten Industrialisierung und des enormen Bedarfs an Baumaterialie
 
 ---
 
-## 🏭 2. Der Zweig Fillies in Deetz (Jürgen Fillies)
+## 🏭 2. Der Zweig Fillies in Deetz (Günter Fillies)
 
 Die Expansion der Reichshauptstadt Berlin im späten 19. und frühen 20. Jahrhundert löste einen beispiellosen Bauboom aus. Die Region an der Havel südwestlich von Potsdam entwickelte sich zum wichtigsten Ziegel-Zulieferer des Kaiserreichs.
 
 * **Die Erschließung von Deetz:** Parallel zum Bochumer Zweig zogen nahe Verwandte der gelernten Fillies-Ziegelmeister aus Lippe nach **Deetz** (heute Ortsteil von Groß Kreutz). 
-* **Jürgen Fillies & Die Verwandtschaftsachse:** Jürgen Fillies ist der dokumentierte Nachkomme dieses märkischen Zweiges. Sein Vater hatte die lippische Ziegelmeister-Tradition an die Havel getragen. 
-* **Die Verbindung Bochum–Deetz:** Die Beziehung zwischen **Günther Fillies (Bochum)** und **Jürgen Fillies (Deetz)** ist über den gemeinsamen geografischen Ursprung der Großvater-Generation in Hörste (Lippe) definiert. Während ein Zweig der Familie dauerhaft im Ruhrgebiet (Bochum) sesshaft wurde, zog der Zweig parallel an die märkischen Haveltonbunker nach Deetz. Sie bilden zwei synchrone, gleichrangige Cousins-Zweige, welche die historische lippische Wanderziegler-Identität physisch in die zwei wichtigsten industriellen Wachstumszentren Deutschlands (Ruhrrevier und Metropolregion Berlin/Brandenburg) getragen haben.
+* **Günter Fillies & Die Verwandtschaftsachse:** Günter Fillies ist der dokumentierte Nachkomme dieses märkischen Zweiges. Sein Vater hatte die lippische Ziegelmeister-Tradition an die Havel getragen. 
+* **Die Verbindung Bochum–Deetz:** Die Beziehung zwischen **Günther Fillies (Bochum)** und **Günter Fillies (Deetz)** ist über den gemeinsamen geografischen Ursprung der Großvater-Generation in Hörste (Lippe) definiert. Während ein Zweig der Familie dauerhaft im Ruhrgebiet (Bochum) sesshaft wurde, zog der Zweig parallel an die märkischen Haveltonbunker nach Deetz. Sie bilden zwei synchrone, gleichrangige Cousins-Zweige, welche die historische lippische Wanderziegler-Identität physisch in die zwei wichtigsten industriellen Wachstumszentren Deutschlands (Ruhrrevier und Metropolregion Berlin/Brandenburg) getragen haben.
 
-### Die Deetzer Stammfolge: Friedrich Wilhelm, Hermann Heinrich und Jürgen Fillies
-Innerhalb der Brandenburger Ziegelmeister-Struktur verfestigte sich eine direkte familiäre Linie, welche die lippische Handwerkskunst über Generationen an den märkischen Haveltonbunkern etablierte:
-* **Der Großvater von Jürgen Fillies (Friedrich Wilhelm Fillies, 1858–1931):** Geboren am 3. Februar 1858 in Hörste als leiblicher, jüngerer Bruder des Urgroßvaters von [Heinrich Adolf Fillies](Heinrich_Adolf_Fillies). Er wanderte in den späten 1880er-Jahren als ausgebildeter Ziegelmeister nach Deetz an der Havel aus, um dort die großindustrielle Produktion Hoffmannscher Ringöfen technisch zu leiten.
-* **Der Vater (Hermann Heinrich Fillies, 1894–1968):** Geboren am 12. Juli 1894 in Deetz. Er übernahm das hochspezialisierte handwerkliche Wissen seines Vaters Friedrich Wilhelm und leitete als Ziegelmeister über Jahrzehnte die märkischen Dampfziegeleien. Er war der Cousin 1. Grades des Kasseler Bezirkschefs Ernst-August Fillies.
-* **Jürgen Fillies:** Aus der Linie von Hermann Heinrich ging der Sohn Jürgen Fillies (Deetz) hervor. Er war ein direkter Cousin 2. Grades von Ernst-Otto Fillies (Bielefeld).
+---
+
+## 🏭 1. Der Ruhrgebiets-Zweig (Bochum)
+
+* **Der Ursprung:** Begründet durch **Heinrich Adolf Fillies (1851–1907)**, der als hochbezahlter Ziegelmeister die neuartigen Hoffmannschen Ringöfen im Ruhrrevier leitete.
+* **Die Verzweigung:** Während die Linie über Ernst-August Fillies (*1902) in das Versicherungswesen wechselte, verblieben parallele Verwandtenlinien im Raum Bochum/Gelsenkirchen in der Industrielandschaft. Hierzu gehören historische Einträge von Namensvettern (darunter historische Erfassungen eines Bochumer Zweiges um Günther Fillies), die die industrielle Transformation des Ruhrgebiets begleiteten.
+
+---
+
+## 🧱 2. Der märkische Zweig (Deetz an der Havel)
+
+Innerhalb des märkischen Tonreviers an der Havel entwickelte sich eine lückenlose Traditionslinie, die direkt von der lippischen Auswanderung bis in die Brandenburger Gegenwart reicht:
+
+* **(Friedrich Wilhelm Fillies, 1858–1931):** Leiblicher Bruder von Heinrich Adolf Fillies. Er wanderte in den späten 1880er-Jahren nach Brandenburg aus und übernahm die technische Leitung der Deetzer Dampfziegeleien.
+* **(Hermann Heinrich Fillies, 1894–1968):** Führte das hochspezialisierte Wissen am Ringofen fort und stabilisierte die märkische Produktion durch die Weltkriege. Er war der leibliche Cousin 1. Grades des Kasseler Bezirkschefs Ernst-August Fillies.
+* **Der lebende Hüter des Erbes (Günter Fillies):** Geboren in den 1940er-Jahren in Deetz. Er ist der leibliche Sohn von Hermann Heinrich Fillies und damit der direkte **Cousin 2. Grades von [Ernst-Otto Fillies](Ernst_Otto_Fillies)**. Er fungiert als der zentrale historische Anker vor Ort und betreut aktiv das lokale Ziegeleimuseum (Heimat- und Ziegeleigeschichte Deetz), wodurch das handwerkliche Erbe der Familie Fillies im Land Brandenburg museal bewahrt wird.
+
+---
+
+## 🔬 Wissenschaftlicher Apparat und Belege
+
+* **[S1] Ziegeleimuseum Glindow / Heimatverein Deetz e.V.:** Historische Belegschaftslisten, Musterbücher und märkische Archivbestände zur Dokumentation der lippischen Wanderarbeiter und Ziegelmeister.
+* **[S2] Stadtarchiv Bochum:** Meldeaufnahmen und Steuerregister des Ruhrreviers (1870–1910) zur Erfassung der westdeutschen Fillies-Brennerlinien.
 
 ---
 
@@ -45,4 +63,4 @@ Direkt benachbart zu Deetz liegt das traditionsreiche Ziegeleizentrum **Glindow*
 ## 🗺️ Interne Querverweise
 * Zum Ziegelmeister-Aufstieg von Heinrich Adolf Fillies: [Linie Fillies](Linie_Fillies)
 * Zur Verschwägerung mit der Familie Mellies ab 1844: [Linie_Fillies.md](Linie_Fillies.md#1844-erste-mellies-schleife)
-* Zur Integration der heutigen Generation (Christian, Jan, Claas) in Werder an der Havel: [Nachfolgende Generation](Nachfolgende_Generation)
+* 
