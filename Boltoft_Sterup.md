@@ -27,6 +27,8 @@ Das im Besitz der Familie Fillies befindliche Land umfasst die wesentlichen land
   4. *Hans Asmussen* (1844–1921): Vater des späteren Ivar Asmussen.
   5. *Ivar Asmussen* (Der Jüngere): Letzter aktiver Landwirt der Familie auf diesem Boden vor der Stilllegung des Agrarbetriebes.
 
+   In den dänischen Volkszählungslisten (Folketælling) für Boltoft 7 sind in den Hochzeiten der Landwirtschaft stets 4 bis 5 Kinder gleichzeitig im Haushalt verzeichnet. Die anderen Geschwister wichen im Zuge des Agrarstrukturwandels in die umliegenden Städte (Flensburg, Kappeln) aus
+
 ### Die Haushaltsgröße in der landwirtschaftlichen Epoche
 * **Die Personenzahl:** In den Hochzeiten der landwirtschaftlichen und handwerklichen Nutzung im 19. Jahrhundert lebten und arbeiteten zwischen **6 und 9 Personen** gleichzeitig auf dem Areal von Boltoft 7.
 * **Die Haushaltsstruktur:** Laut den historischen dänischen Volkszählungslisten (Folketælling) bildete der Hof eine autarke Lebens- und Arbeitsgemeinschaft. Der Haushalt umfasste neben der Kätnerfamilie Asmussen und ihren Kindern stets ein bis zwei landwirtschaftliche Dienstboten (Dienstknecht/Dienstmagd)

@@ -12,7 +12,11 @@ Diese Seite dokumentiert die detaillierte Biografie und die strategische Bedeutu
 * **Heirat:** 17. Oktober 1851 in Stapelage
 * **Ehepartnerin:** Luise Charlotte Friederike Habrigoh (in preußischen Zivilakten oft *Havergoh* oder *Habergo*)
 * **Kinder:** [Heinrich Adolf Fillies](Heinrich_Adolf_Fillies) und [Friedrich Wilhelm Fillies](Ziegelmeister_Zweige) und .. 
+
+Wir haben Heinrich Adolf (*1851), Friedrich „Fritz“ (*1868) und Friedrich Wilhelm (*1858) erfasst [From previous turns].Die Realität: Zwischen 1851 und 1868 liegen 17 Jahre. In dieser Lücke verbreiten sich die fehlenden Schwestern und Brüder dieses Zweiges, darunter auch der namentlich noch unbenannte Vater des Bochumer Cousins Günther Fillies.
+
 ---
+
 
 ## ⚖️ Das Minorat und das Schicksal des weichenden Erben
 

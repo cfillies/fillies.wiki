@@ -12,13 +12,7 @@ Durch das unerbittliche lippische *Minoratsrecht* (Jüngstenrecht) wurden älter
 
 ## 🏭 1. Der Ruhrgebiets-Zweig (Bochum)
 
-* **Der Ursprung:** Begründet durch **Heinrich Adolf Fillies (1851–1907)**, der als hochbezahlter Ziegelmeister die neuartigen Hoffmannschen Ringöfen im Ruhrrevier leitete.
-* **Die Verzweigung:** Während die Linie über Ernst-August Fillies (*1902) in das Versicherungswesen wechselte, verblieben parallele Verwandtenlinien im Raum Bochum/Gelsenkirchen in der Industrielandschaft. Hierzu gehören historische Einträge von Namensvettern (darunter historische Erfassungen eines Bochumer Zweiges um Günther Fillies), die die industrielle Transformation des Ruhrgebiets begleiteten.
-
-Im Zuge der rasanten Industrialisierung und des enormen Bedarfs an Baumaterialien für Zechenbauten und Fabriken im Ruhrgebiet wurden lippische Fachkräfte gezielt nach Westfalen angeworben.
-
-* **Die Erschließung von Bochum:** Heinrich Adolf Fillies (*1851) und eng verwandte Brüder- und Cousins-Linien der aus Hörste stammenden Familie wirkten über Jahrzehnte als Ziegelmeister im Raum **Bochum**. 
-* **Günther Fillies:** Repräsentiert die direkte, in Bochum verbliebene und ansässig gewordene Nachkommenlinie dieses westfälischen Industriezweiges. Er steht in direkter, biologischer Verwandtschaft zum Hauptstamm. Seine Vorfahren konsolidierten den wirtschaftlichen Erfolg der Familie im Ruhrgebiet, indem sie die handwerkliche Ziegelmeister-Tradition der Jahrhundertwende in die modernen, städtischen Berufsfelder der Nachkriegsjahrzehnte überführten.
+Zu einem Gottlieb Fillies aus Ehrentrup kann keine Verbindung nachgewiesen werden, aber es ist trotzdem eine interessante Quelle: [Auf den Spuren der Ziegelbäcker in Grumme, Vöde und Bochum, Stadt und Land ](https://www.kortumgesellschaft.de/tl_files/kortumgesellschaft/content/download-ocr/zeitpunkte/Zeitpunkte-26-2011OCR.pdf)
 
 ---
 
@@ -42,7 +36,7 @@ Innerhalb des märkischen Tonreviers an der Havel entwickelte sich eine lückenl
 Direkt benachbart zu Deetz liegt das traditionsreiche Ziegeleizentrum **Glindow** (heute Ortsteil von Werder an der Havel), welches das historische Schicksal des mütterlichen Zweiges Mellies/Obermeier direkt mit der Gegenwart verknüpft.
 
 * **Die Verbindung:** Der Billinghauser Zweig **Mellies** (der über [Ernst Christoph Obermeier](Ernst_Christoph_Obermeier) und die erste Mellies-Schleife von 1844 fest mit den Fillies verschwägert war) entsandte ebenfalls Meister in den brandenburgischen Raum.
-* **Das Glindower Tonrevier:** Die historischen Wirkungsstätten der alten lippischen Ziegelmeister Mellies in den Glindower Alpen liegen in unmittelbarer Nachbarschaft zum heutigen Familienwohnsitz der Kernfamilie von Christian Fillies in **Werder an der Havel**.
+* **Das Glindower Tonrevier:** Die historischen Wirkungsstätten der alten lippischen Ziegelmeister Mellies in den Glindower Alpen liegen in unmittelbarer Nachbarschaft zum heutigen Wohnsitz von Christian Fillies in **Werder an der Havel**.
 
 ---
 

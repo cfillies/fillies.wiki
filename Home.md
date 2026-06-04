@@ -55,7 +55,7 @@ graph TD
     HAF[Heinrich Adolf Fillies<br><i>geb. 1851 - Ziegelmeister</i>]:::fillies
     FWF[Friedrich Wilhelm Fillies<br><i>geb. 1858 - Ziegelmeister Deetz</i>]:::fillies
     HHF[Hermann Heinrich Fillies<br><i>geb. 1894 - Ziegelmeister Deetz</i>]:::fillies
-    JF[Jürgen Fillies<br><i>Deetz</i>]:::fillies
+    JF[Günter Fillies<br><i>Deetz</i>]:::fillies
     FFF[Friedrich 'Fritz' Fillies<br><i>geb. 1868 - Hofbrand 1910</i>]:::fillies
     LF[Lina Fillies<br><i>geb. 1904 - Prokuristin Nebelung GmbH</i>]:::fillies
     EAF[Ernst-August Fillies<br><i>geb. 1902 - gest. 1961 - Gründer Fillies - Co</i>]:::fillies

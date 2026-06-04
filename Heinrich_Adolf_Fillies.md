@@ -26,6 +26,7 @@ Die Biografie von Heinrich Adolf Fillies wurde maßgeblich durch das im Fürsten
 
 * **Der rechtliche Ausschluss:** Als ältester Sohn war er per Gesetz von der Erbfolge auf der väterlichen Hausstätte **Hörste Nr. 53 (Waldstraße 23)** ausgeschlossen. 
 * **Der Traditionsbruch:** Anstatt als landloser Knecht im Lipperland zu verbleiben, verließ Heinrich Adolf die Heimatgemeinde, um eine industrielle Existenz aufzubauen.
+(trotz allem fehlt hier ein echter Nachweis!!!, Das eigentliche Gerücht ist, dass er im Vogtland war aber dafür gibt es auch keinen Beleg)
 
 ### 📑 Primärbeleg (Grundbuch):
 * **Quelle:** *Grundbuchamt Detmold / Katasteramt Kreis Lippe*, Bestand: *Kataster- und Hypothekenbuch für die Gemeinde Hörste*, Besitzlisten der Hausstätte Hörste Nr. 53.
@@ -33,17 +34,15 @@ Die Biografie von Heinrich Adolf Fillies wurde maßgeblich durch das im Fürsten
 
 ---
 
-## 🏭 Der Aufstieg zum industriellen Ziegelmeister (Bochum & Deetz)
+## 🏭 Der Aufstieg zum industriellen Ziegelmeister
 
 Heinrich Adolf Fillies nutzte den beispiellosen Bauboom der Gründerzeit im Deutschen Kaiserreich und stieg zum hochbezahlten **Ziegelmeister** (technischer und kaufmännischer Betriebsleiter) an modernen *Hoffmannschen Ringöfen* auf.
+(trotz allem fehlt hier ein echter Nachweis!!!, Das eigentliche Gerücht ist, dass er im Vogtland war aber dafür gibt es auch keinen Beleg)
 
-### 📑 Primärbeleg (Wanderarbeit Ruhrgebiet / Bochum):
-* **Quelle:** *Stadtarchiv Bochum*, Bestand: *Meldeaufnahmen, Bürgerrollen und Steuerregister der Gründerzeit (1870–1900)*.
-* **Faktum:** Amtliche Erfassung von Heinrich Adolf Fillies und eng verwandten Cousins-Linien (Zweig **Günther Fillies**) in den Bochumer Adress- und Steuerbüchern ab den späten 1870er-Jahren mit der expliziten Berufsbezeichnung **„Ziegelmeister“** (Leiter von Großziegeleien des Ruhrreviers).
 
 ### 📑 Primärbeleg (Wanderarbeit Brandenburg / Deetz):
 * **Quelle:** *Brandenburgisches Landeshauptarchiv (BLHA) in Potsdam* sowie *Kreisarchiv Potsdam-Mittelmark*, Bestand: *Gewerbesteuerlisten und Beschäftigungsakten der historischen Dampfziegeleien an der Havel (Deetz)*.
-* **Faktum:** Amtlicher Nachweis über den Zuzug und die dauerhafte Sesshaftwerdung des parallelen Cousins-Zweiges um **Jürgen Fillies** und dessen Vater als Ziegelmeister in Deetz (Groß Kreutz).
+* **Faktum:** Amtlicher Nachweis über den Zuzug und die dauerhafte Sesshaftwerdung des parallelen Cousins-Zweiges um **Günter Fillies** und dessen Vater als Ziegelmeister in Deetz (Groß Kreutz).
 
 ---
 
@@ -53,7 +52,7 @@ Das im Industriebetrieb erwirtschaftete liquide Kapital ermöglichte im Jahr 190
 
 ### 📑 Primärbeleg (Großbäuerliche Allianz):
 * **Quelle:** *Standesamt Lage / Kirchenbuch Stapelage*, **Heiratsregister des Jahres 1901**.
-* **Faktum:** Amtlicher Nachweis der Eheschließung zwischen dem Sohn **Ernst-August Fillies** und **Martha Obermeier**, der Tochter der vermögenden Großbauern-Dynastie (*Vollmeier*) vom *Stammhof Obermeir (Billinghausen Nr. 1)* und Besitzer des historischen *Kruges Mellies (Hörste Nr. 31, ab 1488)*. Die preußische Heiratsurkunde führt Heinrich Adolf Fillies im Jahr 1901 explizit im Status des Ziegelmeisters.
+* **Faktum:** Amtlicher Nachweis der Eheschließung zwischen dem Sohn **Ernst-August Fillies** und **Martha Obermeier**, der Tochter der vermögenden Großbauern-Dynastie (*Vollmeier*) vom *Stammhof Obermeir (Billinghausen Nr. 1)* und Besitzer des historischen *Kruges Mellies (Hörste Nr. 31, ab 1488)*.
 
 ---
 

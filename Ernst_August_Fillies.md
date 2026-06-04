@@ -15,7 +15,7 @@ Diese Seite dokumentiert die biografischen Meilensteine von Ernst-August Fillies
 ## 📜 Biografische Kerndaten
 
 * **Geburt:** 22. Oktober 1902 in Hörste (Fürstentum Lippe)
-* **Eltern:** Heinrich Adolf Fillies (Ziegelmeister in Bochum/Deetz)
+* **Eltern:** Heinrich Adolf Fillies
 * **Tod:** 25. Oktober 1961 in Westfalen
 * **Ehepartnerin:** Martha Obermeier (1907–1944)
 * **Kinder:** Ernst-Otto Fillies (*1938 in Kassel), Hans-Michael Fillies, Dorothee Fillies
@@ -39,7 +39,7 @@ Ernst-August Fillies verließ das Lipperland, absolvierte eine kaufmännische Au
 ## 📜 Biografische Kerndaten
 
 * **Geburt:** 22. Oktober 1902 in Hörste (Fürstentum Lippe)
-* **Eltern:** Heinrich Adolf Fillies (Ziegelmeister) und dessen Ehefrau
+* **Eltern:** Heinrich Adolf Fillies und dessen Ehefrau
 * **Tod:** 25. Oktober 1961 in Westfalen
 * **Ehepartnerin:** Martha Obermeier (1907–1944) (aus der Vollmeier-Dynastie Billinghausen Nr. 1 / Krug Mellies)
 * **Kinder:** Ernst-Otto Fillies (*1938 in Kassel), Barabara Fillies

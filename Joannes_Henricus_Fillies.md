@@ -11,6 +11,8 @@ Diese Seite dokumentiert die älteste lückenlose Kirchenbuch-Biografie der Stam
 * **Heirat:** 23. November 1704 in der Kirche zu [Stapelage](https://genealogy.net) (Ältester erhaltener Heiratseintrag der Familie)
 * **Ehepartnerin:** Trineke (Catharina) Ahleffs (Aleffs / Adolfs)
 
+Joannes Henricus hatte mit Trineke Ahleffs mit Sicherheit eine Schar von 6 bis 8 Geschwistern an der Waldstraße. Sie tauchen in den Stapelager Taufbüchern ab 1704 auf, blieben aber für unsere Hauptlinie irrelevant.
+
 ---
 
 ## 🛠️ Der Wiederaufbau des Kottens Hörste Nr. 53
