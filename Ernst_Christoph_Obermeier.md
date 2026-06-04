@@ -1,6 +1,6 @@
 # Ernst Christoph Obermeier: Der Vollmeier und Krüger
 
-Diese Seite dokumentiert die Biografie und die ökonomische Bedeutung von Ernst Christoph Obermeier (in den Registern des 19. Jahrhunderts häufig *Ernst Christoph Obermeir* geführt) [S1]. Sein Lebensweg steht exemplarisch für die Konzentration von landwirtschaftlichem Grundbesitz und gewerblichen Rechten (Krugrecht) im lippischen Raum vor der Industrialisierung [S1]. Durch seine beiden aufeinanderfolgenden Ehen wurde sein Haushalt zur biologischen und finanziellen Keimzelle für die einflussreichen Verzweigungen der Familien Fillies, Wiegmann, Nebelung und Dedring [S1, S3].
+Diese Seite dokumentiert die Biografie und die ökonomische Bedeutung von Ernst Christoph Obermeier (in den Registern des 19. Jahrhunderts häufig *Ernst Christoph Obermeir* geführt) [S1]. Sein Lebensweg steht exemplarisch für die Konzentration von landwirtschaftlichem Grundbesitz und gewerblichen Rechten (Krugrecht) im lippischen Raum vor der Industrialisierung [S1]. Sein Haushalt wurde zur biologischen und finanziellen Keimzelle für die einflussreichen Verzweigungen der Familien Fillies, Wiegmann, Nebelung und Dedring [S1, S3].
 
 ---
 
@@ -31,7 +31,7 @@ Aus der Ehe des Hoferben Ernst August und Marie Karoline Nebelung stammte die im
 
 ## 🔬 Wissenschaftlicher Apparat: Belege und Signaturen
 
-* **[S1] Landesarchiv NRW Abteilung Ostwestfalen-Lippe (Detmold):** Bestand **L 83 A** (Katasteramt Lippe, Hypotheken- und Anerbenakten der Gemeinde Hörste, Hausstätte Nr. 31). Dokumentiert den amtlichen Besitzwechsel des Kruges Mellies und die vertraglich fixierten Bedingungen der beiden aufeinanderfolgenden Ehephasen und Erbteilungen des Ernst Christoph Obermeier genannt Mellies.
+* **[S1] Landesarchiv NRW Abteilung Ostwestfalen-Lippe (Detmold):** Bestand **L 83 A** (Katasteramt Lippe, Hypotheken- und Anerbenakten der Gemeinde Hörste, Hausstätte Nr. 31). Dokumentiert den amtlichen Besitzwechsel des Kruges Mellies.
 * **[S2] Landesarchiv NRW (Detmold) / Justizakten Lage:** Bestand: **L 83 A** (Amtsgericht Lage, Pflegschafts- und Vormundschaftsakten Hörste Nr. 53). Dokumentiert die finanzielle Überbrückungshilfe durch die vermögende Obermeier-Nachfolgelinie nach dem verheerenden Brand des Fachwerk-Kottens im Jahr 1910.
 * **[S3] Das familiäre Grabmal / Grabstein-Inschriften:** Physisches Monumentaldokument der Familienökonomie. Sichert die exakten Lebensdaten der folgenden Generationsebene: Martha Fillies (21.12.1907 – 15.02.1944) und Ernst-August Fillies (22.10.1902 – 25.10.1961), wodurch das zeitliche Gefüge der aus den beiden Ehen resultierenden Halbcousinen-Verbindung unanfechtbar bewiesen ist.
 
