@@ -66,8 +66,6 @@ Durch den strategischen Zusammenschluss des Vollmeier-Besitzes aus Billinghausen
 
 ---
 ## 🗺️ Interne Querverweise
-
-## 🗺️ Interne Querverweise
 * Zur älteren Tochter und dem Ziegelmeister-Zweig: [Friederike Karoline W. A. Mellies](Friederike_Mellies) und [Heinrich Adolf Fillies](Heinrich_Adolf_Fillies)
 * Zur Enkelgeneration und der Versicherungsleitung in Kassel: [Ernst-August Fillies](Ernst_August_Fillies)
 * Zur Enkeltochter und späteren Schwiegertochter: [Martha Obermeier (Fillies)](Martha_Obermeier_Fillies)
