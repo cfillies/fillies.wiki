@@ -63,7 +63,6 @@ Leopold Möller: Der Herrenhof (Curtis) Stapelage und sein Steinwerk, in: Lippis
 
 * Hörste Nr. 31 Krug Mellies
 1829 heiratet Johann Friedrich Adolph Nedderhof aus Billinghausen die Tochter des Krügers Mellies in Hörste, und nennt sich danach Krüger Mellies.
-
 1851 kauft Ernst Christoph Obermeier aus Billinghausen den Krug Mellies, heiratet die dortige Tochter und nennt sich seitdem Mellies.
 [Hausnummern 1883](http://nhv-ahnenforschung.de/Hausnummern/html/Orte/hoerste.htm) zusammengestellt vom [NHV](https://wiki.genealogy.net/Naturwissenschaftlicher_und_Historischer_Verein_f%C3%BCr_das_Land_Lippe_e.V.)
 
