@@ -27,7 +27,7 @@ Willkommen im digitalen Familienarchiv. Dieses Wiki dokumentiert die historisch 
 
 
 
-16. [Kritischer Apparat: Quellen, Signaturen und Primärbelege](Quellen_und_Archive) – Der wissenschaftliche Nachweis sämtlicher Aktenkörper, Kirchenbuch-Bände und Online-Verifizierungen für Jan und Claas.
+16. [Kritischer Apparat: Quellen, Signaturen und Primärbelege](Quellen_und_Archive) – Der wissenschaftliche Nachweis sämtlicher Aktenkörper, Kirchenbuch-Bände und Online-Verifizierungen.
 
 
 ## 🔗 Externe Forschungsquellen & Archive
