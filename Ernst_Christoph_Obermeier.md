@@ -20,7 +20,7 @@ Aus der Ehe von Ernst Christoph Obermeier auf dem Krugsitz gingen die unmittelba
 * **Friederike Karoline Wilhelmine Amalie Mellies:** Heiratete den Ziegelmeister *Heinrich Adolf Fillies*. Aus dieser Ehe ging am 22. Oktober 1902 der Sohn *Ernst-August Fillies* hervor.
 * **Ernst August Obermeier genannt Mellies (Der Hoferbe):** Er übernahm als rechtmäßiger Anerbe die Nachfolge auf dem herrschaftlichen Krugsitz Hörste Nr. 31.
 
-### 2. Die Enkelkinder: Die Matrix der pfingstlichen Obermeier-Schwestern
+### 2. Die Enkelkinder: Die Obermeier-Schwestern
 Aus der Ehe des Hoferben Ernst August stammte die im 20. Jahrhundert prägende Geschwisterreihe der fünf Obermeier-Schwestern. 
 
 1. *Martha Obermeier (21.12.1907 – 15.02.1944):* Heiratede ihren leiblichen Cousin 1. Grades Ernst-August Fillies (Mutter von Ernst-Otto Fillies).
@@ -67,8 +67,7 @@ Leopold Möller: Der Herrenhof (Curtis) Stapelage und sein Steinwerk, in: Lippis
 * Hörste Nr. 31 Krug Mellies
 1829 heiratet Johann Friedrich Adolph Nedderhof aus Billinghausen die Tochter des Krügers Mellies in Hörste, und nennt sich danach Krüger Mellies.
 1851 kauft Ernst Christoph Obermeier aus Billinghausen den Krug Mellies, heiratet die dortige Tochter und nennt sich seitdem Mellies.
-[Hausnummern 1883](http://nhv-ahnenforschung.de/Hausnummern/html/Orte/hoerste.htm) zusammengestellt vom [NHV](https://wiki.genealogy.net/Naturwissenschaftlicher_und_Historischer_Verein_f%C3%BCr_das_Land_Lippe_e.V.)Nr. 9 Mellies
-1614 Kleinkötter, dem Kloster Marienfeld gehörend
+[Hausnummern 1883](http://nhv-ahnenforschung.de/Hausnummern/html/Orte/hoerste.htm) zusammengestellt vom [NHV](https://wiki.genealogy.net/Naturwissenschaftlicher_und_Historischer_Verein_f%C3%BCr_das_Land_Lippe_e.V.)
 
 ---
 
