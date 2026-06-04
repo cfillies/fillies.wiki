@@ -6,7 +6,7 @@ Diese Seite dokumentiert die mitteleuropäische Flucht- und Vertriebenenbiografi
 
 ### Die 1920er-Jahre: Die Düsseldorfer Wirtschafts-Promotion und Heirat
 * **Dr. Fritz Schultze:** Absolvierte seine akademische Ausbildung in den Staatswissenschaften und erlangte seinen Doktortitel (Dr. rer. pol.) in **Düsseldorf**. Seine volkswirtschaftliche Promotionsschrift analysierte vorausschauend die ökonomischen Strukturen und die zukünftige Entwicklung der **deutschen Ölindustrie**. 
-Z
+
 * **Lilli Schultze (geborene Köhler):** Stammte aus der nordhessischen Linie Köhler (Ober-Ense bei Korbach). Sie lebte und arbeitete im rheinischen Raum, wo sie Fritz Schultze während dessen Promotionsphase kennenlernte. Die Eheschließung des Paares fand ebenfalls im Raum Düsseldorf statt.
 * **Der unheilbare Düsseldorfer Familienbruch:** Fritz Schultzes aktiver Eintritt in die NSDAP und sein darauffolgender beruflicher Wechsel in den Osten nach Königsberg führten zum unheilbaren moralischen Bruch mit den vor Ort verbleibenden, bürgerlich-antifaschistischen Geschwistern seiner Ehefrau Lilli im Düsseldorfer Kernraum. Die rheinische Verwandtschaft lehnte Fritz und seine Ideologie zeitlebens radikal ab.
 
@@ -15,7 +15,7 @@ Z
 ### Die 1930er-Jahre: Der Umzug nach Königsberg
 * **Die strategische Wirtschaftsausrichtung:** Die ostpreußische Metropole **Königsberg** war über die *Deutsche Ostmesse* das zentrale deutsche Tor zu den Ölströmen des russischen und rumänischen Ostens. Fritz Schultze baute hier seine wirtschaftswissenschaftliche Karriere aus.
 * **Das Haus in Tannenwalde:** Die Familie erwarb ein Einfamilienhaus in der modernen Gartenstadt-Siedlung **Tannenwalde** (Vorort von Königsberg; heute *Tschkalowsk*). Dieses Gebäude überstand den Krieg unbeschadet und wurde im Jahr **2021** von Heide Fillies (geborene Schultze) gemeinsam mit ihrem Sohn **Christian Fillies** und ihrem Enkel **Dr. Jan Fillies** physisch lokalisiert und besucht.
-* **Der politische und familiäre Bruch:** Fritz Schultze trat aktiv in die NSDAP ein. Dies führte zum unheilbaren moralischen Bruch mit den bürgerlich-antifaschistischen Geschwistern seiner Ehefrau **Lilli Schultze (geborene Köhler)** im rheinischen **Düsseldorf**. Die Düsseldorfer Verwandtschaft lehnte Fritz und seine Ideologie zeitlebens ab.
+* **Der politische und familiäre Bruch:** Fritz Schultze trat in die NSDAP ein. Dies führte zum unheilbaren moralischen Bruch mit den bürgerlich-antifaschistischen Geschwistern seiner Ehefrau **Lilli Schultze (geborene Köhler)** im rheinischen **Düsseldorf**. Die Düsseldorfer Verwandtschaft lehnte Fritz und seine Ideologie zeitlebens ab.
 
 ### Das Kriegsdrama & Der Schicksalsort Stalingrad
 * **Der Tod des Vaters:** Dr. Fritz Schultze fiel im Zweiten Weltkrieg an der Ostfront. 
