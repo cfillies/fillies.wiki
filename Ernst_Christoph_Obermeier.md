@@ -21,7 +21,8 @@ Aus der Ehe von Ernst Christoph Obermeier auf dem Krugsitz gingen die unmittelba
 * **Ernst August Obermeier genannt Mellies (Der Hoferbe):** Er übernahm als rechtmäßiger Anerbe die Nachfolge auf dem herrschaftlichen Krugsitz Hörste Nr. 31.
 
 ### 2. Die Enkelkinder: Die Matrix der pfingstlichen Obermeier-Schwestern
-Aus der Ehe des Hoferben Ernst August und Marie Karoline Nebelung stammte die im 20. Jahrhundert prägende Geschwisterreihe der fünf Obermeier-Schwestern. Biologisch war Friederike Karoline somit deren **leibliche Tante**:
+Aus der Ehe des Hoferben Ernst August stammte die im 20. Jahrhundert prägende Geschwisterreihe der fünf Obermeier-Schwestern. 
+
 1. *Martha Obermeier (21.12.1907 – 15.02.1944):* Heiratede ihren leiblichen Cousin 1. Grades Ernst-August Fillies (Mutter von Ernst-Otto Fillies).
 2. *Caroline Obermeir (*1875): Heiratede Friedrich "Fritz" Fillies (Hofbrand-Zäsur 1910 an der Waldstraße).
 3. *Wilma Obermeier (1913–2008):* Heiratede Hans Wiegmann (Die Bielefelder Malerin, Rohrteichstraße 56).
