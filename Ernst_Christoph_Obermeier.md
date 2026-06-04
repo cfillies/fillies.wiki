@@ -53,6 +53,23 @@ Der entscheidende wirtschaftliche Meilenstein im Leben von Ernst Christoph Oberm
 * **Die Heirat:** Er heiratete die dortige Erbtochter der alteingesessenen Krüger-Dynastie Mellies.
 * **Das lippische Hofnamensrecht:** Entsprechend den rechtlichen Vorgaben des lippischen Gewohnheitsrechts nahm Ernst Christoph Obermeier mit dem Einzug auf die historische Stätte Nr. 31 den Hofnamen seiner Ehefrau an und firmierte fortan in den amtlichen Registern selbst unter dem Namen **Mellies**. 
 
+* Hörste Nr. 1 Meyer zu Stapelage
+1185 wird der Hof als "curtis Stapaluga" zusammen mit der Kirche dem Kloster Marienfeld bei Harsewinkel unterstellt
+Artikel [Bauernburg Stapelage](https://de.wikipedia.org/wiki/Bauernburg_Stapelage). In: [Wikipedia](https://wiki.genealogy.net/Wikipedia), Die freie Enzyklopädie.
+Leopold Möller: Der Herrenhof (Curtis) Stapelage und sein Steinwerk, in: Lippische Mitteilungen, Band 36, 1967, [Digitalisat](https://digitale-sammlungen.llb-detmold.de/llb/periodical/pageview/5631383?) der Lippischen LandesbibliothekNr. 1 Meyer zu Stapelage
+1185 wird der Hof als "curtis Stapaluga" zusammen mit der Kirche dem Kloster Marienfeld bei Harsewinkel unterstellt
+Artikel [Bauernburg Stapelage](https://de.wikipedia.org/wiki/Bauernburg_Stapelage). In: [Wikipedia](https://wiki.genealogy.net/Wikipedia), Die freie Enzyklopädie.
+Leopold Möller: Der Herrenhof (Curtis) Stapelage und sein Steinwerk, in: Lippische Mitteilungen, Band 36, 1967, [Digitalisat](https://digitale-sammlungen.llb-detmold.de/llb/periodical/pageview/5631383?) der Lippischen Landesbibliothek
+
+* Hörste Nr. 9 Mellies
+1614 Kleinkötter, dem Kloster Marienfeld gehörend
+
+* Hörste Nr. 31 Krug Mellies
+1829 heiratet Johann Friedrich Adolph Nedderhof aus Billinghausen die Tochter des Krügers Mellies in Hörste, und nennt sich danach Krüger Mellies.
+1851 kauft Ernst Christoph Obermeier aus Billinghausen den Krug Mellies, heiratet die dortige Tochter und nennt sich seitdem Mellies.
+[Hausnummern 1883](http://nhv-ahnenforschung.de/Hausnummern/html/Orte/hoerste.htm) zusammengestellt vom [NHV](https://wiki.genealogy.net/Naturwissenschaftlicher_und_Historischer_Verein_f%C3%BCr_das_Land_Lippe_e.V.)Nr. 9 Mellies
+1614 Kleinkötter, dem Kloster Marienfeld gehörend
+
 ---
 
 ## 💰 Die biologische Matrix des bürgerlichen Aufstiegs
