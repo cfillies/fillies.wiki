@@ -16,6 +16,9 @@ Diese Seite dokumentiert die älteste historische Erwähnung des Familiennamens 
 ![alt](images/hermann_fillius.png)
 ---
 
+https://www.lwl.org/hiko-download/HiKo-Reihe_030_Band_001_reduziert_(2017).pdf Herman Filius Jost Filius Bechterdissen auch als Filliges
+
+
 ## ⚖️ Das sozialrechtliche Dokument: "Herman Fillius ist frey"
 
 Der originale Eintrag im Salbuch von 1612 enthält den expliziten behördlichen Vermerk: **"Herman Fillius ist frey"**. In der vorindustriellen Agrarstruktur der Grafschaft Lippe besitzt diese Formulierung eine außergewöhnliche rechtliche und soziale Bedeutung:
