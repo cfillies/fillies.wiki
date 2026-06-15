@@ -12,7 +12,7 @@ Diese Seite dokumentiert die detaillierte Biografie und die historische Bedeutun
 * **Heirat:** 2. November 1815 in Stapelage
 * **Ehepartnerin:** [Friederike Karoline Wilhelmine Amalie Mellies](Friederike_Mellies)
 ---
-[gedbas.genealogy.net](https://gedbas.genealogy.net/person/show/1051253489)
+[gedbas.genealogy.net](https://gedbas.genealogy.net/person/show/1051253489) (hier ist seine Mutter als Ehefrau eingetragen)
 
 ## ⚖️ Status und Eigentum im Ravensberger Grenzraum
 
