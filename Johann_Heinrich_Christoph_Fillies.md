@@ -12,6 +12,7 @@ Diese Seite dokumentiert die detaillierte Biografie und die historische Bedeutun
 * **Heirat:** 2. November 1815 in Stapelage
 * **Ehepartnerin:** Anna Margarethe Schlingdah (1791–1859)
 
+[gedbas.genealogy.net](https://gedbas.genealogy.net/person/show/1051253489)
 ---
 
 ## ⚖️ Status und Eigentum im Ravensberger Grenzraum
