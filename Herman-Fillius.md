@@ -13,10 +13,10 @@ Diese Seite dokumentiert die älteste historische Erwähnung des Familiennamens 
 * **Wissenschaftliche Edition:** *Die Salbücher der Grafschaft Lippe von 1612*, bearbeitet von Herbert Stöwer und Fritz Verdenhalven, Detmold 1969, **Registernummer 1033** (Kapitel: Dorf Hörste).
 
 
-![alt](images/hermann-fillius.png)
+[alt](images/hermann-fillius.png)
 ---
 
-![[alt](https://www.lwl.org/hiko-download/HiKo-Reihe-030-Band-001)](https://www.lwl.org/hiko-download/HiKo-Reihe-030-Band-001-reduziert-(2017).pdf) Herman Filius Jost Filius Bechterdissen auch als Filliges
+[alt](https://www.lwl.org/hiko-download/HiKo-Reihe-030-Band-001)](https://www.lwl.org/hiko-download/HiKo-Reihe-030-Band-001-reduziert-(2017).pdf) Herman Filius Jost Filius Bechterdissen auch als Filliges
 
 
 ## ⚖️ Das sozialrechtliche Dokument: "Herman Fillius ist frey"
