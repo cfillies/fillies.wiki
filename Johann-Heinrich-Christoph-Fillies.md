@@ -10,7 +10,7 @@ Diese Seite dokumentiert die detaillierte Biografie und die historische Bedeutun
 * **Tod:** 14. September 1859 in Hörste (Fürstentum Lippe)
 * **Eltern:** Johann Henrich Fillies und Anna Marie Ilsabein Nullmeyer
 * **Heirat:** 2. November 1815 in Stapelage
-* **Ehepartnerin:** [Friederike Karoline Wilhelmine Amalie Mellies](Friederike_Mellies)
+* **Ehepartnerin:** [Friederike Karoline Wilhelmine Amalie Mellies](Friederike-Mellies)
 ---
 [gedbas.genealogy.net](https://gedbas.genealogy.net/person/show/1051253489) (hier ist seine Mutter als Ehefrau eingetragen)
 
@@ -43,6 +43,6 @@ Das Ehepaar verstarb im Jahr **1859** in Hörste nur wenige Monate voneinander g
 ---
 
 ## 🗺️ Interne Querverweise
-* Zur väterlichen Stammlinie des Salbuch-Kötters von 1612: [Linie Fillies](Linie_Fillies)
-* Zum weichenden Sohn und dem preußischen Wendepunkt: [Johann Hermann Christian Fillies](Johann_Hermann_Christian_Fillies)
-* Zur späteren Zäsur des Stammhofes durch den Enkel Friedrich: [Lina Fillies Hofbrand](Lina_Fillies_Hofbrand)
+* Zur väterlichen Stammlinie des Salbuch-Kötters von 1612: [Linie Fillies](Linie-Fillies)
+* Zum weichenden Sohn und dem preußischen Wendepunkt: [Johann Hermann Christian Fillies](Johann-Hermann-Christian-Fillies)
+* Zur späteren Zäsur des Stammhofes durch den Enkel Friedrich: [Lina Fillies Hofbrand](Lina-Fillies-Hofbrand)

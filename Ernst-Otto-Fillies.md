@@ -44,7 +44,7 @@ Als Ausgleich zum stressigen westfälischen Geschäftsalltag suchte Ernst-Otto F
 ---
 
 ## 🗺️ Interne Querverweise
-* Zur kaufmännischen Generation des Vaters in Kassel: [Ernst-August Fillies](Ernst_August_Fillies)
-* Zur mütterlichen Herkunft der Ehefrau Heide Schultze: [Zweig Schultze](Zweig_Schultze)
-* Zur detaillierten Topografie und Geschichte des Ferienhauses: [Das Ostsee-Refugium: Boltoft 7](Boltoft_Sterup)
-* Zur Fortführung durch die Söhne Jan, Claas und den Neffen Nils: [Nachfolgende Generation](Nachfolgende_Generation)
+* Zur kaufmännischen Generation des Vaters in Kassel: [Ernst-August Fillies](Ernst-August-Fillies)
+* Zur mütterlichen Herkunft der Ehefrau Heide Schultze: [Zweig Schultze](Zweig-Schultze)
+* Zur detaillierten Topografie und Geschichte des Ferienhauses: [Das Ostsee-Refugium: Boltoft 7](Boltoft-Sterup)
+* Zur Fortführung durch die Söhne Jan, Claas und den Neffen Nils: [Nachfolgende Generation](Nachfolgende-Generation)

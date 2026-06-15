@@ -4,7 +4,7 @@ Diese Seite dokumentiert die Biografie von Heinrich Adolf Fillies. Sein Lebenswe
 
 ---
 
-![alt](images/heinrich_adolf.jpg)
+![alt](images/heinrich-adolf.jpg)
 
 ## 📜 Biografische Kerndaten und Geburtsbeleg
 
@@ -74,6 +74,6 @@ Das im Industriebetrieb erwirtschaftete liquide Kapital ermöglichte im Jahr 190
 
 ## 🗺️ Interne Querverweise
 * Zur vorindustriellen Generation des Vaters: [Johann Hermann Christian Fillies](Johann-Hermann-Christian-Fillies)
-* Zur detaillierten Geografie der Ziegeleistandorte: [Die Ziegelmeister-Zweige](Ziegelmeister_Zweige)
-* Zur folgenden Generation der Versicherungsagentur: [Linie Fillies](Linie_Fillies)
-* Zur Übersicht aller wissenschaftlichen Signaturen: [Kritischer Apparat (Quellen)](Quellen_und_Archive)
+* Zur detaillierten Geografie der Ziegeleistandorte: [Die Ziegelmeister-Zweige](Ziegelmeister-Zweige)
+* Zur folgenden Generation der Versicherungsagentur: [Linie Fillies](Linie-Fillies)
+* Zur Übersicht aller wissenschaftlichen Signaturen: [Kritischer Apparat (Quellen)](Quellen-und-Archive)

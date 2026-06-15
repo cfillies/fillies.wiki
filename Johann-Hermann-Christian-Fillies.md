@@ -11,7 +11,7 @@ Diese Seite dokumentiert die detaillierte Biografie und die strategische Bedeutu
 * **Eltern:** Johann Heinrich Christoph Fillies (1787–1859) und Anna Margarethe Schlingdah (1791–1859)
 * **Heirat:** 17. Oktober 1851 in Stapelage
 * **Ehepartnerin:** Luise Charlotte Friederike Habrigoh (in preußischen Zivilakten oft *Havergoh* oder *Habergo*)
-* **Kinder:** [Heinrich Adolf Fillies](Heinrich_Adolf_Fillies) und [Friedrich Wilhelm Fillies](Ziegelmeister_Zweige) und .. 
+* **Kinder:** [Heinrich Adolf Fillies](Heinrich-Adolf-Fillies) und [Friedrich Wilhelm Fillies](Ziegelmeister-Zweige) und .. 
 
 Wir haben Heinrich Adolf (*1851), Friedrich „Fritz“ (*1868) und Friedrich Wilhelm (*1858) erfasst [From previous turns].Die Realität: Zwischen 1851 und 1868 liegen 17 Jahre. In dieser Lücke verbreiten sich die fehlenden Schwestern und Brüder dieses Zweiges, darunter auch der namentlich noch unbenannte Vater des Bochumer Cousins Günther Fillies.
 
@@ -40,7 +40,7 @@ Am **17. Oktober 1851** schloss Johann Hermann Christian Fillies die Ehe mit **L
 ## 🏭 Das Fundament der Ziegelmeister-Dynastie
 
 Die historisch bemerkenswerteste Koinzidenz liegt exakt auf dem Hochzeitsdatum der Familie: Am Tag der Eheschließung, dem **17. Oktober 1851**, wurde der Sohn **Heinrich Adolf Fillies** in Stapelage geboren.
-Ein jüngerer Sohn war [Friedrich Wilhelm Fillies](Ziegelmeister_Zweige)
+Ein jüngerer Sohn war [Friedrich Wilhelm Fillies](Ziegelmeister-Zweige)
 
 * **Der Kulturwechsel:** Da Johann Hermann Christian Fillies als mobiler Handwerker an der Grenze zwischen Lippe und Preußen agieren musste, vermittelte er seinen Kindern eine völlig neue Lebensweise. Nicht mehr der Besitz von unfreiem Agrarboden zählte, sondern die handwerkliche und geografische Mobilität.
 * **Die Auswirkung:** Diese Prägung erlaubte es seinem Sohn Heinrich Adolf Fillies, die landlose Scholle endgültig zu verlassen. Er erlernte das hochinnovative Handwerk der industriellen Ringöfen und stieg zu jenem hochbezahlten Ziegelmeister auf, der später die Großproduktionen in **Bochum (Ruhrgebiet)** und **Deetz (Brandenburg)** leitete.
@@ -48,6 +48,6 @@ Ein jüngerer Sohn war [Friedrich Wilhelm Fillies](Ziegelmeister_Zweige)
 ---
 
 ## 🗺️ Interne Querverweise
-* Zur väterlichen Stammlinie des Vaters und des Großvaters: [Linie Fillies](Linie_Fillies)
-* Zur Fortführung der Ziegelmeister-Produktion in Bochum und Deetz: [Die Ziegelmeister-Zweige](Ziegelmeister_Zweige)
-* Zur späteren Zäsur des Stammhofes durch den Bruder Friedrich: [Lina Fillies Hofbrand](Lina_Fillies_Hofbrand)
+* Zur väterlichen Stammlinie des Vaters und des Großvaters: [Linie Fillies](Linie-Fillies)
+* Zur Fortführung der Ziegelmeister-Produktion in Bochum und Deetz: [Die Ziegelmeister-Zweige](Ziegelmeister-Zweige)
+* Zur späteren Zäsur des Stammhofes durch den Bruder Friedrich: [Lina Fillies Hofbrand](Lina-Fillies-Hofbrand)

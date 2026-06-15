@@ -79,7 +79,7 @@ graph TD
 
     %% --- LINIE NEBELUNG ---
     ZN[Zimmermeister Nebelung<br><i>19. Jh. - Lippischer Urahn</i>]:::nebelung
-    BN_Vater[Baumeister Nebelung<br><i>Expansion nach Bielefeld</i>]:::nebelung
+    BN-Vater[Baumeister Nebelung<br><i>Expansion nach Bielefeld</i>]:::nebelung
     BN[Bernhard Nebelung<br><i>Dipl.-Ing.</i>]:::nebelung
     MH[Marc Höhner<br><i>Lehrer in Lage - Cousin 2. Grades</i>]:::nebelung
 
@@ -104,26 +104,26 @@ graph TD
     HMF[Hans-Michael Fillies<br><i>Miterbe Pottenhauser Heide</i>]:::fillies
     DF[Dorothee Fillies<br><i>Gleichberechtigte städtische Erbin</i>]:::fillies
     NF[Nils Fillies<br><i>Sohn von Hans-Michael</i>]:::fillies
-    JF_PhD[Dr. Jan Fillies<br><i>Computer Science PhD 2025</i>]:::fillies
+    JF-PhD[Dr. Jan Fillies<br><i>Computer Science PhD 2025</i>]:::fillies
     CLF[Claas Fillies<br><i>Computational Scientist Wien</i>]:::fillies
 
     %% ==================== VERKNÜPFUNGEN ====================
     %% Fillies Hauptstamm
     HF --> JHF --> JHCF
     JHCF --> JHCF2
-    JHCF --> JHCF_Sohn
-    JHCF_Sohn --> HAF
-    JHCF_Sohn --> FWF
-    JHCF_Sohn --> FFF
+    JHCF --> JHCF-Sohn
+    JHCF-Sohn --> HAF
+    JHCF-Sohn --> FWF
+    JHCF-Sohn --> FFF
     HAF --> EAF
     FFF --> LF
-    FFF --> Adolf_Ernst[Adolf Ernst Fillies]:::fillies
+    FFF --> Adolf-Ernst[Adolf Ernst Fillies]:::fillies
     EAF --> EOF
     EOF --> CF
     EOF --> HMF
     EOF --> DF
     HMF --> NF
-    CF --> JF_PhD
+    CF --> JF-PhD
     CF --> CLF
 
     %% Deetzer Ziegelmeister
@@ -144,11 +144,11 @@ graph TD
     FFF == Verheiratet ==> CO
 
     %% Nebelung Linie und Allianz
-    ZN --> BN_Vater --> BN
+    ZN --> BN-Vater --> BN
     BN == Verheiratet ==> FO
     BN -. Tante .-> EAM
-    FO --> Gisela_N[Gisela Nebelung]:::nebelung
-    Gisela_N --> MH
+    FO --> Gisela-N[Gisela Nebelung]:::nebelung
+    Gisela-N --> MH
 
     %% Wiegmann / Dedring
     WO == Verheiratet ==> HW

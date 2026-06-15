@@ -33,6 +33,6 @@ Unter der Lebenszeit von Joannes Henricus lässt sich in den Stapelager Kirchenb
 ---
 
 ## 🗺️ Interne Querverweise
-* Zur ältesten urkundlichen Erwähnung im Amt Lage: [Linie Fillies](Linie_Fillies)
-* Zur nachfolgenden Generation des agrarischen Ankers: [Johann Heinrich Christoph Fillies](Johann_Heinrich_Christoph_Fillies)
+* Zur ältesten urkundlichen Erwähnung im Amt Lage: [Linie Fillies](Linie-Fillies)
+* Zur nachfolgenden Generation des agrarischen Ankers: [Johann Heinrich Christoph Fillies](Johann-Heinrich-Christoph-Fillies)
 * Zum Gesamtstammbaum auf der Startseite: [Home / Startseite](README)

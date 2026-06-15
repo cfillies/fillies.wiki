@@ -12,7 +12,7 @@ Diese Seite dokumentiert die verifizierten Lebensdaten von Friederike Karoline W
 * **Ehepartner:** Johann Henrich Christoph Fillies (1818–1851) 
 * **Kinder:** Ernst-August Fillies (22. Oktober 1902 – 25. Oktober 1961)
 
-![alt](images/heinrich_adolf.jpg)
+![alt](images/heinrich-adolf.jpg)
 ---
 
 ## ⚖️ Die Generationen-Einordnung: Die leibliche Tante
@@ -42,8 +42,8 @@ Durch die strikte Einhaltung dieser Generationenebenen löst sich das Verwandtsc
 ---
 
 ## 🗺️ Interne Querverweise
-* Zum Ehemann: [Johann Henrich Christoph Fillies (1818–1851)](Johan_Henrich_Christoph_Fillies)
-* Zur großbäuerlichen Biografie des Vaters: [Ernst Christoph Obermeier](Ernst_Christoph_Obermeier)
-* Zum Bruder und Vater der Schwestern: [Ernst Christoph Obermeier](Ernst_Christoph_Obermeier.md#1-die-unmittelbaren-kinder-aeltere-generation-des-19-jahrhunderts)
-* Zum Sohn und dessen Lebensdaten laut Grabmal: [Ernst-August Fillies](Ernst_August_Fillies)
-* Zur Nichte und späteren Schwiegertochter: [Martha Obermeier (Fillies)](Martha_Obermeier_Fillies)
+* Zum Ehemann: [Johann Henrich Christoph Fillies (1818–1851)](Johan-Henrich-Christoph-Fillies)
+* Zur großbäuerlichen Biografie des Vaters: [Ernst Christoph Obermeier](Ernst-Christoph-Obermeier)
+* Zum Bruder und Vater der Schwestern: [Ernst Christoph Obermeier](Ernst-Christoph-Obermeier.md#1-die-unmittelbaren-kinder-aeltere-generation-des-19-jahrhunderts)
+* Zum Sohn und dessen Lebensdaten laut Grabmal: [Ernst-August Fillies](Ernst-August-Fillies)
+* Zur Nichte und späteren Schwiegertochter: [Martha Obermeier (Fillies)](Martha-Obermeier-Fillies)

@@ -55,7 +55,7 @@ Der entscheidende wirtschaftliche Meilenstein im Leben von Ernst Christoph Oberm
 
 * Hörste Nr. 1 Meyer zu Stapelage
 1185 wird der Hof als "curtis Stapaluga" zusammen mit der Kirche dem Kloster Marienfeld bei Harsewinkel unterstellt
-Artikel [Bauernburg Stapelage](https://de.wikipedia.org/wiki/Bauernburg_Stapelage). In: [Wikipedia](https://wiki.genealogy.net/Wikipedia), Die freie Enzyklopädie.
+Artikel [Bauernburg Stapelage](https://de.wikipedia.org/wiki/Bauernburg-Stapelage). In: [Wikipedia](https://wiki.genealogy.net/Wikipedia), Die freie Enzyklopädie.
 Leopold Möller: Der Herrenhof (Curtis) Stapelage und sein Steinwerk, in: Lippische Mitteilungen, Band 36, 1967, [Digitalisat](https://digitale-sammlungen.llb-detmold.de/llb/periodical/pageview/5631383?) der Lippischen Landesbibliothek
 
 * Hörste Nr. 9 Mellies
@@ -64,7 +64,7 @@ Leopold Möller: Der Herrenhof (Curtis) Stapelage und sein Steinwerk, in: Lippis
 * Hörste Nr. 31 Krug Mellies
 1829 heiratet Johann Friedrich Adolph Nedderhof aus Billinghausen die Tochter des Krügers Mellies in Hörste, und nennt sich danach Krüger Mellies.
 1851 kauft Ernst Christoph Obermeier aus Billinghausen den Krug Mellies, heiratet die dortige Tochter und nennt sich seitdem Mellies.
-[Hausnummern 1883](http://nhv-ahnenforschung.de/Hausnummern/html/Orte/hoerste.htm) zusammengestellt vom [NHV](https://wiki.genealogy.net/Naturwissenschaftlicher_und_Historischer_Verein_f%C3%BCr_das_Land_Lippe_e.V.)
+[Hausnummern 1883](http://nhv-ahnenforschung.de/Hausnummern/html/Orte/hoerste.htm) zusammengestellt vom [NHV](https://wiki.genealogy.net/Naturwissenschaftlicher-und-Historischer-Verein-f%C3%BCr-das-Land-Lippe-e.V.)
 
 ---
 
@@ -79,7 +79,7 @@ Durch den strategischen Zusammenschluss des Vollmeier-Besitzes aus Billinghausen
 
 ---
 ## 🗺️ Interne Querverweise
-* Zur älteren Tochter und dem Ziegelmeister-Zweig: [Friederike Karoline W. A. Mellies](Friederike_Mellies) und [Heinrich Adolf Fillies](Heinrich-Adolf-Fillies)
+* Zur älteren Tochter und dem Ziegelmeister-Zweig: [Friederike Karoline W. A. Mellies](Friederike-Mellies) und [Heinrich Adolf Fillies](Heinrich-Adolf-Fillies)
 * Zur Enkelgeneration und der Versicherungsleitung in Kassel: [Ernst-August Fillies](Ernst-August-Fillies)
 * Zur Enkeltochter und späteren Schwiegertochter: [Martha Obermeier (Fillies)](Martha-Obermeier-Fillies)
 * Zur Parallel-Ehe der Tochter Caroline an der Waldstraße: [Friedrich "Fritz" Fillies](Friedrich-Fritz-Fillies)
