@@ -18,7 +18,7 @@ Diese Seite dokumentiert die biografischen Meilensteine von Ernst-August Fillies
 * **Eltern:** Heinrich Adolf Fillies
 * **Tod:** 25. Oktober 1961 in Westfalen
 * **Ehepartnerin:** Martha Obermeier (1907–1944)
-* **Kinder:** Ernst-Otto Fillies (*1938 in Kassel), Hans-Michael Fillies, Dorothee Fillies
+* **Kinder:** Ernst-Otto Fillies (*1938 in Kassel), Barbara Fillies
 
 
 ---
