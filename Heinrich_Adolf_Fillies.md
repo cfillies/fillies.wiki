@@ -13,7 +13,7 @@ Diese Seite dokumentiert die Biografie von Heinrich Adolf Fillies. Sein Lebenswe
 *  **Ehepartnerin:** Friederike Karoline Wilhelmine Amalie Mellies* 
 *  **Kinder:** Ernst-August Fillies (ca. *1900) sowie die Hörster Hauptlinie um Friedrich "Fritz" Fillies (*1868), August Heinrich Hermann Fillies (Ziegler)
 
-[gedbas.genealogy.net](https://gedbas.genealogy.net/person/show/1051253488) hier steht [Karoline Auguste BÖHMER](https://gedbas.genealogy.net/person/show/1051253444) als Ehefrau
+[gedbas.genealogy.net](https://gedbas.genealogy.net/person/show/1051253488) hier steht [Karoline Auguste Böhmer](https://gedbas.genealogy.net/person/show/1051253444) als Ehefrau
 
 ### 📑 Primärbeleg (Geburt):
 * **Quelle:** *Kirchenbuch der evangelisch-reformierten Kirchengemeinde Stapelage*, **Band 6 (Taufregister 1851), Seite 144, laufende Nummer 48**.
