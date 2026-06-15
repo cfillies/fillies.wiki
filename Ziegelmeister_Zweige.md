@@ -12,7 +12,7 @@ Durch das unerbittliche lippische *Minoratsrecht* (Jüngstenrecht) wurden älter
 
 ## 🏭 1. Der Ruhrgebiets-Zweig (Bochum)
 
-Zu einem Gottlieb Fillies aus Ehrentrup kann keine Verbindung nachgewiesen werden, aber es ist trotzdem eine interessante Quelle: [Auf den Spuren der Ziegelbäcker in Grumme, Vöde und Bochum, Stadt und Land ](https://www.kortumgesellschaft.de/tl_files/kortumgesellschaft/content/download-ocr/zeitpunkte/Zeitpunkte-26-2011OCR.pdf)
+Zu einem Gottlieb Fillies aus Ehrentrup kann keine Verbindung nachgewiesen werden, aber es ist trotzdem eine interessante Quelle: [Auf den Spuren der Ziegelbäcker in Grumme, Vöde und Bochum, Stadt und Land ](https://www.kortumgesellschaft.de/tl-files/kortumgesellschaft/content/download-ocr/zeitpunkte/Zeitpunkte-26-2011OCR.pdf)
 
 ---
 
@@ -23,9 +23,9 @@ Die Expansion der Reichshauptstadt Berlin im späten 19. und frühen 20. Jahrhun
 
 Innerhalb des märkischen Tonreviers an der Havel entwickelte sich eine lückenlose Traditionslinie, die direkt von der lippischen Auswanderung bis in die Brandenburger Gegenwart reicht:
 
-* **(Friedrich Wilhelm Fillies, 1858–1931):** Sohn von [Johann Hermann Christian Fillies](Johann_Hermann_Christian_Fillies). Leiblicher Bruder von [Heinrich Adolf Fillies](Heinrich_Adolf_Fillies). Er wanderte in den späten 1880er-Jahren nach Brandenburg aus und übernahm die technische Leitung der Deetzer Dampfziegeleien.
-* **Sein Sohn (Hermann Heinrich Fillies, 1894–1968):** Führte das hochspezialisierte Wissen am Ringofen fort und stabilisierte die märkische Produktion durch die Weltkriege. Er war der leibliche Cousin 1. Grades des Kasseler Bezirkschefs [Ernst-August Fillies](Ernst_August_Fillies).
-* **Der lebende Hüter des Erbes (Günter Fillies):** Geboren in den 1940er-Jahren in Deetz. Er ist der leibliche Sohn von Hermann Heinrich Fillies und damit der direkte Cousin 2. Grades von [Ernst-Otto Fillies](Ernst_Otto_Fillies). Er fungiert als der zentrale historische Anker vor Ort und betreut aktiv das lokale Ziegeleimuseum (Heimat- und Ziegeleigeschichte Deetz), wodurch das handwerkliche Erbe der Familie Fillies im Land Brandenburg museal bewahrt wird. [Günter Fillies und die Deetzer Erdlöcher](https://www.moz.de/lokales/brandenburg-havel/52-mal-zauche-guenter-fillies-und-die-deetzer-erdloecher-49237708.html)
+* **(Friedrich Wilhelm Fillies, 1858–1931):** Sohn von [Johann Hermann Christian Fillies](Johann-Hermann-Christian-Fillies). Leiblicher Bruder von [Heinrich Adolf Fillies](Heinrich-Adolf-Fillies). Er wanderte in den späten 1880er-Jahren nach Brandenburg aus und übernahm die technische Leitung der Deetzer Dampfziegeleien.
+* **Sein Sohn (Hermann Heinrich Fillies, 1894–1968):** Führte das hochspezialisierte Wissen am Ringofen fort und stabilisierte die märkische Produktion durch die Weltkriege. Er war der leibliche Cousin 1. Grades des Kasseler Bezirkschefs [Ernst-August Fillies](Ernst-August-Fillies).
+* **Der lebende Hüter des Erbes (Günter Fillies):** Geboren in den 1940er-Jahren in Deetz. Er ist der leibliche Sohn von Hermann Heinrich Fillies und damit der direkte Cousin 2. Grades von [Ernst-Otto Fillies](Ernst-Otto-Fillies). Er fungiert als der zentrale historische Anker vor Ort und betreut aktiv das lokale Ziegeleimuseum (Heimat- und Ziegeleigeschichte Deetz), wodurch das handwerkliche Erbe der Familie Fillies im Land Brandenburg museal bewahrt wird. [Günter Fillies und die Deetzer Erdlöcher](https://www.moz.de/lokales/brandenburg-havel/52-mal-zauche-guenter-fillies-und-die-deetzer-erdloecher-49237708.html)
 
 * **Die Verbindung Bochum–Deetz:** Die Beziehung zwischen **Günther Fillies (Bochum)** und **Günter Fillies (Deetz)** ist über den gemeinsamen geografischen Ursprung der Großvater-Generation in Hörste (Lippe) definiert. Während ein Zweig der Familie dauerhaft im Ruhrgebiet (Bochum) sesshaft wurde, zog der Zweig parallel an die märkischen Haveltonbunker nach Deetz. Sie bilden zwei synchrone, gleichrangige Cousins-Zweige, welche die historische lippische Wanderziegler-Identität physisch in die zwei wichtigsten industriellen Wachstumszentren Deutschlands (Ruhrrevier und Metropolregion Berlin/Brandenburg) getragen haben.
 
@@ -35,7 +35,7 @@ Innerhalb des märkischen Tonreviers an der Havel entwickelte sich eine lückenl
 
 Direkt benachbart zu Deetz liegt das traditionsreiche Ziegeleizentrum **Glindow** (heute Ortsteil von Werder an der Havel), welches das historische Schicksal des mütterlichen Zweiges Mellies/Obermeier direkt mit der Gegenwart verknüpft.
 
-* **Die Verbindung:** Der Billinghauser Zweig **Mellies** (der über [Ernst Christoph Obermeier](Ernst_Christoph_Obermeier) und die erste Mellies-Schleife von 1844 fest mit den Fillies verschwägert war) entsandte ebenfalls Meister in den brandenburgischen Raum.
+* **Die Verbindung:** Der Billinghauser Zweig **Mellies** (der über [Ernst Christoph Obermeier](Ernst-Christoph-Obermeier) und die erste Mellies-Schleife von 1844 fest mit den Fillies verschwägert war) entsandte ebenfalls Meister in den brandenburgischen Raum.
 * **Das Glindower Tonrevier:** Die historischen Wirkungsstätten der alten lippischen Ziegelmeister Mellies in den Glindower Alpen liegen in unmittelbarer Nachbarschaft zum heutigen Wohnsitz von Christian Fillies in **Werder an der Havel**.
 
 ---
@@ -47,6 +47,6 @@ Direkt benachbart zu Deetz liegt das traditionsreiche Ziegeleizentrum **Glindow*
 
 
 ## 🗺️ Interne Querverweise
-* Zum Ziegelmeister-Aufstieg von Heinrich Adolf Fillies: [Linie Fillies](Linie_Fillies)
-* Zur Verschwägerung mit der Familie Mellies ab 1844: [Linie_Fillies.md](Linie_Fillies.md#1844-erste-mellies-schleife)
+* Zum Ziegelmeister-Aufstieg von Heinrich Adolf Fillies: [Linie Fillies](Linie-Fillies)
+* Zur Verschwägerung mit der Familie Mellies ab 1844: [Linie-Fillies.md](Linie-Fillies.md#1844-erste-mellies-schleife)
 * 

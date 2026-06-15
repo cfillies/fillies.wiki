@@ -20,5 +20,5 @@ Diese Seite dokumentiert das Schicksal des Stammhofes Hörste Nr. 53 und das Leb
 * **Das Testament:** Lina Fillies sicherte diese wertvolle Liegenschaft testamentarisch ab. Sie überging die gesetzliche Erbfolge und setzte **ausschließlich die beiden Söhne von Ernst-Otto** (die beiden Brüder der heutigen Inhaber-Generation) als gleichberechtigte Erben für die *Pottenhauser Heide 23* ein. Die Schwester Dorothee war von diesem spezifischen Lipperland-Besitz rechtlich ausgeschlossen.
 
 ## 🗺️ Interne Querverweise
-* Zur väterlichen Hauptlinie: [Linie Fillies](Linie_Fillies)
-* Zum familiären Netzwerk der Nebelungs: [Zweig Wiegmann Nebelung](Zweig_Wiegmann_Nebelung)
+* Zur väterlichen Hauptlinie: [Linie Fillies](Linie-Fillies)
+* Zum familiären Netzwerk der Nebelungs: [Zweig Wiegmann Nebelung](Zweig-Wiegmann-Nebelung)

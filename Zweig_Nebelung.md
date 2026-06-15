@@ -53,6 +53,6 @@ Durch das allwährende Berufsverbot von Bernhard Nebelung stand das hochgradig p
 ---
 
 ## 🗺️ Interne Querverweise
-* Zur Biografie und der testamentarischen Nachlassverwaltung der Geschäftsführerin: [Lina Fillies](Lina_Fillies)
-* Zur Verschwägerung über die herrschaftliche Familienbibel von 1901: [Linie Fillies](Linie_Fillies)
-* Zur strikt getrennten, bildungsbürgerlichen Künstlerfamilie Wiegmann: [Der Zweig Wiegmann](Zweig_Wiegmann)
+* Zur Biografie und der testamentarischen Nachlassverwaltung der Geschäftsführerin: [Lina Fillies](Lina-Fillies)
+* Zur Verschwägerung über die herrschaftliche Familienbibel von 1901: [Linie Fillies](Linie-Fillies)
+* Zur strikt getrennten, bildungsbürgerlichen Künstlerfamilie Wiegmann: [Der Zweig Wiegmann](Zweig-Wiegmann)

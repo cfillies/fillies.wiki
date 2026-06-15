@@ -3,30 +3,30 @@ Willkommen im digitalen Familienarchiv. Dieses Wiki dokumentiert die historisch 
 
 ## 🗂️ Inhaltsverzeichnis (Wiki-Seiten)
 
-1. [Der Stamm Fillies](Linie_Fillies) – Von den lippischen Salbüchern (1612) über die Ziegelmeister-Ära zur Bielefelder Generalagentur.
-2. [Der Zweig Schultze & Köhler](Zweig_Schultze) – Vom Jenaer Ökonomen über die Festung Königsberg und das Sauerland zum Bielefelder Wiederaufbau.
-3. [Die Familie Hoepner & Steffen](Linie_Hoepner_Steffen) – Die städtebauliche LEG-Planung im Wellensiek und das Erbe der Hoberger Höfe.
-4. [Der Hofbrand von 1910 & Lina Fillies](Lina_Fillies_Hofbrand) – Die Tragödie an der Waldstraße und die Führung der Nebelung GmbH.
-5. [Der Zweig Wiegmann](Zweig_Wiegmann) – Das Atelier in der Rohrteichstraße 56, die UN-Diplomatie in New York und die Infrastrukturpolitik in London.
-6. [Der Zweig Nebelung](Zweig_Nebelung) – Das Baugeschäft in Bielefeld, die historische NS-Verstrickung und die administrative Firmenführung durch Lina Fillies.
-7. [Das Ostsee-Refugium: Boltoft 7](Boltoft_Sterup) – Die Geschichte des 1979 erworbenen Angeliter Altenteils in Sterup.
-8. [Die nachfolgende Generation](Nachfolgende_Generation) – Die Fortführung des akademisch-analytischen Erbes in der modernen Wissenschaft.
-9. [Anhang: Mündliche Überlieferungen](Unbestaetigte_Ueberlieferungen)
-10. [Der Zweig Dolleschel](Zweig_Dolleschel) – Das industrielle Erbe von Union Knopf in Bielefeld-Sennestadt, Manfred Dolleschel und die Söhne Jörg und Martin.
-11. [Die Ziegelmeister-Zweige: Fillies & Mellies](Ziegelmeister_Zweige) – Die Wanderarbeit im Ruhrgebiet (Bochum) und in Brandenburg (Deetz sowie Glindow bei Werder an der Havel).
-12. [Johann Hermann Christian Fillies: Der Wendepunkt](Johann_Hermann_Christian_Fillies) – Die Biografie des weichenden Erben, die preußische Heiratsachse von 1851 und die Keimzelle der Ziegelmeister-Ära.
-13. [Johann Heinrich Christoph Fillies: Der agrarische Anker](Johann_Heinrich_Christoph_Fillies) – Die Behauptung des Altkottens Hörste Nr. 53 durch die Napoleonischen Kriege, die Ehe mit den Schlingdahs von 1815 und das Überleben im Pauperismus.
+1. [Der Stamm Fillies](Linie-Fillies) – Von den lippischen Salbüchern (1612) über die Ziegelmeister-Ära zur Bielefelder Generalagentur.
+2. [Der Zweig Schultze & Köhler](Zweig-Schultze) – Vom Jenaer Ökonomen über die Festung Königsberg und das Sauerland zum Bielefelder Wiederaufbau.
+3. [Die Familie Hoepner & Steffen](Linie-Hoepner-Steffen) – Die städtebauliche LEG-Planung im Wellensiek und das Erbe der Hoberger Höfe.
+4. [Der Hofbrand von 1910 & Lina Fillies](Lina-Fillies-Hofbrand) – Die Tragödie an der Waldstraße und die Führung der Nebelung GmbH.
+5. [Der Zweig Wiegmann](Zweig-Wiegmann) – Das Atelier in der Rohrteichstraße 56, die UN-Diplomatie in New York und die Infrastrukturpolitik in London.
+6. [Der Zweig Nebelung](Zweig-Nebelung) – Das Baugeschäft in Bielefeld, die historische NS-Verstrickung und die administrative Firmenführung durch Lina Fillies.
+7. [Das Ostsee-Refugium: Boltoft 7](Boltoft-Sterup) – Die Geschichte des 1979 erworbenen Angeliter Altenteils in Sterup.
+8. [Die nachfolgende Generation](Nachfolgende-Generation) – Die Fortführung des akademisch-analytischen Erbes in der modernen Wissenschaft.
+9. [Anhang: Mündliche Überlieferungen](Unbestaetigte-Ueberlieferungen)
+10. [Der Zweig Dolleschel](Zweig-Dolleschel) – Das industrielle Erbe von Union Knopf in Bielefeld-Sennestadt, Manfred Dolleschel und die Söhne Jörg und Martin.
+11. [Die Ziegelmeister-Zweige: Fillies & Mellies](Ziegelmeister-Zweige) – Die Wanderarbeit im Ruhrgebiet (Bochum) und in Brandenburg (Deetz sowie Glindow bei Werder an der Havel).
+12. [Johann Hermann Christian Fillies: Der Wendepunkt](Johann-Hermann-Christian-Fillies) – Die Biografie des weichenden Erben, die preußische Heiratsachse von 1851 und die Keimzelle der Ziegelmeister-Ära.
+13. [Johann Heinrich Christoph Fillies: Der agrarische Anker](Johann-Heinrich-Christoph-Fillies) – Die Behauptung des Altkottens Hörste Nr. 53 durch die Napoleonischen Kriege, die Ehe mit den Schlingdahs von 1815 und das Überleben im Pauperismus.
 
-14. [Joannes Henricus Fillies: Der Urvater des Wiederaufbaus](Joannes_Henricus_Fillies) – Das älteste Stapelager Kirchendokument von 1704, die Konsolidierung des Kottens nach dem Dreißigjährigen Krieg und das Phänomen der Namensverfestigung.
-15. [Herman Fillius: Der urkundliche Ursprung von 1612](Herman_Fillius) – Das gräfliche Salbuch des Amtes Lage, der Status der persönlichen Freiheit im vorindustriellen Lippe und die methodische Dokumentenlücke des Dreißigjährigen Krieges.
-16. [Heinrich Adolf Fillies: Der Ziegelmeister](Heinrich_Adolf_Fillies) – Die Biografie des Urgroßvaters, der Ausbruch aus dem Minoratsrecht und der wirtschaftliche Aufstieg im Ruhrgebiet und in Brandenburg.
-17. [Ernst-August Fillies: Die kaufmännische Weichenstellung](Ernst_August_Fillies) – Die Heirat in die Obermeier-Dynastie (1901), die Leitung der Winterthur-Geschäftsstelle in Kassel (Heideweg 4) und die UK-Stellung im Zweiten Weltkrieg.
-18. [Lina Fillies: Die Managerin des Wiederaufbaus](Lina_Fillies) – Die Bewältigung des Hofbrandes von 1910, die jahrzehntelange Führung der Nebelung GmbH als Prokuristin und die testamentarische Weichenstellung für die Pottenhauser Heide 23.
-25. [Die Nebelung-Urahnen und die Geschwisterachse](Zweig_Nebelung_Urahnen.md) – Die lippischen Handwerkerwurzeln im 19. Jahrhundert, die Vätergeneration von Bernhard Nebelung und die biologische Erklärung der Cousinen-Ehe.
+14. [Joannes Henricus Fillies: Der Urvater des Wiederaufbaus](Joannes-Henricus-Fillies) – Das älteste Stapelager Kirchendokument von 1704, die Konsolidierung des Kottens nach dem Dreißigjährigen Krieg und das Phänomen der Namensverfestigung.
+15. [Herman Fillius: Der urkundliche Ursprung von 1612](Herman-Fillius) – Das gräfliche Salbuch des Amtes Lage, der Status der persönlichen Freiheit im vorindustriellen Lippe und die methodische Dokumentenlücke des Dreißigjährigen Krieges.
+16. [Heinrich Adolf Fillies: Der Ziegelmeister](Heinrich-Adolf-Fillies) – Die Biografie des Urgroßvaters, der Ausbruch aus dem Minoratsrecht und der wirtschaftliche Aufstieg im Ruhrgebiet und in Brandenburg.
+17. [Ernst-August Fillies: Die kaufmännische Weichenstellung](Ernst-August-Fillies) – Die Heirat in die Obermeier-Dynastie (1901), die Leitung der Winterthur-Geschäftsstelle in Kassel (Heideweg 4) und die UK-Stellung im Zweiten Weltkrieg.
+18. [Lina Fillies: Die Managerin des Wiederaufbaus](Lina-Fillies) – Die Bewältigung des Hofbrandes von 1910, die jahrzehntelange Führung der Nebelung GmbH als Prokuristin und die testamentarische Weichenstellung für die Pottenhauser Heide 23.
+25. [Die Nebelung-Urahnen und die Geschwisterachse](Zweig-Nebelung-Urahnen.md) – Die lippischen Handwerkerwurzeln im 19. Jahrhundert, die Vätergeneration von Bernhard Nebelung und die biologische Erklärung der Cousinen-Ehe.
 
 
 
-16. [Kritischer Apparat: Quellen, Signaturen und Primärbelege](Quellen_und_Archive) – Der wissenschaftliche Nachweis sämtlicher Aktenkörper, Kirchenbuch-Bände und Online-Verifizierungen.
+16. [Kritischer Apparat: Quellen, Signaturen und Primärbelege](Quellen-und-Archive) – Der wissenschaftliche Nachweis sämtlicher Aktenkörper, Kirchenbuch-Bände und Online-Verifizierungen.
 
 
 ## 🔗 Externe Forschungsquellen & Archive

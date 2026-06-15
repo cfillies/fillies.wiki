@@ -53,6 +53,6 @@ Dieses Kapitel dokumentiert zentrale Erzählungen und Berichte, die über Genera
 * **Erklärung des Boltofter Gerüchts:** Das Fluchtkommando Himmlers operierte von Esgrus aus im Umland und requirierte auf den umliegenden Höfen unter Waffenbeugung Transportmittel, Pferde und Vorräte. Da auf dem Areal Boltoft 7 ein schweres Pferdegespann und eine große Wirtschaftsscheune zur Verfügung standen, ist das Auftauchen von Himmlers SS-Fluchtstab zur Zwangs-Materialbeschaffung historisch hochgradig plausibel. Dies führte in der lokalen Oral History der Nachkriegsjahrzehnte zur fehlerhaften landläufigen Gleichsetzung, Himmler selbst sei in Boltoft untergetaucht. Die Katstelle Boltoft 7 war somit keine ideologische NS-Zentrale, sondern Schauplatz einer militärischen Nötigung in den letzten Kriegstagen.
 
 ## 🗺️ Interne Querverweise zu den gesicherten Hauptkapiteln
-* Zum verifizierten Lebenslauf von Ernst-August Fillies in Kassel: [Linie Fillies](Linie_Fillies)
-* Zu den gesicherten Fakten der Flucht aus Königsberg: [Zweig Schultze](Zweig_Schultze)
-* Zum städtebaulichen Umfeld im Wellensiek: [Linie Hoepner Steffen](Linie_Hoepner_Steffen)
+* Zum verifizierten Lebenslauf von Ernst-August Fillies in Kassel: [Linie Fillies](Linie-Fillies)
+* Zu den gesicherten Fakten der Flucht aus Königsberg: [Zweig Schultze](Zweig-Schultze)
+* Zum städtebaulichen Umfeld im Wellensiek: [Linie Hoepner Steffen](Linie-Hoepner-Steffen)

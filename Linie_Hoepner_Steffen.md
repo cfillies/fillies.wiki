@@ -29,5 +29,5 @@ Diese Seite dokumentiert das familiäre und städtebauliche Erbe von **Stella Ho
 * **Stella Hoepner-Fillies:** Tochter von Gerd Hoepner und Hanna Steffen. Absolvierte 1994 ihr Diplom als Architektin an der **Technischen Universität Berlin (TU Berlin)**. Sie leitet seit über 10 Jahren als leitende Angestellte das *Customer Relations Management* für große Wohnbauprojekte der **Instone Real Estate** im Großraum Berlin. Sie ist verheiratet mit **Christian Fillies**; aus dieser Verbindung gingen die Söhne **Dr. Jan Fillies** und **Claas Fillies** hervor.
 
 ## 🗺️ Interne Querverweise
-* Zur väterlichen Hauptlinie von Christian Fillies: [Linie Fillies](Linie_Fillies)
-* Zur Fortführung durch Jan & Claas: [Nachfolgende Generation](Nachfolgende_Generation)
+* Zur väterlichen Hauptlinie von Christian Fillies: [Linie Fillies](Linie-Fillies)
+* Zur Fortführung durch Jan & Claas: [Nachfolgende Generation](Nachfolgende-Generation)

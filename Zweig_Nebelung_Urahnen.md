@@ -58,7 +58,7 @@ Durch diese geschwisterliche Basis der Vätergeneration entwickelte sich in der 
 ---
 
 ## 🗺️ Interne Querverweise
-* Zum Sohn und dessen alliierter Spruchkammerakte: [Der Zweig Nebelung](Zweig_Nebelung.md)
-* Zur Schwester und deren Einzug auf den Krugsitz: [Ernst Christoph Obermeier](Ernst_Christoph_Obermeier.md#2-die-enkelkinder-die-matrix-der-fuenf-obermeier-schwestern)
-* Zur Nichte Frieda Obermeier: [Martha Obermeier (Fillies)](Martha_Obermeier_Fillies.md)
-* Zur Gesamtübersicht des Quellenapparates: [Kritischer Apparat: Quellen und Archive](Quellen_und_Archive.md)
+* Zum Sohn und dessen alliierter Spruchkammerakte: [Der Zweig Nebelung](Zweig-Nebelung.md)
+* Zur Schwester und deren Einzug auf den Krugsitz: [Ernst Christoph Obermeier](Ernst-Christoph-Obermeier.md#2-die-enkelkinder-die-matrix-der-fuenf-obermeier-schwestern)
+* Zur Nichte Frieda Obermeier: [Martha Obermeier (Fillies)](Martha-Obermeier-Fillies.md)
+* Zur Gesamtübersicht des Quellenapparates: [Kritischer Apparat: Quellen und Archive](Quellen-und-Archive.md)
