@@ -6,11 +6,11 @@ Diese Seite dokumentiert die Biografie von Friedrich „Fritz“ Fillies. Sein L
 
 ## 📜 Biografische Kerndaten
 
-* **Geburt:** 1868 in Hörste (Fürstentum Lippe) [From previous turns]
-* **Eltern:** Johann Hermann Christian Fillies (1825–1859) und Luise Charlotte Friederike Habrigoh (1791–1859) [From previous turns]
-* **Heirat:** Um 1900 im Kirchspiel Stapelage [From previous turns]
-* **Ehepartnerin:** Caroline Obermeir (*1875 in Billinghausen) [From previous turns]
-* **Kinder:** F. Adolf Ernst Fillies (*1902, späterer Hoferbe) [From previous turns] und Lina Fillies (*1904, spätere Prokuristin) [From previous turns]
+* **Geburt:** 1868 in Hörste (Fürstentum Lippe)
+* **Eltern:** Johann Hermann Christian Fillies (1825–1859) und Luise Charlotte Friederike Habrigoh (1791–1859)
+* **Heirat:** Um 1900 im Kirchspiel Stapelage
+* **Ehepartnerin:** Caroline Obermeir (*1875 in Billinghausen)
+* **Kinder:** F. Adolf Ernst Fillies (*1902, späterer Hoferbe) und Lina Fillies (*1904, spätere Prokuristin)
 
 ### 📚 Das zentrale Familiendokument: Die Bibel von 1901
 * **Das Objekt:** Der unumstößliche schriftliche Anker dieses Zweiges ist die im Familienbesitz befindliche, großformatige Prachtbibel von 1901. Sie wurde anlässlich der Hochzeit von Friedrich "Fritz" Fillies und Caroline Obermeir angelegt.
@@ -32,9 +32,9 @@ Die rechtliche Stellung von Friedrich „Fritz“ Fillies im Familiengefüge wur
 
 Im Jahr **1910** erlitt die landwirtschaftliche Stammlinie ihre schwerste existenzielle Erschütterung.
 
-* **Das Ereignis:** Der Hofinhaber Friedrich „Fritz“ Fillies erkrankte schwer geistig [From previous turns]. Im Zustand einer akuten, unheilbaren geistigen Umnachtung legte er auf dem eigenen Anwesen Feuer [From previous turns].
-* **Die Zerstörung:** Der historische Hauptkotten (Fachwerk-Hallenhaus) sowie sämtliche angeschlossenen Wirtschafts- und Stallgebäude brannten bis auf die Grundmauern nieder [From previous turns]. Das Ereignis hinterließ ein tiefes generationenübergreifendes Trauma im Gedächtnis der Familie [From previous turns].
-* **Die medizinische Folge:** Friedrich Fillies war infolge der schweren Erkrankung nicht mehr in der Lage, den Hof operativ zu führen. Er verbrachte seine verbleibenden Lebensjahre unter medizinischer Verwahrung in der regionalen lippischen Heilanstalt [From previous turns].
+* **Das Ereignis:** Der Hofinhaber Friedrich „Fritz“ Fillies erkrankte schwer geistig. Im Zustand einer akuten, unheilbaren geistigen Umnachtung legte er auf dem eigenen Anwesen Feuer.
+* **Die Zerstörung:** Der historische Hauptkotten (Fachwerk-Hallenhaus) sowie sämtliche angeschlossenen Wirtschafts- und Stallgebäude brannten bis auf die Grundmauern nieder [From previous turns]. Das Ereignis hinterließ ein tiefes generationenübergreifendes Trauma im Gedächtnis der Familie.
+* **Die medizinische Folge:** Friedrich Fillies war infolge der schweren Erkrankung nicht mehr in der Lage, den Hof operativ zu führen. Er verbrachte seine verbleibenden Lebensjahre unter medizinischer Verwahrung in der regionalen lippischen Heilanstalt.
 
 ---
 
@@ -55,7 +55,7 @@ Trotz der vollständigen wirtschaftlichen und baulichen Vernichtung des Hofes gi
 ---
 
 ## 🗺️ Interne Querverweise
-* Zur vorindustriellen Generation des Vaters: [Johann Hermann Christian Fillies](Johann_Hermann_Christian_Fillies)
-* Zum weichenden Bruder und dem Ziegelmeister-Zweig: [Heinrich Adolf Fillies](Heinrich_Adolf_Fillies)
-* Zum Lebenslauf der Tochter und Nebelung-Managerin: [Lina Fillies](Lina_Fillies)
-* Zur Übersicht aller wissenschaftlichen Archivsignaturen: [Kritischer Apparat (Quellen)](Quellen_und_Archive)
+* Zur vorindustriellen Generation des Vaters: [Johann Hermann Christian Fillies](Johann-Hermann-Christian-Fillies)
+* Zum weichenden Bruder und dem Ziegelmeister-Zweig: [Heinrich Adolf Fillies](Heinrich-Adolf-Fillies)
+* Zum Lebenslauf der Tochter und Nebelung-Managerin: [Lina Fillies](Lina-Fillies)
+* Zur Übersicht aller wissenschaftlichen Archivsignaturen: [Kritischer Apparat (Quellen)](Quellen-und-Archive)
