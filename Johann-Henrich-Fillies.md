@@ -1,6 +1,9 @@
 ## Johann Henrich Fillies: Der Festiger der Kötterstätte
+
 Diese Seite dokumentiert die Lebensdaten des Kolons Johann Henrich Fillies. Im frühen 19. Jahrhundert sicherte er durch die Ehe mit Anna Margarethe Schlingdah das rechtliche Erbe und die wirtschaftliche Basis der Familie in Hörste.
+
 ------------------------------
+
 ## 📜 Biografische Kerndaten
 
 * Geburt: 26. November 1788 in Heiden (Grafschaft Lippe)
