@@ -79,13 +79,13 @@ Durch den strategischen Zusammenschluss des Vollmeier-Besitzes aus Billinghausen
 
 ---
 ## 🗺️ Interne Querverweise
-* Zur älteren Tochter und dem Ziegelmeister-Zweig: [Friederike Karoline W. A. Mellies](Friederike_Mellies) und [Heinrich Adolf Fillies](Heinrich_Adolf_Fillies)
-* Zur Enkelgeneration und der Versicherungsleitung in Kassel: [Ernst-August Fillies](Ernst_August_Fillies)
-* Zur Enkeltochter und späteren Schwiegertochter: [Martha Obermeier (Fillies)](Martha_Obermeier_Fillies)
-* Zur Parallel-Ehe der Tochter Caroline an der Waldstraße: [Friedrich "Fritz" Fillies](Friedrich_Fritz_Fillies)
-* Zur Zusammenführung des Ziegelmeistergeldes mit der Tochter Martha (1901): [Linie Fillies](Linie_Fillies)
-* Zur ersten Mellies-Schleife der Geschwistergeneration im Jahr 1844: [Johann Hermann Christian Fillies](Johann_Hermann_Christian_Fillies)
-* Zum Branderbe der Tochter Caroline Obermeir an der Waldstraße: [Lina Fillies](Lina_Fillies)
-* Zum künstlerischen Erbe der Tochter Wilma: [Der Zweig Wiegmann](Zweig_Wiegmann)
-* Zur kritischen Aufarbeitung des Baugeschäfts der Tochter Frieda: [Der Zweig Nebelung](Zweig_Nebelung)
-* Zur Übersicht aller wissenschaftlichen Archivsignaturen: [Kritischer Apparat (Quellen)](Quellen_und_Archive)
+* Zur älteren Tochter und dem Ziegelmeister-Zweig: [Friederike Karoline W. A. Mellies](Friederike_Mellies) und [Heinrich Adolf Fillies](Heinrich-Adolf-Fillies)
+* Zur Enkelgeneration und der Versicherungsleitung in Kassel: [Ernst-August Fillies](Ernst-August-Fillies)
+* Zur Enkeltochter und späteren Schwiegertochter: [Martha Obermeier (Fillies)](Martha-Obermeier-Fillies)
+* Zur Parallel-Ehe der Tochter Caroline an der Waldstraße: [Friedrich "Fritz" Fillies](Friedrich-Fritz-Fillies)
+* Zur Zusammenführung des Ziegelmeistergeldes mit der Tochter Martha (1901): [Linie Fillies](Linie-Fillies)
+* Zur ersten Mellies-Schleife der Geschwistergeneration im Jahr 1844: [Johann Hermann Christian Fillies](Johann-Hermann-Christian-Fillies)
+* Zum Branderbe der Tochter Caroline Obermeir an der Waldstraße: [Lina Fillies](Lina-Fillies)
+* Zum künstlerischen Erbe der Tochter Wilma: [Der Zweig Wiegmann](Zweig-Wiegmann)
+* Zur kritischen Aufarbeitung des Baugeschäfts der Tochter Frieda: [Der Zweig Nebelung](Zweig-Nebelung)
+* Zur Übersicht aller wissenschaftlichen Archivsignaturen: [Kritischer Apparat (Quellen)](Quellen-und-Archive)
