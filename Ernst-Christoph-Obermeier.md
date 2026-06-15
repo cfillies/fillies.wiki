@@ -24,10 +24,12 @@ Aus der Ehe von Ernst Christoph Obermeier auf dem Krugsitz gingen die unmittelba
 Aus der Ehe des Hoferben Ernst August stammte die im 20. Jahrhundert prägende Geschwisterreihe der fünf Obermeier-Schwestern. 
 
 1. *Martha Obermeier (21.12.1907 – 15.02.1944):* Heiratede ihren leiblichen Cousin 1. Grades Ernst-August Fillies (Mutter von Ernst-Otto Fillies).
-2. *Caroline Obermeir (*1875): Heiratede Friedrich "Fritz" Fillies (Hofbrand-Zäsur 1910 an der Waldstraße).
 3. *Wilma Obermeier (1913–2008):* Heiratede Hans Wiegmann (Die Bielefelder Malerin, Rohrteichstraße 56).
 4. *Frieda Obermeier:* Heiratede den Baumeister Bernhard Nebelung (Nebelung GmbH).
 5. *Erna Obermeier:* Emigrierte in den 1920er-Jahren dauerhaft nach Queens (New York City).
+
+!!!!!! Karoline muss eine Generation früher gewesen sein. z.b. eine Schwester von Ernst August
+2. *Caroline Obermeir (*1875): Heiratete Friedrich "Fritz" Fillies (Hofbrand-Zäsur 1910 an der Waldstraße).
 
 
 ## 🔬 Wissenschaftlicher Apparat: Belege und Signaturen
