@@ -11,7 +11,9 @@ Diese Seite dokumentiert die Biografie von Heinrich Adolf Fillies. Sein Lebenswe
 * **Geburt/Nottaufe:** 17. Oktober 1851 in Hörste (Fürstentum Lippe)
 * **Eltern:** Johann Hermann Christian Fillies (1825–1859) und Luise Charlotte Friederike Habrigoh (1791–1859)
 *  **Ehepartnerin:** Friederike Karoline Wilhelmine Amalie Mellies* 
-*  **Kinder:** Ernst-August Fillies (ca. *1900) sowie die Hörster Hauptlinie um Friedrich "Fritz" Fillies (*1868)
+*  **Kinder:** Ernst-August Fillies (ca. *1900) sowie die Hörster Hauptlinie um Friedrich "Fritz" Fillies (*1868), August Heinrich Hermann Fillies (Ziegler)
+
+(gedbas.genealogy.net)[https://gedbas.genealogy.net/person/show/1051253488]
 
 ### 📑 Primärbeleg (Geburt):
 * **Quelle:** *Kirchenbuch der evangelisch-reformierten Kirchengemeinde Stapelage*, **Band 6 (Taufregister 1851), Seite 144, laufende Nummer 48**.
