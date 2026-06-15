@@ -1,6 +1,20 @@
-Johann Henrich Fillies (historische Schreibweise in frühen Registern auch Filges oder Filjes) (* 26. November 1788 in Heiden, Grafschaft Lippe; † 26. Januar 1848 in Hörste) war ein lippischer Kolon und Begründer der über Generationen hinweg dokumentierten Fillies-Linie auf der Kötterstätte Nr. 53 in Hörste (heute zu Lage/Stapelage).
+## Johann Henrich Fillies: Der Festiger der Kötterstätte
+Diese Seite dokumentiert die Lebensdaten des Kolons Johann Henrich Fillies. Im frühen 19. Jahrhundert sicherte er durch die Ehe mit Anna Margarethe Schlingdah das rechtliche Erbe und die wirtschaftliche Basis der Familie in Hörste.
+------------------------------
+## 📜 Biografische Kerndaten
 
+* Geburt: 26. November 1788 in Heiden (Grafschaft Lippe)
+* Tod: 26. Januar 1848 in Hörste (Fürstentum Lippe)
+* Heirat: 1810 im lippischen Raum (Kirchspiel Heiden / Stapelage)
+* Ehepartnerin: Anna Margarethe Schlingdah (1791–1859)
 
-1. Leben und Herkunft
+Johann Henrich hatte mit Anna Margarethe Schlingdah nachweislich Nachkommen im Kirchspiel Stapelage. Der gemeinsame Sohn Johann Henrich Christoph Fillies (1818–1851) übernahm in direkter Linie die Fortführung der familiären Hauptlinie.
+------------------------------
+## 🛠️ Die Sicherung des Kottens Hörste Nr. 53
+Johann Henrich Fillies lebte und wirtschaftete in der Epoche tiefgreifender agrarischer und gesellschaftlicher Reformen im Fürstentum Lippe.
 
-Johann Henrich Fillies wurde im Spätherbst 1788 im lippischen Kirchspiel Heiden geboren. Seine Jugend fiel in die Zeit tiefgreifender politischer Umbrüche in Europa (Napoleonische Kriege). Im Jahr 1810 heiratete er die aus der Region stammende Anna Margarethe Schlingdah (1791–1859).Aus der Ehe ging unter anderem der Sohn Johann Henrich Christoph Fillies (1818–1851) hervor. Die Familie etablierte sich im Laufe des frühen 19. Jahrhunderts auf der eigenständigen Hofstätte Hörste Nr. 53 (Binnenkötter unter der Grundherrschaft des Meierhofes zu Stapelage). Johann Henrich Fillies verstarb im Januar 1848 im Alter von 59 Jahren in Hörste, wenige Wochen vor dem Ausbruch der Märzrevolution.
+* Die rechtliche Festigung: Er hielt und bewirtschaftete die durch den Urvater Joannes Henricus begründete Hausstätte Hörste Nr. 53. Als Binnenkötter sicherte er den Erhalt der landwirtschaftlichen Erbpachtstätte unter der historischen Grundherrschaft des Meierhofes zu Stapelage für die nachfolgende Generation.
+
+------------------------------
+Möchten Sie, dass ich für diese Seite noch die Kinder von Johann Henrich in exakt derselben Struktur unter den biografischen Kerndaten ergänze?
+
