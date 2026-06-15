@@ -4,7 +4,7 @@ Diese Seite dokumentiert die Biografie von Heinrich Adolf Fillies. Sein Lebenswe
 
 ---
 
-![alt](images/heinrich-adolf.jpg)
+![alt](images/heinrich_adolf.jpg)
 
 ## 📜 Biografische Kerndaten und Geburtsbeleg
 
