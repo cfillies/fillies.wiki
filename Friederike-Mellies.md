@@ -9,7 +9,7 @@ Diese Seite dokumentiert die verifizierten Lebensdaten von Friederike Karoline W
 * **Geburt:** Zweite Hälfte des 19. Jahrhunderts in Hörste / Billinghausen (Fürstentum Lippe)
 * **Eltern:** Ernst Christoph Obermeier genannt Mellies (Vollmeier und Krüger, Hausstätte Hörste Nr. 31) und dessen Ehefrau (geborene Mellies)
 * **Bruder (Vollgeschwister):** Ernst August Obermeier genannt Mellies (Hoferbe auf Hörste Nr. 31)
-* **Ehepartner:** Heinrich Adolf Fillies (1851–1907, industrieller Ziegelmeister)
+* **Ehepartner:** Johann Henrich Christoph Fillies (1818–1851) 
 * **Kinder:** Ernst-August Fillies (22. Oktober 1902 – 25. Oktober 1961)
 
 ![alt](images/heinrich_adolf.jpg)
@@ -42,7 +42,7 @@ Durch die strikte Einhaltung dieser Generationenebenen löst sich das Verwandtsc
 ---
 
 ## 🗺️ Interne Querverweise
-* Zum Ehemann und dessen Ziegelmeister-Aufstieg: [Heinrich Adolf Fillies](Heinrich_Adolf_Fillies)
+* Zum Ehemann: [Johann Henrich Christoph Fillies (1818–1851)](Johan_Henrich_Christoph_Fillies)
 * Zur großbäuerlichen Biografie des Vaters: [Ernst Christoph Obermeier](Ernst_Christoph_Obermeier)
 * Zum Bruder und Vater der Schwestern: [Ernst Christoph Obermeier](Ernst_Christoph_Obermeier.md#1-die-unmittelbaren-kinder-aeltere-generation-des-19-jahrhunderts)
 * Zum Sohn und dessen Lebensdaten laut Grabmal: [Ernst-August Fillies](Ernst_August_Fillies)
