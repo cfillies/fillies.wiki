@@ -10,7 +10,7 @@ Diese Seite dokumentiert die detaillierte Biografie und die historische Bedeutun
 * **Tod:** 14. September 1859 in Hörste (Fürstentum Lippe)
 * **Eltern:** Johann Henrich Fillies und Anna Marie Ilsabein Nullmeyer
 * **Heirat:** 2. November 1815 in Stapelage
-* **Ehepartnerin:** ![Friederike Karoline Wilhelmine Amalie Mellies](Friederike_Mellies)
+* **Ehepartnerin:** [Friederike Karoline Wilhelmine Amalie Mellies](Friederike_Mellies)
 ---
 [gedbas.genealogy.net](https://gedbas.genealogy.net/person/show/1051253489)
 
