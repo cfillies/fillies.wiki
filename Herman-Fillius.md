@@ -16,7 +16,7 @@ Diese Seite dokumentiert die älteste historische Erwähnung des Familiennamens 
 ![alt](images/hermann-fillius.png)
 ---
 
-https://www.lwl.org/hiko-download/HiKo-Reihe-030-Band-001-reduziert-(2017).pdf Herman Filius Jost Filius Bechterdissen auch als Filliges
+![[alt](https://www.lwl.org/hiko-download/HiKo-Reihe-030-Band-001)](https://www.lwl.org/hiko-download/HiKo-Reihe-030-Band-001-reduziert-(2017).pdf) Herman Filius Jost Filius Bechterdissen auch als Filliges
 
 
 ## ⚖️ Das sozialrechtliche Dokument: "Herman Fillius ist frey"
