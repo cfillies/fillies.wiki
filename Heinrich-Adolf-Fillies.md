@@ -69,7 +69,7 @@ Das im Industriebetrieb erwirtschaftete liquide Kapital ermöglichte im Jahr 190
 ---
 
 ## 🗺️ Interne Querverweise
-* Zur vorindustriellen Generation des Vaters: [Johann Hermann Christian Fillies](Johann_Hermann_Christian_Fillies)
+* Zur vorindustriellen Generation des Vaters: [Johann Hermann Christian Fillies](Johann-Hermann-Christian-Fillies)
 * Zur detaillierten Geografie der Ziegeleistandorte: [Die Ziegelmeister-Zweige](Ziegelmeister_Zweige)
 * Zur folgenden Generation der Versicherungsagentur: [Linie Fillies](Linie_Fillies)
 * Zur Übersicht aller wissenschaftlichen Signaturen: [Kritischer Apparat (Quellen)](Quellen_und_Archive)
