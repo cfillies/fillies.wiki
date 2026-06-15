@@ -15,11 +15,19 @@ Johann Henrich hatte mit Anna Margarethe Schlingdah nachweislich Nachkommen im K
 
 ------------------------------
 
+🌳 Die Eltern
+
+Vater: Johann Henrich Filges (Fillies) (* um 1750–1765) – ansässig und dokumentiert im Kirchspiel Heiden (Lippe).
+Mutter: Anna Maria Dorothea Catrine Elisabeth Recksiek (* 1747) – verheiratet im Kirchspiel Heiden
+
+Die Eltern führten die Familie durch die Zeit der napoleonischen Kriege und sicherten die Taufe und Ausbildung ihres Sohnes im traditionsreichen ländlichen Kirchspiel Heiden.
+
+
+
 ## 🛠️ Die Sicherung des Kottens Hörste Nr. 53
 Johann Henrich Fillies lebte und wirtschaftete in der Epoche tiefgreifender agrarischer und gesellschaftlicher Reformen im Fürstentum Lippe.
 
 * Die rechtliche Festigung: Er hielt und bewirtschaftete die durch den Urvater Joannes Henricus begründete Hausstätte Hörste Nr. 53. Als Binnenkötter sicherte er den Erhalt der landwirtschaftlichen Erbpachtstätte unter der historischen Grundherrschaft des Meierhofes zu Stapelage für die nachfolgende Generation.
 
 ------------------------------
-Möchten Sie, dass ich für diese Seite noch die Kinder von Johann Henrich in exakt derselben Struktur unter den biografischen Kerndaten ergänze?
 
