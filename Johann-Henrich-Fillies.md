@@ -17,10 +17,7 @@ Johann Henrich hatte mit Anna Margarethe Schlingdah nachweislich Nachkommen im K
 
 🌳 Die Eltern
 
-Vater: Johann Tönnies Christoffel Filjes (Fillies) (* 1747) – ansässig und dokumentiert im Kirchspiel Heiden.
-Mutter: Anna Maria Dorothea Catrine Elisabeth Recksiek (* 1747) – verheiratet im Kirchspiel Heiden
-
-Die Eltern führten die Familie durch die Zeit der napoleonischen Kriege und sicherten die Taufe und Ausbildung ihres Sohnes im traditionsreichen ländlichen Kirchspiel Heiden.
+???
 
 🌳 Die Kinder
 
