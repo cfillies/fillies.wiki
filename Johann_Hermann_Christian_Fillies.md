@@ -16,7 +16,7 @@ Diese Seite dokumentiert die detaillierte Biografie und die strategische Bedeutu
 Wir haben Heinrich Adolf (*1851), Friedrich „Fritz“ (*1868) und Friedrich Wilhelm (*1858) erfasst [From previous turns].Die Realität: Zwischen 1851 und 1868 liegen 17 Jahre. In dieser Lücke verbreiten sich die fehlenden Schwestern und Brüder dieses Zweiges, darunter auch der namentlich noch unbenannte Vater des Bochumer Cousins Günther Fillies.
 
 ---
-
+[gedbas.genealogy.net](https://gedbas.genealogy.net/person/show/1051253490)
 
 ## ⚖️ Das Minorat und das Schicksal des weichenden Erben
 
