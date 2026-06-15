@@ -9,9 +9,19 @@ Diese Seite dokumentiert die Biografie von Heinrich Adolf Fillies. Sein Lebenswe
 ## 📜 Biografische Kerndaten und Geburtsbeleg
 
 * **Geburt/Nottaufe:** 17. Oktober 1851 in Hörste (Fürstentum Lippe)
-* **Eltern:** Johann Hermann Christian Fillies (1825–1859) und Luise Charlotte Friederike Habrigoh (1791–1859)
-*  **Ehepartnerin:** Friederike Karoline Wilhelmine Amalie Mellies* 
-*  **Kinder:** Ernst-August Fillies (ca. *1900) sowie die Hörster Hauptlinie um Friedrich "Fritz" Fillies (*1868), August Heinrich Hermann Fillies (Ziegler),  [Gottlieb August Fillies](https://www.lippe-haeuser-wiki.de/index.php?title=Hiddentruper_Stra%C3%9Fe_15_(H%C3%B6rste)) (1864–1924) (Bochumer Linie ???), Elise Henriette Dorothea (die jedoch bereits 1871 als Säugling verstarb)
+* **Eltern:** Johann Heinrich Christoph Fillies und Friederike Karoline Wilhelmine Amalie Mellies
+*  **Ehepartnerin:** Karoline Auguste Boehmer* 
+*  **Kinder:** Die tatsächliche Geschwisterreihe der weichenden Söhne und des Hoferben von Heinrich Adolf Fillies (* 1851) umfasst nachweislich folgende Brüder und Schwestern:
+
+(August) Wilhelm Fillies ( 1858)*: Der älteste Bruder, Vater des oben genannten Adolf Heinrich Hermann.
+Gottlieb August Fillies ( 1864)*: Der Ziegelmeister, der später nach Bochum auswanderte.
+Friedrich „Fritz“ Fillies ( 1868): Der Bruder, der laut Ihren Unterlagen den Hof übernahm und später ansteckte.
+Ernst August Fillies: Ihr Versicherungskaufmann, der in Kassel lernte und später nach Bielefeld zog.
+Elise Henriette Dorothea (die jedoch bereits 1871 als Säugling verstarb)
+Charlotte Wilhelmine Fillies
+August Heinrich Adolf Fillies (1870–1873)
+
+
 
 [gedbas.genealogy.net](https://gedbas.genealogy.net/person/show/1051253488) hier steht [Karoline Auguste Böhmer](https://gedbas.genealogy.net/person/show/1051253444) als Ehefrau
 
