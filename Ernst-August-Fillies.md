@@ -10,7 +10,7 @@ Diese Seite dokumentiert die biografischen Meilensteine von Ernst-August Fillies
 
 ---
 
-![alt](images/ernst-august.jpg)
+![alt](images/ernst_august.jpg)
 
 ## 📜 Biografische Kerndaten
 
