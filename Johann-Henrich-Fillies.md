@@ -28,7 +28,7 @@ Johann Henrich Christoph Fillies (* 26. November 1818; † 1851): Der direkte Ha
 
 Friedrich Wilhelm Fillies: Der zweite urkundlich erfasste Sohn der Familie, der ebenfalls in den lippischen Zivil- und Kirchenakten des frühen 19. Jahrhunderts Erwähnung findet.
 
-Johann Hermann Christian Fillies (* 1825 in Stapelage): Ein weiterer Sohn der Geschwisterreihe, der in den genealogischen Verzeichnissen der Region (u.a. in der [GEDBAS-Datenbank](https://gedbas.genealogy.net/person/show/1051253490)) erfasst ist.
+[Johann Hermann Christian Fillies](Johann_Hermann_Christian_Fillies) (* 1825 in Stapelage): Ein weiterer Sohn der Geschwisterreihe, der in den genealogischen Verzeichnissen der Region (u.a. in der [GEDBAS-Datenbank](https://gedbas.genealogy.net/person/show/1051253490)) erfasst ist.
 
 ## 🛠️ Die Sicherung des Kottens Hörste Nr. 53
 Johann Henrich Fillies lebte und wirtschaftete in der Epoche tiefgreifender agrarischer und gesellschaftlicher Reformen im Fürstentum Lippe.
