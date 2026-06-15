@@ -11,7 +11,7 @@ Diese Seite dokumentiert die Biografie von Heinrich Adolf Fillies. Sein Lebenswe
 * **Geburt/Nottaufe:** 17. Oktober 1851 in Hörste (Fürstentum Lippe)
 * **Eltern:** Johann Heinrich Christoph Fillies und Friederike Karoline Wilhelmine Amalie Mellies
 *  **Ehepartnerin:** Karoline Auguste Boehmer* 
-*  **Kinder:** Die tatsächliche Geschwisterreihe der weichenden Söhne und des Hoferben von Heinrich Adolf Fillies (* 1851) umfasst folgende Brüder und Schwestern:
+*  **Kinder:**:
 
 Gottlieb August Fillies ( 1864)*: Der Ziegelmeister, der später nach Bochum auswanderte.
 
