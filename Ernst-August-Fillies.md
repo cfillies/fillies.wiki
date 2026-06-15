@@ -90,9 +90,9 @@ Während des Zweiten Weltkriegs blieb Ernst-August Fillies von einem direkten Fr
 ---
 
 ## 🗺️ Interne Querverweise
-* Zum Vater und dessen Ziegelmeister-Aufstieg: [Heinrich Adolf Fillies](Heinrich_Adolf_Fillies)
-* Zu den berühmten Obermeier-Schwägerinnen (Wilma Wiegmann, Frieda Nebelung): [Zweig Wiegmann Nebelung](Zweig_Wiegmann_Nebelung)
+* Zum Vater und dessen Ziegelmeister-Aufstieg: [Heinrich Adolf Fillies](Heinrich-Adolf-Fillies)
+* Zu den berühmten Obermeier-Schwägerinnen (Wilma Wiegmann, Frieda Nebelung): [Zweig Wiegmann Nebelung](Zweig-Wiegmann-Nebelung)
 * Zu den mündlich überlieferten Berichten über die Gestapo-Haftzeit und das HAPAG-Dampfergemälde von Th. Becher im Heideweg 4: [Anhang: Mündliche Überlieferungen](Unbestaetigte_Ueberlieferungen)
-* Zur Ehefrau und deren TBC-Schicksal: [Martha Obermeier (Fillies)](Martha_Obermeier_Fillies)
-* Zur Fortführung der Generalagentur durch den Sohn: [Ernst-Otto Fillies](Ernst_Otto_Fillies)
+* Zur Ehefrau und deren TBC-Schicksal: [Martha Obermeier (Fillies)](Martha-Obermeier-Fillies)
+* Zur Fortführung der Generalagentur durch den Sohn: [Ernst-Otto Fillies](Ernst-Otto-Fillies)
 * Zu den mündlichen Überlieferungen der Kasseler Epoche: [Anhang: Mündliche Überlieferungen](Unbestaetigte_Ueberlieferungen)
