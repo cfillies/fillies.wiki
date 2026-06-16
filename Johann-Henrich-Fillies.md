@@ -11,7 +11,7 @@ Diese Seite dokumentiert die Lebensdaten des Kolons Johann Henrich Fillies. Im f
 * Heirat: 1810 im lippischen Raum (Kirchspiel Heiden / Stapelage)
 * Ehepartnerin: Anna Margarethe Schlingdah (1791–1859)
 
-Johann Henrich hatte mit Anna Margarethe Schlingdah nachweislich Nachkommen im Kirchspiel Stapelage. Der gemeinsame Sohn Johann Henrich Christoph Fillies (1818–1851) übernahm in direkter Linie die Fortführung der familiären Hauptlinie.
+Johann Henrich hatte mit Anna Margarethe Schlingdah nachweislich Nachkommen im Kirchspiel Stapelage. Der gemeinsame Sohn Johann Henrich Christoph Fillies (1818–1851) übernahm zunächst in direkter Linie die Fortführung der familiären Hauptlinie und verstarb aber früh.
 
 ------------------------------
 
