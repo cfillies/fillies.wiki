@@ -1,4 +1,4 @@
-# Heinrich Adolf Fillies: Der Ziegelmeister und Wegbereiter
+# Fritz Fillies: Der Ziegelmeister und Wegbereiter
 
 Diese Seite dokumentiert die Biografie von Heinrich Adolf Fillies. Sein Lebensweg steht exemplarisch für den radikalen sozialen Aufstieg einer Familie im Zuge der Industrialisierung des 19. Jahrhunderts. Durch den Verzicht auf unfreien Agrarboden und den Wechsel in die moderne Großindustrie schuf er das finanzielle Fundament für die nachfolgenden Generationen.
 
@@ -17,7 +17,7 @@ Gottlieb August Fillies ( 1864)*: Der Ziegelmeister, der später nach Bochum aus
 
 Friedrich „Fritz“ Fillies ( 1868): Der Bruder, der laut Ihren Unterlagen den Hof übernahm und später ansteckte.
 
-Ernst August Fillies: Ihr Versicherungskaufmann, der in Kassel lernte und später nach Bielefeld zog.
+Enkel: Ernst August Fillies: Ihr Versicherungskaufmann, der in Kassel lernte und später nach Bielefeld zog.
 
 Elise Henriette Dorothea (die jedoch bereits 1871 als Säugling verstarb)
 
@@ -38,7 +38,7 @@ August Heinrich Adolf Fillies (1870–1873)
 
 ## ⚖️ Das Minoratsrecht als Katalysator (Hofausschluss)
 
-Die Biografie von Heinrich Adolf Fillies wurde maßgeblich durch das im Fürstentum Lippe geltende, unerbittliche *Minoratsrecht* (Jüngstenrecht) bestimmt.
+Die Biografie von Fritz Fillies wurde maßgeblich durch das im Fürstentum Lippe geltende, unerbittliche *Minoratsrecht* (Jüngstenrecht) bestimmt.
 
 * **Der rechtliche Ausschluss:** Als ältester Sohn war er per Gesetz von der Erbfolge auf der väterlichen Hausstätte **Hörste Nr. 53 (Waldstraße 23)** ausgeschlossen. 
 * **Der Traditionsbruch:** Anstatt als landloser Knecht im Lipperland zu verbleiben, verließ Heinrich Adolf die Heimatgemeinde, um eine industrielle Existenz aufzubauen.
