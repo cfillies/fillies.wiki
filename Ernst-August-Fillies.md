@@ -15,7 +15,7 @@ Diese Seite dokumentiert die biografischen Meilensteine von Ernst-August Fillies
 ## 📜 Biografische Kerndaten
 
 * **Geburt:** 22. Oktober 1902 in Hörste (Fürstentum Lippe)
-* **Eltern:** Ernst August Fillies I
+* **Eltern:** unbekannt, der Vater wohl Sohn von Fritz Fillies oder eines Bruders von ihm
 * **Tod:** 25. Oktober 1961 in Westfalen
 * **Ehepartnerin:** Martha Obermeier (1907–1944)
 * **Kinder:** Ernst-Otto Fillies (*1938 in Kassel), Barbara Fillies
