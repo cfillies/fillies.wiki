@@ -21,7 +21,7 @@ Johann Henrich hatte mit Anna Margarethe Schlingdah nachweislich Nachkommen im K
 
 🌳 Die Kinder
 
-Johann Henrich Christoph Fillies (* 26. November 1818; † 1851): Der direkte Haupterbe der Erbpacht-Hofstätte Hörste Nr. 53. Er heiratete 1844 Friederike Karoline Wilhelmine Amalie Mellies und wurde der Vater des späteren Wanderzieglers Heinrich Adolf Fillies.
+Johann Henrich Christoph Fillies (* 26. November 1818; † 1851): Der direkte Haupterbe der Erbpacht-Hofstätte Hörste Nr. 53. Er heiratete 1844 Friederike Karoline Wilhelmine Amalie Mellies.
 
 Friedrich Wilhelm Fillies: Der zweite urkundlich erfasste Sohn der Familie, der ebenfalls in den lippischen Zivil- und Kirchenakten des frühen 19. Jahrhunderts Erwähnung findet.
 
