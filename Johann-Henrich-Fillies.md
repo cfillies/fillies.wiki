@@ -27,6 +27,13 @@ Friedrich Wilhelm Fillies: Der zweite urkundlich erfasste Sohn der Familie, der 
 
 [Johann Hermann Christian Fillies](Johann-Hermann-Christian-Fillies) (* 1825 in Stapelage): Ein weiterer Sohn der Geschwisterreihe, der in den genealogischen Verzeichnissen der Region (u.a. in der [GEDBAS-Datenbank](https://gedbas.genealogy.net/person/show/1051253490)) erfasst ist.
 
+1. Die ältere Generation der lippischen Kirchenbücher (Stapelage)Die drei älteren Brüder wurden in der ersten Hälfte des 19. Jahrhunderts geboren (1818, 1825 und um 1828). Da sie alle vor Ihrem Ur-Urgroßvater Fritz (* 1837) zur Welt kamen, sind ihre Taufen vollständig im älteren Band des Taufregisters Stapelage verzeichnet. Sie tauchen dort als Söhne des alten Kötterpaares Johann Henrich Fillies ( 1788)* und Anna Margarethe Schlingdah ( 1791)* auf.
+
+2. Das lippische Anerbenrecht und die HofübergabeD ass wir diese Söhne so genau zuordnen können, liegt an den Grund- und Katasterakten von Hörste Nr. 53.
+Der älteste Bruder Johann Heinrich Christoph ( [1](https://gedbas.genealogy.net/)1818)* war der eigentliche Hoferbe. Er heiratete Friederike Mellies.
+Da er jedoch bereits 1851 im jungen Alter von 32 Jahren verstarb und keine erwachsenen Söhne hinterließ, ging das Recht am Hof auf die jüngeren Brüder über.
+Am Ende übernahm Ihr Ur-Urgroßvater Fritz Fillies ( [1](https://forum.ahnenforschung.net/forum/thread/181496-suche-familie-melljes-aus-lippe/)1837)* als jüngstes Nesthäkchen die Kötterstätte, weshalb er auch im Urkataster von 1883 als offizieller Besitzer eingetragen wurde.3. Die echten, regionalen GEDBAS-Dateien (Seitenlinien) Während der von Ihnen gelöschte GEDBAS-Eintrag (Heinrich Adolf *1851) nachweislich falsch war, sind die Einträge zu den Brüdern in den regionalen Datenbanken (wie dem lippischen GEDBAS-Verzeichnis) im Kern real.
+
 ## 🛠️ Die Sicherung des Kottens Hörste Nr. 53
 Johann Henrich Fillies lebte und wirtschaftete in der Epoche tiefgreifender agrarischer und gesellschaftlicher Reformen im Fürstentum Lippe.
 
