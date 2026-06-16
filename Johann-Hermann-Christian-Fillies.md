@@ -8,7 +8,7 @@ Diese Seite dokumentiert die detaillierte Biografie und die strategische Bedeutu
 
 * **Geburt:** 1. Mai 1825 in Hörste (Fürstentum Lippe)
 * **Taufe:** 8. Mai 1825 in der evangelisch-reformierten Kirche zu [Stapelage](https://genealogy.net)
-* **Eltern:** Johann Heinrich Christoph Fillies (1787–1859) und Anna Margarethe Schlingdah (1791–1859)
+* **Eltern:** Johann Henrich Fillies (1787–1859) und Anna Margarethe Schlingdah (1791–1859)
 * **Heirat:** 17. Oktober 1851 in Stapelage
 * **Ehepartnerin:** Luise Charlotte Friederike Habrigoh (in preußischen Zivilakten oft *Havergoh* oder *Habergo*)
 * **Kinder:** [Friedrich Wilhelm Fillies](Ziegelmeister-Zweige)
