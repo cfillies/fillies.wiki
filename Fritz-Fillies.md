@@ -1,16 +1,18 @@
 # Fritz Fillies: Der Ziegelmeister und Wegbereiter
 
-Diese Seite dokumentiert die Biografie von Heinrich Adolf Fillies. Sein Lebensweg steht exemplarisch für den radikalen sozialen Aufstieg einer Familie im Zuge der Industrialisierung des 19. Jahrhunderts. Durch den Verzicht auf unfreien Agrarboden und den Wechsel in die moderne Großindustrie schuf er das finanzielle Fundament für die nachfolgenden Generationen.
+Diese Seite dokumentiert die Biografie von Fritz Fillies. 
+
+Sein Sohn und Vater von Ernst-August ist noch unbekannt. Dessen Lebensweg steht exemplarisch für den radikalen sozialen Aufstieg einer Familie im Zuge der Industrialisierung des 19. Jahrhunderts. Durch den Verzicht auf unfreien Agrarboden und den Wechsel in die moderne Großindustrie schuf er das finanzielle Fundament für die nachfolgenden Generationen.
 
 ---
 
-![alt](images/heinrich_adolf.jpg)
+![Bild des Sohnes und Vaters von Ernst-August](images/heinrich_adolf.jpg)
 
 ## 📜 Biografische Kerndaten und Geburtsbeleg
 
 * **Geburt/Nottaufe:** 17. Oktober 1851 in Hörste (Fürstentum Lippe)
-* **Eltern:** Johann Heinrich Christoph Fillies und Friederike Karoline Wilhelmine Amalie Mellies
-*  **Ehepartnerin:** Karoline Auguste Boehmer* 
+* **Eltern:** Johann Henrich Fillies und Anna Margarethe Schlingdah (1791–1859)
+*  **Ehepartnerin:** Friederike Ebert (* 1841)* 
 *  **Kinder:**:
 
 Gottlieb August Fillies ( 1864)*: Der Ziegelmeister, der später nach Bochum auswanderte.
@@ -73,7 +75,6 @@ Das im Industriebetrieb erwirtschaftete liquide Kapital ermöglichte im Jahr 190
 ---
 
 ## 🗺️ Interne Querverweise
-* Zur vorindustriellen Generation des Vaters: [Johann Hermann Christian Fillies](Johann-Hermann-Christian-Fillies)
 * Zur detaillierten Geografie der Ziegeleistandorte: [Die Ziegelmeister-Zweige](Ziegelmeister-Zweige)
 * Zur folgenden Generation der Versicherungsagentur: [Linie Fillies](Linie-Fillies)
 * Zur Übersicht aller wissenschaftlichen Signaturen: [Kritischer Apparat (Quellen)](Quellen-und-Archive)
