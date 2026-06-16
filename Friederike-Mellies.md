@@ -10,9 +10,6 @@ Diese Seite dokumentiert die verifizierten Lebensdaten von Friederike Karoline W
 * **Eltern:** Ernst Christoph Obermeier genannt Mellies (Vollmeier und Krüger, Hausstätte Hörste Nr. 31) und dessen Ehefrau (geborene Mellies)
 * **Bruder (Vollgeschwister):** Ernst August Obermeier genannt Mellies (Hoferbe auf Hörste Nr. 31)
 * **Ehepartner:** Johann Henrich Christoph Fillies (1818–1851) 
-* **Kinder:** Ernst-August Fillies (22. Oktober 1902 – 25. Oktober 1961)
-
-![alt](images/heinrich-adolf.jpg)
 ---
 
 ## ⚖️ Die Generationen-Einordnung: Die leibliche Tante
