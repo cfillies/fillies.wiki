@@ -23,23 +23,24 @@ Diese Seite dokumentiert die historisch bewiesenen Lebensdaten von Martha Oberme
 
 ##Die Tragödie des Krieges & Die Erkrankung an TBC
 
-Mit Beginn der 1940er-Jahre wurde das Leben der jungen Familie durch zwei schwere Schläge erschüttert. Zum einen geriet das Rüstungszentrum Kassel zunehmend in das Visier der alliierten Luftangriffe. Zum anderen erkrankte Martha schwer an Tuberkulose (TBC), einer zu dieser Zeit hochansteckenden und oft tödlichen Lungenkrankheit.Die Evakuierung der KinderDa Martha durch die fortschreitende Krankheit zunehmend geschwächt war und Ernst-August seine beruflichen Pflichten sowie seine im Verborgenen stattfindende, mutige Rettungsarbeit für jüdische Flüchtlinge koordinieren musste, war die Versorgung der Kinder in Kassel gefährdet. Ernst-August reagierte entschlossen und evakuierte den ca. 5-jährigen Ernst-Otto und seine Schwester Barbara aus dem bedrohten Kassel in die ländliche Sicherheit nach Lippe.
-Zufluchtsort wurde das in den 1930er-Jahren vom Baumeister Bernhard Nebelung und seiner Prokuristin Lina Fillies (* 1904) errichtete, moderne Haus „Heide“ in Pottenhausen. Hier fanden die Kinder eine sichere Bleibe. Ein unschätzbares Foto aus dieser Zeit dokumentiert den dortigen Alltag: Es zeigt die Kinder Ernst-Otto und Barbara im Garten, behütet von ihrem liebevollen Urgroßvater (dem alten Ziegler aus der Generation Hörste Nr. 53) und ihrer großen Cousine Gisela Nebelung.
+Mit Beginn der 1940er-Jahre wurde das Leben der jungen Familie durch zwei schwere Schläge erschüttert. Zum einen geriet das Rüstungszentrum Kassel zunehmend in das Visier der alliierten Luftangriffe. Zum anderen erkrankte Martha schwer an Tuberkulose (TBC), einer zu dieser Zeit hochansteckenden und oft tödlichen Lungenkrankheit.
+
+##Die Evakuierung der Kinder
+
+Da Martha durch die fortschreitende Krankheit zunehmend geschwächt war und Ernst-August seine beruflichen Pflichten koordinieren musste, war die Versorgung der Kinder in Kassel gefährdet. Ernst-August reagierte entschlossen und evakuierte den ca. 5-jährigen Ernst-Otto und seine Schwester Barbara aus dem bedrohten Kassel in die ländliche Sicherheit nach Lippe.
+Zufluchtsort wurde das in den 1930er-Jahren von Bernhard Nebelung und seiner Prokuristin Lina Fillies (* 1904) errichtete, moderne Haus in der Pottenhausener Heide. Hier fanden die Kinder eine sichere Bleibe. Ein unschätzbares Foto aus dieser Zeit dokumentiert den dortigen Alltag: Es zeigt die Kinder Ernst-Otto und Barbara im Garten, behütet von ihrem liebevollen Urgroßvater (dem alten Ziegler aus der Generation Hörste Nr. 53) und ihrer großen Cousine Gisela Nebelung.
 
 ##Der schlesische Kuraufenthalt: 
 
 Sanatorium Dr. BrehmerUm das Leben seiner schwerkranken Frau zu retten, scheute Ernst-August weder Kosten noch Mühen. Er organisierte für Martha einen Platz in einer der renommiertesten und exklusivsten Heilstätten des Deutschen Reiches: dem Sanatorium Dr. Brehmer im niederschlesischen Görbersdorf (heute Sokołowsko, Polen).
-                      [Das Heidelberg-Massiv / Granitberg]
-                                       │
-                    [Sanatorium Dr. Brehmer / Altes Kurhaus]
-                                       │
-                    [Terrassierte Kuranlagen / Waldpark]
-                                       │
-             [Parkbank: Ernst-August ── Martha ── Lina Fillies]
 
 ##Die historische Kulisse von Görbersdorf
 
-Görbersdorf lag im sogenannten „Reichsluftschutzkeller“ in Niederschlesien und war von Bombenangriffen vollkommen verschont. Das dortige Sanatorium, gegründet von Dr. Hermann Brehmer, war die allererste geschlossene Heilstätte für Lungentuberkulose weltweit und genoss Weltruf. Die Therapie basierte auf einer strengen Freiluft- und Liegekur, reichhaltiger Ernährung und Spaziergängen in den sauerstoffreichen, dichten Nadelwäldern des Waldenburger Berglands.Das historische Dokument der ParkbankEin bewegendes Foto aus den frühen 1940er-Jahren (ca. 1942/1943) hält einen der letzten glücklichen Momente auf den dortigen Kuranlagen fest: Das Bild zeigt Martha lachend und tapfer im hellen Mantel auf einer hölzernen Parkbank des Sanatoriums sit+zen. Im Hintergrund ragt unverkennbar die schlossartige, neugotische Backsteinfassade des „Alten Kurhauses“ empor.Direkt dahinter erhebt sich steil der bewaldete Granitberg (Góra Granitowa) des Heidelberg-Massivs.Mitten im Krieg reisten ihr Ehemann Ernst-August (links im Anschnitt sichtbar) und vor allem ihre treue Schwägerin und Cousine Lina Fillies (rechts auf der Bank) die immense Strecke aus Westfalen/Kassel nach Schlesien hinterher, um Martha in ihrer Einsamkeit zu besuchen, ihr Beistand zu leisten und familiäre Wärme zu schenken.
+Görbersdorf lag im sogenannten „Reichsluftschutzkeller“ in Niederschlesien und war von Bombenangriffen vollkommen verschont. Das dortige Sanatorium, gegründet von Dr. Hermann Brehmer, war die allererste geschlossene Heilstätte für Lungentuberkulose weltweit und genoss Weltruf. Die Therapie basierte auf einer strengen Freiluft- und Liegekur, reichhaltiger Ernährung und Spaziergängen in den sauerstoffreichen, dichten Nadelwäldern des Waldenburger Berglands.
+
+##Das historische Dokument der Parkbank
+
+Ein bewegendes Foto aus den frühen 1940er-Jahren (ca. 1942/1943) hält einen der letzten glücklichen Momente auf den dortigen Kuranlagen fest: Das Bild zeigt Martha lachend und tapfer im hellen Mantel auf einer hölzernen Parkbank des Sanatoriums sitzen. Im Hintergrund ragt unverkennbar die schlossartige, neugotische Backsteinfassade des „Alten Kurhauses“ empor. Direkt dahinter erhebt sich steil der bewaldete Granitberg (Góra Granitowa) des Heidelberg-Massivs. Mitten im Krieg reisten ihr Ehemann Ernst-August (links im Anschnitt sichtbar) und vor allem ihre treue Schwägerin und Cousine Lina Fillies (rechts auf der Bank) die immense Strecke aus Westfalen/Kassel nach Schlesien hinterher, um Martha in ihrer Einsamkeit zu besuchen, ihr Beistand zu leisten und familiäre Wärme zu schenken.
 
 <img width="2608" height="4624" alt="IMG20260617210553" src="https://github.com/user-attachments/assets/59348ebc-04ab-4de5-8362-d88e4df05570" />
 
