@@ -32,7 +32,7 @@ Zufluchtsort wurde das in den 1930er-Jahren von Bernhard Nebelung und seiner Pro
 
 ## Der schlesische Kuraufenthalt: 
 
-Sanatorium Dr. BrehmerUm das Leben seiner schwerkranken Frau zu retten, scheute Ernst-August weder Kosten noch Mühen. Er organisierte für Martha einen Platz in einer der renommiertesten und exklusivsten Heilstätten des Deutschen Reiches: dem Sanatorium Dr. Brehmer im niederschlesischen Görbersdorf (heute Sokołowsko, Polen).
+Sanatorium Dr. Brehmer. Um das Leben seiner schwerkranken Frau zu retten, scheute Ernst-August weder Kosten noch Mühen. Er organisierte für Martha einen Platz in einer der renommiertesten und exklusivsten Heilstätten des Deutschen Reiches: dem Sanatorium Dr. Brehmer im niederschlesischen Görbersdorf (heute Sokołowsko, Polen).
 
 ## Die historische Kulisse von Görbersdorf
 
