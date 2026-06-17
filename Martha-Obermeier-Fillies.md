@@ -42,9 +42,6 @@ Görbersdorf lag im sogenannten „Reichsluftschutzkeller“ in Niederschlesien 
 
 Ein bewegendes Foto aus den frühen 1940er-Jahren (ca. 1942/1943) hält einen der letzten glücklichen Momente auf den dortigen Kuranlagen fest: Das Bild zeigt Martha lachend und tapfer im hellen Mantel auf einer hölzernen Parkbank des Sanatoriums sitzen. Im Hintergrund ragt unverkennbar die schlossartige, neugotische Backsteinfassade des „Alten Kurhauses“ empor. Direkt dahinter erhebt sich steil der bewaldete Granitberg (Góra Granitowa) des Heidelberg-Massivs. Mitten im Krieg reisten ihr Ehemann Ernst-August (links im Anschnitt sichtbar) und vor allem ihre treue Schwägerin und Cousine Lina Fillies (rechts auf der Bank) die immense Strecke aus Westfalen/Kassel nach Schlesien hinterher, um Martha in ihrer Einsamkeit zu besuchen, ihr Beistand zu leisten und familiäre Wärme zu schenken.
 
-<img width="2608" height="4624" alt="IMG20260617210553" src="https://github.com/user-attachments/assets/59348ebc-04ab-4de5-8362-d88e4df05570" />
-
-
 ## Das frühe Ende und das bleibende Erbe
 
 Trotz der hervorragenden klimatischen Bedingungen in Schlesien und der aufopferungsvollen Fürsorge ihrer Familie verlor Martha Fillies im Februar 1944 im Alter von nur 36 Jahren den Kampf gegen die Tuberkulose. Die Folgen für die Familie: Ihr früher Tod erzwang eine tiefgreifende Neustrukturierung der Familie
