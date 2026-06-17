@@ -68,8 +68,10 @@ In der Zwischenkriegszeit verließ Ernst-August Fillies das Lipperland und verla
 * **Das Wohnhaus:** Die Familie bewohnte ein großzügiges Wohnhaus im unversehrten **Heideweg 4** im Kasseler Stadtteil Vorderer Westen. An dieser Adresse wurde 1938 der Sohn Ernst-Otto geboren.
 
 ### 📑 Primärbeleg (Kasseler Adressbücher):
-* **Quelle:** *Kasseler Adressbuch, Ausgabe 1938*, Teil I (Einwohner nach Namen) und Teil IV (Geschäftsanzeiger). Digitale Bestände verwahrt in der *Orka-Datenbank* der Universitätsbibliothek Kassel.
-* **Faktum:** Amtlicher Nachweis von Ernst-August Fillies als Bezirksleiter der Winterthur-Versicherungs-Gesellschaft, wohnhaft im Heideweg 4, mit den Geschäftsräumen in der Kölnischen Straße 3.
+* **Quelle:** *Kasseler Adressbuch, Ausgabe 1938*, Teil I (Einwohner nach Namen) und Teil IV (Geschäftsanzeiger). Digitale Bestände verwahrt in der *[Orka-Datenbank der Universitätsbibliothek Kassel](https://orka.bibliothek.uni-kassel.de/viewer/image/1382947338432_1938/230/LOG_0062/).
+<img width="298" height="179" alt="kassel" src="https://github.com/user-attachments/assets/65e3ec2a-2edc-4e60-af74-c6e58873ab60" />
+
+* **Faktum:** Amtlicher Nachweis von Ernst-August Fillies als Bezirksleiter der Winterthur-Versicherungs-Gesellschaft, wohnhaft im Heideweg 4, mit den Geschäftsräumen in der Kölnischen Straße 3. 
 
 ---
 
