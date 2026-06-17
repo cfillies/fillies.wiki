@@ -30,7 +30,7 @@ Mit Beginn der 1940er-Jahre wurde das Leben der jungen Familie durch zwei schwer
 Da Martha durch die fortschreitende Krankheit zunehmend geschwächt war und Ernst-August seine beruflichen Pflichten koordinieren musste, war die Versorgung der Kinder in Kassel gefährdet. Ernst-August reagierte entschlossen und evakuierte den ca. 5-jährigen Ernst-Otto und seine Schwester Barbara aus dem bedrohten Kassel in die ländliche Sicherheit nach Lippe.
 Zufluchtsort wurde das in den 1930er-Jahren von Bernhard Nebelung und seiner Prokuristin Lina Fillies (* 1904) errichtete, moderne Haus in der Pottenhausener Heide. Hier fanden die Kinder eine sichere Bleibe. Ein unschätzbares Foto aus dieser Zeit dokumentiert den dortigen Alltag: Es zeigt die Kinder Ernst-Otto und Barbara im Garten, behütet von ihrem liebevollen Urgroßvater (dem alten Ziegler aus der Generation Hörste Nr. 53) und ihrer großen Cousine Gisela Nebelung.
 
-##Der schlesische Kuraufenthalt: 
+## Der schlesische Kuraufenthalt: 
 
 Sanatorium Dr. BrehmerUm das Leben seiner schwerkranken Frau zu retten, scheute Ernst-August weder Kosten noch Mühen. Er organisierte für Martha einen Platz in einer der renommiertesten und exklusivsten Heilstätten des Deutschen Reiches: dem Sanatorium Dr. Brehmer im niederschlesischen Görbersdorf (heute Sokołowsko, Polen).
 
