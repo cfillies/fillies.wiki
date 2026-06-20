@@ -17,8 +17,8 @@ Diese Seite dokumentiert den nachweisbaren Werdegang der väterlichen Stammlinie
 
 ### Ab 1851: Der Übergang zum Ziegelgewerbe durch das Minorat
 * **[Johann Hermann Christian Fillies](Johann-Heinrich-Christoph-Fillies) (*1825):** Heiratete am 17. Oktober 1851 **Luise Charlotte Friederike Habrigoh** (auch *Havergoh*) aus dem Herforder/Heepener Grenzgebiet. 
-* **[Heinrich Adolf Fillies](Heinrich-Adolf-Fillies) (*17. Oktober 1851 in Stapelage):** Der Urgroßvater. Aufgrund des unerbittlichen lippischen **Minoratsrechts** (das den Hof dem *jüngsten* Sohn zusprach) wurde er von der landwirtschaftlichen Hofnachfolge rechtlich komplett ausgeschlossen. 
-* **Der Aufstieg:** Heinrich Adolf nutzte diese scheinbare Benachteiligung als Katalysator: Er verließ die landlose Scholle, erlernte das boomende Handwerk der Ziegelbrennerei und stieg zum hochbezahlten, gefragten **Ziegelmeister** an fremden Großwerken auf. Er holte das erste große, liquide Industriekapital in die Familie und ebnete den Weg für den sozialen Aufstieg.
+* **[Heinrich Adolf Ernst Fillies](Heinrich-Adolf-Fillies) (*17. Oktober 1851 in Stapelage):** Der Urgroßvater. Aufgrund des unerbittlichen lippischen **Minoratsrechts** (das den Hof dem *jüngsten* Sohn zusprach) wurde er von der landwirtschaftlichen Hofnachfolge rechtlich komplett ausgeschlossen. 
+* **Der Aufstieg:** Heinrich Adolf Ernst nutzte diese scheinbare Benachteiligung als Katalysator: Er verließ die landlose Scholle, erlernte das boomende Handwerk der Ziegelbrennerei und stieg zum hochbezahlten, gefragten **Ziegelmeister** an fremden Großwerken auf. Er holte das erste große, liquide Industriekapital in die Familie und ebnete den Weg für den sozialen Aufstieg.
 * *Richtigstellung:* Er war technischer Leiter, kein "Ziegeleibesitzer".
 
 ![alt](images/hoerste58.jpg)
