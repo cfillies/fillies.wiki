@@ -27,12 +27,12 @@ Mit Beginn der 1940er-Jahre wurde das Leben der jungen Familie durch zwei schwer
 
 ## Die Evakuierung der Kinder
 
-Da Martha durch die fortschreitende Krankheit zunehmend geschwächt war und Ernst-August seine beruflichen Pflichten koordinieren musste, war die Versorgung der Kinder in Kassel gefährdet. Ernst-August reagierte entschlossen und evakuierte den ca. 5-jährigen Ernst-Otto und seine Schwester Barbara aus dem bedrohten Kassel in die ländliche Sicherheit nach Lippe.
+Da Martha durch die fortschreitende Krankheit zunehmend geschwächt war und Ernst seine beruflichen Pflichten koordinieren musste, war die Versorgung der Kinder in Kassel gefährdet. Ernst reagierte entschlossen und evakuierte den ca. 5-jährigen Ernst-Otto und seine Schwester Barbara aus dem bedrohten Kassel in die ländliche Sicherheit nach Lippe.
 Zufluchtsort wurde das in den 1930er-Jahren von Bernhard Nebelung und seiner Prokuristin Lina Fillies (* 1904) errichtete, moderne Haus in der Pottenhausener Heide. Hier fanden die Kinder eine sichere Bleibe. Ein unschätzbares Foto aus dieser Zeit dokumentiert den dortigen Alltag: Es zeigt die Kinder Ernst-Otto und Barbara im Garten, behütet von ihrem liebevollen Urgroßvater (dem alten Ziegler aus der Generation Hörste Nr. 53) und ihrer großen Cousine Gisela Nebelung.
 
 ## Der schlesische Kuraufenthalt: 
 
-Sanatorium Dr. Brehmer. Um das Leben seiner schwerkranken Frau zu retten, scheute Ernst-August weder Kosten noch Mühen. Er organisierte für Martha einen Platz in einer der renommiertesten und exklusivsten Heilstätten des Deutschen Reiches: dem Sanatorium Dr. Brehmer im niederschlesischen Görbersdorf (heute Sokołowsko, Polen).
+Sanatorium Dr. Brehmer. Um das Leben seiner schwerkranken Frau zu retten, scheute Ernst weder Kosten noch Mühen. Er organisierte für Martha einen Platz in einer der renommiertesten und exklusivsten Heilstätten des Deutschen Reiches: dem Sanatorium Dr. Brehmer im niederschlesischen Görbersdorf (heute Sokołowsko, Polen).
 
 ## Die historische Kulisse von Görbersdorf
 
@@ -40,12 +40,12 @@ Görbersdorf lag im sogenannten „Reichsluftschutzkeller“ in Niederschlesien 
 
 ## Das historische Dokument der Parkbank
 
-Ein bewegendes Foto aus den frühen 1940er-Jahren (ca. 1942/1943) hält einen der letzten glücklichen Momente auf den dortigen Kuranlagen fest: Das Bild zeigt Martha lachend und tapfer im hellen Mantel auf einer hölzernen Parkbank des Sanatoriums sitzen. Im Hintergrund ragt unverkennbar die schlossartige, neugotische Backsteinfassade des „Alten Kurhauses“ empor. Direkt dahinter erhebt sich steil der bewaldete Granitberg (Góra Granitowa) des Heidelberg-Massivs. Mitten im Krieg reisten ihr Ehemann Ernst-August (links im Anschnitt sichtbar) und vor allem ihre treue Schwägerin und Cousine Lina Fillies (rechts auf der Bank) die immense Strecke aus Westfalen/Kassel nach Schlesien hinterher, um Martha in ihrer Einsamkeit zu besuchen, ihr Beistand zu leisten und familiäre Wärme zu schenken.
+Ein bewegendes Foto aus den frühen 1940er-Jahren (ca. 1942/1943) hält einen der letzten glücklichen Momente auf den dortigen Kuranlagen fest: Das Bild zeigt Martha lachend und tapfer im hellen Mantel auf einer hölzernen Parkbank des Sanatoriums sitzen. Im Hintergrund ragt unverkennbar die schlossartige, neugotische Backsteinfassade des „Alten Kurhauses“ empor. Direkt dahinter erhebt sich steil der bewaldete Granitberg (Góra Granitowa) des Heidelberg-Massivs. Mitten im Krieg reisten ihr Ehemann Ernst (links im Anschnitt sichtbar) und vor allem ihre treue Schwägerin und Cousine Lina Fillies (rechts auf der Bank) die immense Strecke aus Westfalen/Kassel nach Schlesien hinterher, um Martha in ihrer Einsamkeit zu besuchen, ihr Beistand zu leisten und familiäre Wärme zu schenken.
 
 ## Das frühe Ende und das bleibende Erbe
 
 Trotz der hervorragenden klimatischen Bedingungen in Schlesien und der aufopferungsvollen Fürsorge ihrer Familie verlor Martha Fillies im Februar 1944 im Alter von nur 36 Jahren den Kampf gegen die Tuberkulose. Die Folgen für die Familie: Ihr früher Tod erzwang eine tiefgreifende Neustrukturierung der Familie
-Der familiäre Übergang: Um die beiden kleinen Halbwaisen Ernst-Otto und Barbara in den Wirren der Endkriegs- und Nachkriegszeit zu versorgen, kam die Haushälterin Erika in die Familie. Ernst-August heiratete sie später aus tiefer Verantwortung, und Erika wurde zur treuen zweiten Ehefrau, die die Familie zeitlebens zusammenhielt.
+Der familiäre Übergang: Um die beiden kleinen Halbwaisen Ernst-Otto und Barbara in den Wirren der Endkriegs- und Nachkriegszeit zu versorgen, kam die Haushälterin Erika in die Familie. Ernst heiratete sie später aus tiefer Verantwortung, und Erika wurde zur treuen zweiten Ehefrau, die die Familie zeitlebens zusammenhielt.
 
 🗂️ Archiv-Notiz: Fillies, geb. Obermeier, Martha
 
@@ -60,5 +60,5 @@ Schlüsseldokumente im Album: Babyfoto (1938), Spaziergangsfoto Bielefeld (ca. 1
 * **Faktum:** Lebensdaten dokumentiert durch den unbestechlichen, meißelreinen Steinbefehl: *21.12.1907 – 15.02.1944*, Todesursache: Lungentuberkulose (TBC).
 
 ## 🗺️ Interne Querverweise
-* Zum Lebenslauf des überlebenden Ehemanns und Agenturgründers: [Ernst Fillies](Ernst-August-Fillies)
+* Zum Lebenslauf des überlebenden Ehemanns und Agenturgründers: [Ernst Fillies](Ernst-Fillies)
 * Zum Lebenslauf des Sohnes: [Ernst-Otto Fillies](Ernst-Otto-Fillies)

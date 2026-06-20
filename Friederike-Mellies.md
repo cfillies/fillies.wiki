@@ -17,17 +17,7 @@ Diese Seite dokumentiert die verifizierten Lebensdaten von Friederike Karoline W
 Zur Vermeidung von chronologischen Inkonsistenzen ist die Einordnung von Friederike Karoline Wilhelmine Amalie Mellies innerhalb des Stammbaums quellenkritisch festzulegen:
 
 * **Das geschwisterliche Verhältnis:** Sie gehört zur älteren Generationsebene des 19. Jahrhunderts. Sie ist die leibliche Vollschwester des Hoferben **Ernst August Obermeier genannt Mellies**.
-* **Der Status der Tante:** Durch dieses geschwisterliche Verhältnis ist sie die **leibliche Tante** der nachfolgenden Generation der fünf bekannten Obermeier-Schwestern (Martha, Caroline, Wilma, Frieda, Erna), die aus der Ehe ihres Bruders Ernst August mit Marie Karoline Wilhelmine Nebelung hervorgingen.
-
----
-
-## 🗺️ Die reale Verwandtschaftsachse (Die Cousinen-Ehe)
-
-Durch die strikte Einhaltung dieser Generationenebenen löst sich das Verwandtschaftsverhältnis der nachfolgenden Kernfamilie vollkommen logisch und fehlerfrei auf:
-
-1. **Die Tanten-Ehe:** Friederike Karoline Wilhelmine Amalie Mellies heiratet den Ziegelmeister **Heinrich Adolf Fillies**. Aus dieser Ehe geht am 22. Oktober 1902 der Sohn **Ernst Fillies** hervor.
-2. **Die Ehe der leiblichen Cousins (1. Grades):** Dieser Sohn (Ernst-August, *1902) heiratet im darauffolgenden Jahrhundert seine eigene leibliche Cousine 1. Grades – **Martha Obermeier** (21.12.1907 – 15.02.1944), die Tochter seines Onkels Ernst August. Dies erklärt die absolute Gleichaltrigkeit der Ehepartner auf dem gemeinsamen Grabmal.
-3. **Die Parallel-Ehe an der Waldstraße:** Gleichzeitig heiratet Ernst-Augusts leiblicher Onkel Friedrich „Fritz“ Fillies (*1868) Marthas leibliche Schwester **Caroline Obermeir** (*1875) und übernimmt per Jüngstenrecht den Stammhof Hörste Nr. 53 (Hofbrand 1910).
+* **Der Status der Tante:** Durch dieses geschwisterliche Verhältnis ist sie die **leibliche Tante** der nachfolgenden Generation der vier bekannten Obermeier-Schwestern (Martha, Wilma, Frieda, Erna), die aus der Ehe ihres Bruders Ernst August mit Marie Karoline Wilhelmine Nebelung hervorgingen.
 
 ---
 
@@ -42,5 +32,5 @@ Durch die strikte Einhaltung dieser Generationenebenen löst sich das Verwandtsc
 * Zum Ehemann: [Johann Henrich Christoph Fillies (1818–1851)](Johan-Henrich-Christoph-Fillies)
 * Zur großbäuerlichen Biografie des Vaters: [Ernst Christoph Obermeier](Ernst-Christoph-Obermeier)
 * Zum Bruder und Vater der Schwestern: [Ernst Christoph Obermeier](Ernst-Christoph-Obermeier.md#1-die-unmittelbaren-kinder-aeltere-generation-des-19-jahrhunderts)
-* Zum Sohn und dessen Lebensdaten laut Grabmal: [Ernst Fillies](Ernst-August-Fillies)
+* Zum Sohn und dessen Lebensdaten laut Grabmal: [Ernst Fillies](Ernst-Fillies)
 * Zur Nichte und späteren Schwiegertochter: [Martha Obermeier (Fillies)](Martha-Obermeier-Fillies)

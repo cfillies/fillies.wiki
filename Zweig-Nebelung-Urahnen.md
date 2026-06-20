@@ -52,7 +52,7 @@ Durch diese geschwisterliche Basis der Vätergeneration entwickelte sich in der 
 
 ## 🔬 Wissenschaftlicher Apparat und Quellenlage
 
-* **Archivalischer Status:** Im Gegensatz zu den lückenlos per Grabstein dokumentierten Lebensdaten der Engelgeneration (Ernst-August und Martha Fillies) [From previous turns] sind die exakten Vornamen, Geburts- und Sterbedaten des Zimmermeisters (Großvater) und des Bauunternehmers (Vater) in den unmittelbar vorliegenden digitalen Kurzregistern derzeit eine **strukturelle Leerstelle (Forschungsaufgabe für die Zukunft)** [From previous turns]. 
+* **Archivalischer Status:** Im Gegensatz zu den lückenlos per Grabstein dokumentierten Lebensdaten der Engelgeneration (Ernst und Martha Fillies) [From previous turns] sind die exakten Vornamen, Geburts- und Sterbedaten des Zimmermeisters (Großvater) und des Bauunternehmers (Vater) in den unmittelbar vorliegenden digitalen Kurzregistern derzeit eine **strukturelle Leerstelle (Forschungsaufgabe für die Zukunft)** [From previous turns]. 
 * **Verifizierungspfad:** Ihre historische Existenz und Handwerkstätigkeit ist jedoch logisch über die preußischen Handelsregisterakten der Nebelung GmbH sowie die Heiratsakten von Marie Karoline Nebelung und Bernhard Nebelung im Standesamt Lage / Kirchenbuch Stapelage implizit bewiesen [From previous turns]. Sie bilden das unersetzliche biologische Gerüst für den geschlossenen Kapital- und Heiratskreis der Familie vor dem Zweiten Weltkrieg [From previous turns].
 
 ---

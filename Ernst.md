@@ -10,7 +10,7 @@ Diese Seite dokumentiert die biografischen Meilensteine von Ernst Fillies. Sein 
 
 ---
 
-![alt](images/ernst_august.jpg)
+![alt](images/ernst.jpg)
 
 ## 📜 Biografische Kerndaten
 
@@ -48,10 +48,10 @@ Ernst Fillies verließ das Lipperland, absolvierte eine kaufmännische Ausbildun
 
 ## 💰 Die großbäuerliche Allianz und der Eintritt ins Bürgertum (1901)
 
-Durch das im industriellen Großbetrieb erwirtschaftete Bargeld seines Vaters, des Ziegelmeisters Heinrich Adolf Fillies, gelang Ernst-August im Jahr 1901 der gesellschaftliche Sprung in die wohlhabende Honoratiorenschicht der Region.
+Durch das im industriellen Großbetrieb erwirtschaftete Bargeld seines Vaters, des Ziegelmeisters Heinrich Adolf Fillies, gelang Ernst im Jahr 1901 der gesellschaftliche Sprung in die wohlhabende Honoratiorenschicht der Region.
 
 * **Das Obermeier-Mellies-Erbe:** Er heiratete Martha Obermeier. Deren Vater, Ernst Christoph Obermeier, hielt nicht nur den herrschaftlichen Stammhof Obermeir (Billinghausen Nr. 1), sondern hatte 1851 auch den geschichtsträchtigen Krug Mellies (Hörste Nr. 31, urkundlich seit 1488) erworben. 
-* **Die Auswirkung:** Diese Verbindung löste den Fillies-Zweig endgültig aus den Zwängen des landlosen Kötter-Milieus und stattete Ernst-August mit dem familiären Rückhalt und Kapital aus, um eine moderne kaufmännische Laufbahn einzuschlagen.
+* **Die Auswirkung:** Diese Verbindung löste den Fillies-Zweig endgültig aus den Zwängen des landlosen Kötter-Milieus und stattete Ernst mit dem familiären Rückhalt und Kapital aus, um eine moderne kaufmännische Laufbahn einzuschlagen.
 
 ### 📑 Primärbeleg (Heirat):
 * **Quelle:** *Standesamt Lage / Kirchenbuch Stapelage*, Heiratsregister des Jahres 1901.

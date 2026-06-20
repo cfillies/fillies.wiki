@@ -2,15 +2,15 @@
 
 Diese Seite dokumentiert die Biografie von Fritz Fillies. 
 
-Sein Sohn und Vater von Ernst-August ist noch unbekannt. Dessen Lebensweg steht exemplarisch für den radikalen sozialen Aufstieg einer Familie im Zuge der Industrialisierung des 19. Jahrhunderts. Durch den Verzicht auf unfreien Agrarboden und den Wechsel in die moderne Großindustrie schuf er das finanzielle Fundament für die nachfolgenden Generationen.
+Sein Sohn und Vater von Ernst ist noch unbekannt. Dessen Lebensweg steht exemplarisch für den radikalen sozialen Aufstieg einer Familie im Zuge der Industrialisierung des 19. Jahrhunderts. Durch den Verzicht auf unfreien Agrarboden und den Wechsel in die moderne Großindustrie schuf er das finanzielle Fundament für die nachfolgenden Generationen.
 
 ---
 
-![Bild des Sohnes und Vaters von Ernst-August](images/heinrich_adolf.jpg)
+![Bild des Sohnes und Vaters von Ernst](images/heinrich_adolf.jpg)
 
 ## 📜 Biografische Kerndaten und Geburtsbeleg
 
-* **Geburt/Nottaufe:** 17. Oktober 1851 in Hörste (Fürstentum Lippe)
+* **Geburt:** 25. Oktober 1834, gest. 1922 ??
 * **Eltern:** Johann Henrich Fillies und Anna Margarethe Schlingdah (1791–1859)
 *  **Ehepartnerin:** Friederike Ebert (* 1841)* 
 *  **Kinder:**:
@@ -19,7 +19,6 @@ Gottlieb August Fillies ( 1864)*: Der Ziegelmeister, der später nach Bochum aus
 
 Friedrich „Fritz“ Fillies ( 1868): Der Bruder, der laut Ihren Unterlagen den Hof übernahm und später ansteckte.
 
-Enkel: Ernst August Fillies: Ihr Versicherungskaufmann, der in Kassel lernte und später nach Bielefeld zog.
 
 Elise Henriette Dorothea (die jedoch bereits 1871 als Säugling verstarb)
 
@@ -27,13 +26,12 @@ Charlotte Wilhelmine Fillies
 
 August Heinrich Adolf Fillies (1870–1873)
 
-
-
+Alles Unfug:
 [gedbas.genealogy.net](https://gedbas.genealogy.net/person/show/1051253488) hier steht [Karoline Auguste Böhmer](https://gedbas.genealogy.net/person/show/1051253444) als Ehefrau
 
 ### 📑 Primärbeleg (Geburt):
 * **Quelle:** *Kirchenbuch der evangelisch-reformierten Kirchengemeinde Stapelage*, **Band 6 (Taufregister 1851), Seite 144, laufende Nummer 48**.
-* **Faktum:** Amtlicher Nachweis der Geburt und der aufgrund von Lebensgefahr vollzogenen Nottaufe von Heinrich Adolf Fillies am 17. Oktober 1851. 
+ 
 * **Quellenkritischer Abgleich:** Im selben Band 6, **Heiratsregister Seite 89**, ist die Eheschließung der Eltern am exakt selben Tag (17. Oktober 1851) verzeichnet. Dies belegt die zeitliche Koinzidenz von Heirat und Geburt.
 
 ---

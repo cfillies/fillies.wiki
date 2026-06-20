@@ -28,9 +28,6 @@ Aus der Ehe des Hoferben Ernst August stammte die im 20. Jahrhundert prägende G
 4. *Frieda Obermeier:* Heiratede den Baumeister Bernhard Nebelung (Nebelung GmbH).
 5. *Erna Obermeier:* Emigrierte in den 1920er-Jahren dauerhaft nach Queens (New York City).
 
-!!!!!! Karoline muss eine Generation früher gewesen sein. z.b. eine Schwester von Ernst August
-2. *Caroline Obermeir (*1875): Heiratete Friedrich "Fritz" Fillies (Hofbrand-Zäsur 1910 an der Waldstraße).
-
 
 ## 🔬 Wissenschaftlicher Apparat: Belege und Signaturen
 
@@ -82,12 +79,11 @@ Durch den strategischen Zusammenschluss des Vollmeier-Besitzes aus Billinghausen
 ---
 ## 🗺️ Interne Querverweise
 * Zur älteren Tochter und dem Ziegelmeister-Zweig: [Friederike Karoline W. A. Mellies](Friederike-Mellies) und [Heinrich Adolf Fillies](Heinrich-Adolf-Fillies)
-* Zur Enkelgeneration und der Versicherungsleitung in Kassel: [Ernst Fillies](Ernst-August-Fillies)
+* Zur Enkelgeneration und der Versicherungsleitung in Kassel: [Ernst Fillies](Ernst-Fillies)
 * Zur Enkeltochter und späteren Schwiegertochter: [Martha Obermeier (Fillies)](Martha-Obermeier-Fillies)
 * Zur Parallel-Ehe der Tochter Caroline an der Waldstraße: [Friedrich "Fritz" Fillies](Friedrich-Fritz-Fillies)
 * Zur Zusammenführung des Ziegelmeistergeldes mit der Tochter Martha (1901): [Linie Fillies](Linie-Fillies)
 * Zur ersten Mellies-Schleife der Geschwistergeneration im Jahr 1844: [Johann Hermann Christian Fillies](Johann-Hermann-Christian-Fillies)
-* Zum Branderbe der Tochter Caroline Obermeir an der Waldstraße: [Lina Fillies](Lina-Fillies)
 * Zum künstlerischen Erbe der Tochter Wilma: [Der Zweig Wiegmann](Zweig-Wiegmann)
 * Zur kritischen Aufarbeitung des Baugeschäfts der Tochter Frieda: [Der Zweig Nebelung](Zweig-Nebelung)
 * Zur Übersicht aller wissenschaftlichen Archivsignaturen: [Kritischer Apparat (Quellen)](Quellen-und-Archive)

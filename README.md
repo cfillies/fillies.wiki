@@ -20,7 +20,7 @@ Willkommen im digitalen Familienarchiv. Dieses Wiki dokumentiert die historisch 
 14. [Joannes Henricus Fillies: Der Urvater des Wiederaufbaus](Joannes-Henricus-Fillies) – Das älteste Stapelager Kirchendokument von 1704, die Konsolidierung des Kottens nach dem Dreißigjährigen Krieg und das Phänomen der Namensverfestigung.
 15. [Herman Fillius: Der urkundliche Ursprung von 1612](Herman-Fillius) – Das gräfliche Salbuch des Amtes Lage, der Status der persönlichen Freiheit im vorindustriellen Lippe und die methodische Dokumentenlücke des Dreißigjährigen Krieges.
 16. [Heinrich Adolf Fillies: Der Ziegelmeister](Heinrich-Adolf-Fillies) – Die Biografie des Urgroßvaters, der Ausbruch aus dem Minoratsrecht und der wirtschaftliche Aufstieg im Ruhrgebiet und in Brandenburg.
-17. [Ernst Fillies: Die kaufmännische Weichenstellung](Ernst-August-Fillies) – Die Heirat in die Obermeier-Dynastie (1901), die Leitung der Winterthur-Geschäftsstelle in Kassel (Heideweg 4) und die UK-Stellung im Zweiten Weltkrieg.
+17. [Ernst Fillies: Die kaufmännische Weichenstellung](Ernst-Fillies) – Die Heirat in die Obermeier-Dynastie (1901), die Leitung der Winterthur-Geschäftsstelle in Kassel (Heideweg 4) und die UK-Stellung im Zweiten Weltkrieg.
 18. [Lina Fillies: Die Managerin des Wiederaufbaus](Lina-Fillies) – Die Bewältigung des Hofbrandes von 1910, die jahrzehntelange Führung der Nebelung GmbH als Prokuristin und die testamentarische Weichenstellung für die Pottenhauser Heide 23.
 25. [Die Nebelung-Urahnen und die Geschwisterachse](Zweig-Nebelung-Urahnen.md) – Die lippischen Handwerkerwurzeln im 19. Jahrhundert, die Vätergeneration von Bernhard Nebelung und die biologische Erklärung der Cousinen-Ehe.
 
