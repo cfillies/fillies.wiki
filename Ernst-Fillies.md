@@ -4,15 +4,6 @@ Diese Seite dokumentiert die Biografie von Friedrich Adolf Ernst Fillies. Sein L
 
 ---
 
-<<<<<<<< HEAD:Ernst.md
-# Ernst Fillies: Die kaufmännische Weichenstellung
-
-Diese Seite dokumentiert die biografischen Meilensteine von Ernst Fillies. Sein Lebensweg bricht mit der handwerklichen lippischen Ziegelmeister-Tradition und begründet den Einstieg der Familie in das moderne Versicherungswesen.
-
----
-
-========
->>>>>>>> a9c100427a6f487af7870c0187d94b430fbf2936:Ernst-Fillies.md
 ![alt](images/ernst.jpg)
 
 ## 📜 Biografische Kerndaten
@@ -32,11 +23,7 @@ Diese Seite dokumentiert die biografischen Meilensteine von Ernst Fillies. Sein 
 
 ## 💰 Die großbäuerliche Allianz und der Eintritt ins Bürgertum (1901)
 
-<<<<<<<< HEAD:Ernst.md
-Durch das im industriellen Großbetrieb erwirtschaftete Bargeld seines Vaters, des Ziegelmeisters Heinrich Adolf Fillies, gelang Ernst im Jahr 1901 der gesellschaftliche Sprung in die wohlhabende Honoratiorenschicht der Region.
-========
 Durch das im industriellen Großbetrieb erwirtschaftete Bargeld seines Vaters, des Ziegelmeisters(?) Friedrich Fillies, gelang Ernst-August im Jahr 1901 der gesellschaftliche Sprung in die wohlhabende Honoratiorenschicht der Region.
->>>>>>>> a9c100427a6f487af7870c0187d94b430fbf2936:Ernst-Fillies.md
 
 * **Das Obermeier-Mellies-Erbe:** Er heiratete Martha Obermeier. Deren Vater, Ernst Christoph Obermeier, hielt nicht nur den herrschaftlichen Stammhof Obermeir (Billinghausen Nr. 1), sondern hatte 1851 auch den geschichtsträchtigen Krug Mellies (Hörste Nr. 31, urkundlich seit 1488) erworben. 
 * **Die Auswirkung:** Diese Verbindung löste den Fillies-Zweig endgültig aus den Zwängen des landlosen Kötter-Milieus und stattete Ernst mit dem familiären Rückhalt und Kapital aus, um eine moderne kaufmännische Laufbahn einzuschlagen.
