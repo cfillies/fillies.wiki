@@ -1,57 +1,32 @@
 # Ernst Fillies: Die kaufmännische Weichenstellung
 
-Diese Seite dokumentiert die Biografie von Ernst Fillies. Sein Lebensweg markiert den endgültigen Bruch mit der ländlichen Handwerkstradition des Lipperlandes und legte über die Leitung der Winterthur-Geschäftsstelle in Kassel das Fundament für das spätere Bielefelder Versicherungswesen.
+Diese Seite dokumentiert die Biografie von Friedrich Adolf Ernst Fillies. Sein Lebensweg markiert den endgültigen Bruch mit der ländlichen Handwerkstradition des Lipperlandes und legte über die Leitung der Winterthur-Geschäftsstelle in Kassel das Fundament für das spätere Bielefelder Versicherungswesen.
 
 ---
 
-# Ernst Fillies: Die kaufmännische Weichenstellung
-
-Diese Seite dokumentiert die biografischen Meilensteine von Ernst Fillies. Sein Lebensweg bricht mit der handwerklichen lippischen Ziegelmeister-Tradition und begründet den Einstieg der Familie in das moderne Versicherungswesen.
-
----
-
-![alt](images/ernst_august.jpg)
+![alt](images/ernst.jpg)
 
 ## 📜 Biografische Kerndaten
 
-* **Geburt:** 22. Oktober 1902 in Hörste (Fürstentum Lippe)
-* **Eltern:** unbekannt, der Vater wohl Sohn von Fritz Fillies oder eines Bruders von ihm
+* **Geburt:** 22. Oktober 1902 in Pottenhausen (Fürstentum Lippe)
+* **Eltern:** Friedrich Fillies und die Mutter Karoline Fillies, geb. Loggembruch
 * **Tod:** 25. Oktober 1961 in Westfalen
-* **Ehepartnerin:** Martha Obermeier (1907–1944)
-* **Kinder:** Ernst-Otto Fillies (*1938 in Kassel), Barbara Fillies
+* **Ehepartnerin:** Martha Obermeier (1907–1944), Erika Fillies 
+* **Kinder:** Ernst-Otto Fillies (*1938 in Kassel) und Barbara Fillies
 
 
 ---
-
-## 🏢 Die kaufmännische Karriere: Kassel und die Winterthur
-
-Ernst Fillies verließ das Lipperland, absolvierte eine kaufmännische Ausbildung im Versicherungswesen und verlagerte den Lebensmittelpunkt in die kurhessische Metropole **Kassel**.
-
-* **Die Bezirksleitung:** Er übernahm die Position des angestellten Bezirkschefs der Schweizer *Winterthur-Versicherungs-Gesellschaft*. Seine Geschäftsräume befanden sich in der *Kölnischen Straße 3*.
-* **Das Kasseler Zuhause:** Die Familie bewohnte ein großzügiges Wohnhaus im unversehrten Stadtteil Vorderer Westen im *Heideweg 4*. An dieser Adresse wurde 1938 der Sohn Ernst-Otto geboren.
-* **Die Kriegsjahre:** Während des Zweiten Weltkriegs verblieb er im Dienst in Kassel. Nach dem tragischen Verlust seiner Ehefrau Martha im Februar 1944 in Schlesien steuerte er die Kernfamilie als alleinerziehender Vater durch die Trümmerjahre und den Zusammenbruch 1945.
-* **Die Nachkriegsära:** Er überlebte den Krieg um 16 Jahre, gestaltete die schwere Übergangsphase des Versicherungswesens in den 1950er-Jahren aktiv mit und verstarb am **25. Oktober 1961** im Alter von 59 Jahren.
 
 ## 🪦 Primärbeleg und Verifizierung
 * **Quelle:** Physisches Monument / Inschrift des familiären Grabmals.
 * **Faktum:** Lebensdaten dokumentiert durch den unbestechlichen Steinbefehl: *22.10.1902 – 25.10.1961*.
 
-## 📜 Biografische Kerndaten
-
-* **Geburt:** 22. Oktober 1902 in Hörste (Fürstentum Lippe)
-* **Eltern:** Heinrich Adolf Fillies und dessen Ehefrau
-* **Tod:** 25. Oktober 1961 in Westfalen
-* **Ehepartnerin:** Martha Obermeier (1907–1944) (aus der Vollmeier-Dynastie Billinghausen Nr. 1 / Krug Mellies)
-* **Kinder:** Ernst-Otto Fillies (*1938 in Kassel), Barabara Fillies
-
----
-
 ## 💰 Die großbäuerliche Allianz und der Eintritt ins Bürgertum (1901)
 
-Durch das im industriellen Großbetrieb erwirtschaftete Bargeld seines Vaters, des Ziegelmeisters Heinrich Adolf Fillies, gelang Ernst-August im Jahr 1901 der gesellschaftliche Sprung in die wohlhabende Honoratiorenschicht der Region.
+Durch das im industriellen Großbetrieb erwirtschaftete Bargeld seines Vaters, des Ziegelmeisters(?) Friedrich Fillies, gelang Ernst-August im Jahr 1901 der gesellschaftliche Sprung in die wohlhabende Honoratiorenschicht der Region.
 
 * **Das Obermeier-Mellies-Erbe:** Er heiratete Martha Obermeier. Deren Vater, Ernst Christoph Obermeier, hielt nicht nur den herrschaftlichen Stammhof Obermeir (Billinghausen Nr. 1), sondern hatte 1851 auch den geschichtsträchtigen Krug Mellies (Hörste Nr. 31, urkundlich seit 1488) erworben. 
-* **Die Auswirkung:** Diese Verbindung löste den Fillies-Zweig endgültig aus den Zwängen des landlosen Kötter-Milieus und stattete Ernst-August mit dem familiären Rückhalt und Kapital aus, um eine moderne kaufmännische Laufbahn einzuschlagen.
+* **Die Auswirkung:** Diese Verbindung löste den Fillies-Zweig endgültig aus den Zwängen des landlosen Kötter-Milieus und stattete Ernst mit dem familiären Rückhalt und Kapital aus, um eine moderne kaufmännische Laufbahn einzuschlagen.
 
 ### 📑 Primärbeleg (Heirat):
 * **Quelle:** *Standesamt Lage / Kirchenbuch Stapelage*, Heiratsregister des Jahres 1901.
