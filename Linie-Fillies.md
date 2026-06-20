@@ -31,14 +31,14 @@ Da Heinrich Adolf Fillies als älterer Sohn durch das Jüngstenrecht weichen mus
 
 * **Die Katastrophe:** Im Jahr **1910** erkrankte der Hofinhaber Friedrich „Fritz“ Fillies schwer geistig. Im Zustand einer akuten Umnachtung legte er auf dem eigenen Anwesen Feuer. Der historische Hauptkotten sowie sämtliche angeschlossenen Wirtschaftsgebäude brannten bis auf die Grundmauern nieder.
 * **Das generationenübergreifende Trauma:** Das Ereignis stellte eine existenzielle Zäsur für den Hörster Hauptzweig dar. Das Anwesen wurde unter massiven finanziellen Entbehrungen mühsam wieder aufgebaut. 
-* **Der Erhalt des Bodens:** Trotz der wirtschaftlichen Zerrüttung durch den Brand hielt der direkte Nachkomme, *F. Adolf Ernst Fillies (*1902)*, die Scholle fest im Familienbesitz. Der mühsam rekonstruierte Hof verblieb noch fast ein Jahrhundert in der Familie und wurde erst im Jahr **2007** endgültig an familienfremde Dritte veräußert. Aus diesem vom Brand gezeichneten Zweig ging auch die spätere Nebelung-Managerin **[Lina Fillies](Lina-Fillies) (*1904)** hervor.
+* **Der Erhalt des Bodens:** Trotz der wirtschaftlichen Zerrüttung durch den Brand blieb, die Scholle im Familienbesitz. Der mühsam rekonstruierte Hof verblieb noch fast ein Jahrhundert in der Familie und wurde erst im Jahr **2007** endgültig an familienfremde Dritte veräußert. Aus diesem vom Brand gezeichneten Zweig ging auch die spätere Nebelung-Managerin **[Lina Fillies](Lina-Fillies) (*1904)** hervor.
 
 ---
 
 ### 📜 Fortführung der Chronologie
 
 ### 1901: Die Verknüpfung der Linien in der Familienbibel
-* **Die Großbäuerliche Allianz:** Die durch das Ziegelmeister-Bargeld angehäufte wirtschaftliche Stärke führte zur endgültigen Verschmelzung mit der herrschaftlichen Oberschicht der Region. Heinrich Adolfs Sohn, der Großvater **Ernst Fillies**, heiratete **Martha Obermeier** (in den Registern oft *Obermeir*). 
+* **Die Großbäuerliche Allianz:** Die durch das Ziegelmeister-Bargeld angehäufte wirtschaftliche Stärke führte zur endgültigen Verschmelzung mit der herrschaftlichen Oberschicht der Region. Fritz Fillies Sohn **Ernst Fillies**, heiratete **Martha Obermeier** (in den Registern oft *Obermeir*). 
 * **Das Obermeier-Erbe:** Die [Familie Obermeier](Ernst-Christoph-Obermeier) saß als vermögende Großbauern-Dynastie (*Vollmeier*) seit dem 17. Jahrhundert unerschütterlich auf dem herrschaftlichen **Stammhof Obermeir (Billinghausen Nr. 1)**. Marthas Vater, der vermögende Erbe **Ernst Christoph Obermeier**, hatte zudem am **17. Oktober 1851** den jahrhundertealten, geschichtsträchtigen **Krug Mellies (Hörste Nr. 31)** – dessen Wurzeln in den Registern des Klosters Marienfeld bis auf das Jahr **1488** zurückgehen – für eine gewaltige Summe Bargeld aufgekauft, die dortige Erbtochter geheiratet und sich nach dem lippischen Hofnamensrecht fortan selbst *Mellies* genannt.
 * **Die Verzweigung:** Durch diese Ehe von Ernst Fillies und Martha Obermeier/Mellies wurde das Schicksal der landlosen Fillies-Ziegler direkt mit den beiden mächtigsten wirtschaftlichen Agrarsäulen des Lipperlandes verknüpft. Aus exakt dieser Generationsebene von Marthas Schwestern entwickelten sich die heutigen Cousins-Linien zu den *Nebelungs*, den *Höhners* und der New Yorker Familie *Dedring*.
 

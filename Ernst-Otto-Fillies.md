@@ -13,7 +13,7 @@ Diese Seite dokumentiert die Biografie von Ernst-Otto Fillies. Sein Lebensweg ma
 * **Kinder:** Die heutige Geschwisterreihe:
   1. *Christian Fillies:* Verheiratet mit Stella Hoepner-Fillies.
   2. *Hans-Michael Fillies:* Vater des Sohnes Nils Fillies.
-  3. *Dorothee Fillies:* Gleichberechtigte Miterbin im städtischen Gesamtnachlass.
+  3. *Dorothee Fillies:*
 
 ---
 
