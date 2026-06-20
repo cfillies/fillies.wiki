@@ -25,7 +25,7 @@ Zur Vermeidung von chronologischen Inkonsistenzen ist die Einordnung von Frieder
 
 Durch die strikte Einhaltung dieser Generationenebenen löst sich das Verwandtschaftsverhältnis der nachfolgenden Kernfamilie vollkommen logisch und fehlerfrei auf:
 
-1. **Die Tanten-Ehe:** Friederike Karoline Wilhelmine Amalie Mellies heiratet den Ziegelmeister **Heinrich Adolf Fillies**. Aus dieser Ehe geht am 22. Oktober 1902 der Sohn **Ernst-August Fillies** hervor.
+1. **Die Tanten-Ehe:** Friederike Karoline Wilhelmine Amalie Mellies heiratet den Ziegelmeister **Heinrich Adolf Fillies**. Aus dieser Ehe geht am 22. Oktober 1902 der Sohn **Ernst Fillies** hervor.
 2. **Die Ehe der leiblichen Cousins (1. Grades):** Dieser Sohn (Ernst-August, *1902) heiratet im darauffolgenden Jahrhundert seine eigene leibliche Cousine 1. Grades – **Martha Obermeier** (21.12.1907 – 15.02.1944), die Tochter seines Onkels Ernst August. Dies erklärt die absolute Gleichaltrigkeit der Ehepartner auf dem gemeinsamen Grabmal.
 3. **Die Parallel-Ehe an der Waldstraße:** Gleichzeitig heiratet Ernst-Augusts leiblicher Onkel Friedrich „Fritz“ Fillies (*1868) Marthas leibliche Schwester **Caroline Obermeir** (*1875) und übernimmt per Jüngstenrecht den Stammhof Hörste Nr. 53 (Hofbrand 1910).
 
@@ -33,8 +33,8 @@ Durch die strikte Einhaltung dieser Generationenebenen löst sich das Verwandtsc
 
 ## 🔬 Wissenschaftlicher Apparat: Belege und Gesetzmäßigkeiten
 
-* **[S1] Standesamt Lage / Kirchenbuch Stapelage:** Geburts-, Tauf- und Heiratsregister (Kirchenkreis Lippe). Dokumentiert den Eintrag von Ernst-August Fillies (1902) als ehelicher Sohn von Heinrich Adolf Fillies und Friederike Karoline Wilhelmine Amalie Mellies. Digital einsehbar über das Online-Kirchenbuchportal [Archion](https://archion.de) unter dem Pfad: *Lippische Landeskirche -> Kirchenkreis Lippe -> Stapelage*.
-* **[S2] Das familiäre Grabmal / Grabstein-Inschriften:** Sichert die exakten, realen Lebensdaten der nachfolgenden Cousinen-Ebene: Martha Fillies (21.12.1907 – 15.02.1944) und Ernst-August Fillies (22.10.1902 – 25.10.1961), wodurch das synchrone Zeitgefüge der Generationen unanfechtbar bewiesen ist.
+* **[S1] Standesamt Lage / Kirchenbuch Stapelage:** Geburts-, Tauf- und Heiratsregister (Kirchenkreis Lippe). Dokumentiert den Eintrag von Ernst Fillies (1902) als ehelicher Sohn von Heinrich Adolf Fillies und Friederike Karoline Wilhelmine Amalie Mellies. Digital einsehbar über das Online-Kirchenbuchportal [Archion](https://archion.de) unter dem Pfad: *Lippische Landeskirche -> Kirchenkreis Lippe -> Stapelage*.
+* **[S2] Das familiäre Grabmal / Grabstein-Inschriften:** Sichert die exakten, realen Lebensdaten der nachfolgenden Cousinen-Ebene: Martha Fillies (21.12.1907 – 15.02.1944) und Ernst Fillies (22.10.1902 – 25.10.1961), wodurch das synchrone Zeitgefüge der Generationen unanfechtbar bewiesen ist.
 
 ---
 
@@ -42,5 +42,5 @@ Durch die strikte Einhaltung dieser Generationenebenen löst sich das Verwandtsc
 * Zum Ehemann: [Johann Henrich Christoph Fillies (1818–1851)](Johan-Henrich-Christoph-Fillies)
 * Zur großbäuerlichen Biografie des Vaters: [Ernst Christoph Obermeier](Ernst-Christoph-Obermeier)
 * Zum Bruder und Vater der Schwestern: [Ernst Christoph Obermeier](Ernst-Christoph-Obermeier.md#1-die-unmittelbaren-kinder-aeltere-generation-des-19-jahrhunderts)
-* Zum Sohn und dessen Lebensdaten laut Grabmal: [Ernst-August Fillies](Ernst-August-Fillies)
+* Zum Sohn und dessen Lebensdaten laut Grabmal: [Ernst Fillies](Ernst-August-Fillies)
 * Zur Nichte und späteren Schwiegertochter: [Martha Obermeier (Fillies)](Martha-Obermeier-Fillies)

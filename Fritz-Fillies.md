@@ -70,7 +70,7 @@ Das im Industriebetrieb erwirtschaftete liquide Kapital ermöglichte im Jahr 190
 
 ### 📑 Primärbeleg (Großbäuerliche Allianz):
 * **Quelle:** *Standesamt Lage / Kirchenbuch Stapelage*, **Heiratsregister des Jahres 1901**.
-* **Faktum:** Amtlicher Nachweis der Eheschließung zwischen dem Sohn **Ernst-August Fillies** und **Martha Obermeier**, der Tochter der vermögenden Großbauern-Dynastie (*Vollmeier*) vom *Stammhof Obermeir (Billinghausen Nr. 1)* und Besitzer des historischen *Kruges Mellies (Hörste Nr. 31, ab 1488)*.
+* **Faktum:** Amtlicher Nachweis der Eheschließung zwischen dem Sohn **Ernst Fillies** und **Martha Obermeier**, der Tochter der vermögenden Großbauern-Dynastie (*Vollmeier*) vom *Stammhof Obermeir (Billinghausen Nr. 1)* und Besitzer des historischen *Kruges Mellies (Hörste Nr. 31, ab 1488)*.
 
 ---
 

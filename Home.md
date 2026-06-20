@@ -20,7 +20,7 @@ Willkommen im digitalen Familienarchiv. Dieses Wiki dokumentiert die historisch 
 14. [Joannes Henricus Fillies: Der Urvater des Wiederaufbaus](Joannes-Henricus-Fillies) – Das älteste Stapelager Kirchendokument von 1704, die Konsolidierung des Kottens nach dem Dreißigjährigen Krieg und das Phänomen der Namensverfestigung.
 15. [Herman Fillius: Der urkundliche Ursprung von 1612](Herman-Fillius) – Das gräfliche Salbuch des Amtes Lage, der Status der persönlichen Freiheit im vorindustriellen Lippe und die methodische Dokumentenlücke des Dreißigjährigen Krieges.
 16. [Heinrich Adolf Fillies: Der Ziegelmeister](Heinrich-Adolf-Fillies) – Die Biografie des Urgroßvaters, der Ausbruch aus dem Minoratsrecht und der wirtschaftliche Aufstieg im Ruhrgebiet und in Brandenburg.
-17. [Ernst-August Fillies: Die kaufmännische Weichenstellung](Ernst-August-Fillies) – Die Heirat in die Obermeier-Dynastie (1901), die Leitung der Winterthur-Geschäftsstelle in Kassel (Heideweg 4) und die UK-Stellung im Zweiten Weltkrieg.
+17. [Ernst Fillies: Die kaufmännische Weichenstellung](Ernst-August-Fillies) – Die Heirat in die Obermeier-Dynastie (1901), die Leitung der Winterthur-Geschäftsstelle in Kassel (Heideweg 4) und die UK-Stellung im Zweiten Weltkrieg.
 18. [Lina Fillies: Die Managerin des Wiederaufbaus](Lina-Fillies) – Die Bewältigung des Hofbrandes von 1910, die jahrzehntelange Führung der Nebelung GmbH als Prokuristin und die testamentarische Weichenstellung für die Pottenhauser Heide 23.
 19. [Ernst Christoph Obermeier: Der Vollmeier und Krüger](Ernst-Christoph-Obermeier) – Der herrschaftliche Stammhof Billinghausen Nr. 1, der Erwerb des historischen Kruges Mellies (1488) im Jahr 1851 und die Keimzelle der Obermeier-Schwestern.
 20. [Friedrich "Fritz" Fillies: Das Branderbe](Friedrich-Fritz-Fillies) – Das lippische Minoratsrecht, die Ehe mit Caroline Obermeir und die Katastrophe des Hofbrandes von 1910 auf der Hausstätte Hörste Nr. 53.
@@ -58,7 +58,7 @@ graph TD
     JF[Günter Fillies<br><i>Deetz</i>]:::fillies
     FFF[Friedrich 'Fritz' Fillies<br><i>geb. 1868 - Hofbrand 1910</i>]:::fillies
     LF[Lina Fillies<br><i>geb. 1904 - Prokuristin Nebelung GmbH</i>]:::fillies
-    EAF[Ernst-August Fillies<br><i>geb. 1902 - gest. 1961 - Gründer Fillies - Co</i>]:::fillies
+    EAF[Ernst Fillies<br><i>geb. 1902 - gest. 1961 - Gründer Fillies - Co</i>]:::fillies
     EOF[Ernst-Otto Fillies<br><i>geb. 1938 - Ernst O. Fillies - Co</i>]:::fillies
 
     %% --- LINIE OBERMEIER / MELLIES ---
@@ -197,7 +197,7 @@ graph TD
              │                                                                                             │
              ▼ (Sohn)                                                                                      ├──────────────────────────┐
    Gerhard "Gerd" Hoepner                                                                                  ▼ (Älterer Sohn)           ▼ (Jüngster Sohn)
-   (Executive Head LEG / Heimstätten)                                                          Ernst-August Fillies (~1900)   Friedrich "Fritz" Fillies
+   (Executive Head LEG / Heimstätten)                                                          Ernst Fillies (~1900)   Friedrich "Fritz" Fillies
    oo Hanna Steffen (Hoberge Nr. 11)                                                                       │                  (Verursachte Hofbrand 1910)
              │                                                                                             │                  oo CAROLINE OBERMEIR
              │                                                                                             │                  │  (Hoferben an Waldstraße)

@@ -14,7 +14,7 @@
 * [Joannes Henricus Fillies](Joannes-Henricus-Fillies)
 * [Herman Fillius (1612)](Herman-Fillius)
 * [Heinrich Adolf Fillies](Heinrich-Adolf-Fillies)
-* [Ernst-August Fillies](Ernst-August-Fillies)
+* [Ernst Fillies](Ernst-August-Fillies)
 * [Lina Fillies](Lina-Fillies)
 * [Ernst Christoph Obermeier](Ernst-Christoph-Obermeier)
 * [Friedrich "Fritz" Fillies](Friedrich-Fritz-Fillies)

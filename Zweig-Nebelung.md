@@ -33,7 +33,7 @@ Die Verbindung zwischen den Familien Nebelung und Obermeier ist durch eine selte
 Durch das allwährende Berufsverbot von Bernhard Nebelung stand das hochgradig profitable und an laufende Großprojekte gebundene Baugeschäft unmittelbar vor der alliierten Beschlagnahmung, der Liquidation und dem vollständigen Ruin.
 
 * **Das administrative Mandat:** Seine Ehefrau Frieda Nebelung übernahm formal die rechtliche Verantwortung für den Betrieb, um die alliierte Treuhänderschaft zu umgehen. Da sie jedoch keine kaufmännische Ausbildung besaß, lag die tatsächliche operative Rettung der Firma bei ihrer Nichte **Lina Fillies (*1904)**.
-* **Die operative Geschäftsführerin:** Lina Fillies (eine Tochter des vom Hofbrand gezeichneten Hörster Hauptzweigs und Nichte des Ernst-August Fillies) trat als unbescholtene, politisch vollkommen unbelastete Kraft an die Spitze der Verwaltung. 
+* **Die operative Geschäftsführerin:** Lina Fillies (eine Tochter des vom Hofbrand gezeichneten Hörster Hauptzweigs und Nichte des Ernst Fillies) trat als unbescholtene, politisch vollkommen unbelastete Kraft an die Spitze der Verwaltung. 
 * **Die Prokuristin:** Mit eisernem kaufmännischen Scharfsinn ordnete sie die Bücher neu, überwand die Krise der Währungsreform 1948 und stieg zur **alleinigen Geschäftsführerin und Prokuristin der Nebelung GmbH** auf. Sie leitete das Großunternehmen in den Boom-Jahrzehnten des Wiederaufbaus bis in die 1970er-Jahren hinein und sicherte das beträchtliche Vermögen dieses Zweiges.
 
 ---

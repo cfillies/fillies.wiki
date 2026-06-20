@@ -17,13 +17,13 @@ Diese Seite dokumentiert die Biografie und die ökonomische Bedeutung von Ernst 
 
 ### 1. Die unmittelbaren Kinder (Ältere Generation des 19. Jahrhunderts)
 Aus der Ehe von Ernst Christoph Obermeier auf dem Krugsitz gingen die unmittelbaren Kinder hervor, darunter:
-* **Friederike Karoline Wilhelmine Amalie Mellies:** Heiratete den Ziegelmeister *Heinrich Adolf Fillies*. Aus dieser Ehe ging am 22. Oktober 1902 der Sohn *Ernst-August Fillies* hervor.
+* **Friederike Karoline Wilhelmine Amalie Mellies:** Heiratete den Ziegelmeister *Heinrich Adolf Fillies*. Aus dieser Ehe ging am 22. Oktober 1902 der Sohn *Ernst Fillies* hervor.
 * **Ernst August Obermeier genannt Mellies (Der Hoferbe):** Er übernahm als rechtmäßiger Anerbe die Nachfolge auf dem herrschaftlichen Krugsitz Hörste Nr. 31.
 
 ### 2. Die Enkelkinder: Die Obermeier-Schwestern
 Aus der Ehe des Hoferben Ernst August stammte die im 20. Jahrhundert prägende Geschwisterreihe der fünf Obermeier-Schwestern. 
 
-1. *Martha Obermeier (21.12.1907 – 15.02.1944):* Heiratede ihren leiblichen Cousin 1. Grades Ernst-August Fillies (Mutter von Ernst-Otto Fillies).
+1. *Martha Obermeier (21.12.1907 – 15.02.1944):* Heiratede ihren leiblichen Cousin 1. Grades Ernst Fillies (Mutter von Ernst-Otto Fillies).
 3. *Wilma Obermeier (1913–2008):* Heiratede Hans Wiegmann (Die Bielefelder Malerin, Rohrteichstraße 56).
 4. *Frieda Obermeier:* Heiratede den Baumeister Bernhard Nebelung (Nebelung GmbH).
 5. *Erna Obermeier:* Emigrierte in den 1920er-Jahren dauerhaft nach Queens (New York City).
@@ -36,7 +36,7 @@ Aus der Ehe des Hoferben Ernst August stammte die im 20. Jahrhundert prägende G
 
 * **[S1] Landesarchiv NRW Abteilung Ostwestfalen-Lippe (Detmold):** Bestand **L 83 A** (Katasteramt Lippe, Hypotheken- und Anerbenakten der Gemeinde Hörste, Hausstätte Nr. 31). Dokumentiert den amtlichen Besitzwechsel des Kruges Mellies.
 * **[S2] Landesarchiv NRW (Detmold) / Justizakten Lage:** Bestand: **L 83 A** (Amtsgericht Lage, Pflegschafts- und Vormundschaftsakten Hörste Nr. 53). Dokumentiert die finanzielle Überbrückungshilfe durch die vermögende Obermeier-Nachfolgelinie nach dem verheerenden Brand des Fachwerk-Kottens im Jahr 1910.
-* **[S3] Das familiäre Grabmal / Grabstein-Inschriften:** Physisches Monumentaldokument der Familienökonomie. Sichert die exakten Lebensdaten der folgenden Generationsebene: Martha Fillies (21.12.1907 – 15.02.1944) und Ernst-August Fillies (22.10.1902 – 25.10.1961), wodurch das zeitliche Gefüge der aus den beiden Ehen resultierenden Halbcousinen-Verbindung unanfechtbar bewiesen ist.
+* **[S3] Das familiäre Grabmal / Grabstein-Inschriften:** Physisches Monumentaldokument der Familienökonomie. Sichert die exakten Lebensdaten der folgenden Generationsebene: Martha Fillies (21.12.1907 – 15.02.1944) und Ernst Fillies (22.10.1902 – 25.10.1961), wodurch das zeitliche Gefüge der aus den beiden Ehen resultierenden Halbcousinen-Verbindung unanfechtbar bewiesen ist.
 
 
 ## 🌾 Das agrarische Fundament: Vollmeier in Billinghausen
@@ -82,7 +82,7 @@ Durch den strategischen Zusammenschluss des Vollmeier-Besitzes aus Billinghausen
 ---
 ## 🗺️ Interne Querverweise
 * Zur älteren Tochter und dem Ziegelmeister-Zweig: [Friederike Karoline W. A. Mellies](Friederike-Mellies) und [Heinrich Adolf Fillies](Heinrich-Adolf-Fillies)
-* Zur Enkelgeneration und der Versicherungsleitung in Kassel: [Ernst-August Fillies](Ernst-August-Fillies)
+* Zur Enkelgeneration und der Versicherungsleitung in Kassel: [Ernst Fillies](Ernst-August-Fillies)
 * Zur Enkeltochter und späteren Schwiegertochter: [Martha Obermeier (Fillies)](Martha-Obermeier-Fillies)
 * Zur Parallel-Ehe der Tochter Caroline an der Waldstraße: [Friedrich "Fritz" Fillies](Friedrich-Fritz-Fillies)
 * Zur Zusammenführung des Ziegelmeistergeldes mit der Tochter Martha (1901): [Linie Fillies](Linie-Fillies)

@@ -7,7 +7,7 @@ Diese Seite dokumentiert die Biografie von Ernst-Otto Fillies. Sein Lebensweg ma
 ## 📜 Biografische Kerndaten
 
 * **Geburt:** 1938 in Kassel (Provinz Hessen-Nassau)
-* **Eltern:** Ernst-August Fillies (Bezirkschef der Winterthur-Versicherung, Gründer von Fillies & Co.) und Martha Obermeier (Vollmeier-Dynastie Billinghausen Nr. 1)
+* **Eltern:** Ernst Fillies (Bezirkschef der Winterthur-Versicherung, Gründer von Fillies & Co.) und Martha Obermeier (Vollmeier-Dynastie Billinghausen Nr. 1)
 * **Heirat:** 1960er-Jahre in Bielefeld
 * **Ehepartnerin:** Heide Schultze (*1940er-Jahre, Fluchtkind aus Königsberg-Tannenwalde)
 * **Kinder:** Die heutige Geschwisterreihe:
@@ -44,7 +44,7 @@ Als Ausgleich zum stressigen westfälischen Geschäftsalltag suchte Ernst-Otto F
 ---
 
 ## 🗺️ Interne Querverweise
-* Zur kaufmännischen Generation des Vaters in Kassel: [Ernst-August Fillies](Ernst-August-Fillies)
+* Zur kaufmännischen Generation des Vaters in Kassel: [Ernst Fillies](Ernst-August-Fillies)
 * Zur mütterlichen Herkunft der Ehefrau Heide Schultze: [Zweig Schultze](Zweig-Schultze)
 * Zur detaillierten Topografie und Geschichte des Ferienhauses: [Das Ostsee-Refugium: Boltoft 7](Boltoft-Sterup)
 * Zur Fortführung durch die Söhne Jan, Claas und den Neffen Nils: [Nachfolgende Generation](Nachfolgende-Generation)

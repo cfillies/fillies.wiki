@@ -9,7 +9,7 @@ Diese Seite dokumentiert die historisch bewiesenen Lebensdaten von Martha Oberme
 * **Geburt:** 21. Dezember 1907 in Lippe / Westfalen
 * **Eltern:** Zweig Ernst Christoph Obermeier (Vollmeier Billinghausen Nr. 1 / Krug Mellies)
 * **Tod:** 15. Februar 1944 in Schlesien (während eines Heilstättenaufenthalts)
-* **Ehepartner:** Ernst-August Fillies (1902–1961)
+* **Ehepartner:** Ernst Fillies (1902–1961)
 * **Kinder:** Ernst-Otto Fillies (*1938 in Kassel), Barabara Fillies
 
 ![alt](images/martha.jpg)
@@ -50,7 +50,7 @@ Der familiäre Übergang: Um die beiden kleinen Halbwaisen Ernst-Otto und Barbar
 🗂️ Archiv-Notiz: Fillies, geb. Obermeier, Martha
 
 Lebensdaten: 1907 (Ostwestfalen) – Februar 1944 (Görbersdorf/Schlesien)
-Ehepartner: Ernst-August Fillies († 25.10.1961)
+Ehepartner: Ernst Fillies († 25.10.1961)
 Kinder: Ernst-Otto (* 1938; † 2003), Barbara
 
 Schlüsseldokumente im Album: Babyfoto (1938), Spaziergangsfoto Bielefeld (ca. 1932), Sanatoriums-Foto Görbersdorf (ca. 1942).Verknüpfte Amtsakte: Gründungsakte KG Kassel HRA 4769 (vom 01.10.1941, einsehbar im Staatsarchiv Marburg).
@@ -60,5 +60,5 @@ Schlüsseldokumente im Album: Babyfoto (1938), Spaziergangsfoto Bielefeld (ca. 1
 * **Faktum:** Lebensdaten dokumentiert durch den unbestechlichen, meißelreinen Steinbefehl: *21.12.1907 – 15.02.1944*, Todesursache: Lungentuberkulose (TBC).
 
 ## 🗺️ Interne Querverweise
-* Zum Lebenslauf des überlebenden Ehemanns und Agenturgründers: [Ernst-August Fillies](Ernst-August-Fillies)
+* Zum Lebenslauf des überlebenden Ehemanns und Agenturgründers: [Ernst Fillies](Ernst-August-Fillies)
 * Zum Lebenslauf des Sohnes: [Ernst-Otto Fillies](Ernst-Otto-Fillies)

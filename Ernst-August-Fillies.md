@@ -1,12 +1,12 @@
-# Ernst-August Fillies: Die kaufmännische Weichenstellung
+# Ernst Fillies: Die kaufmännische Weichenstellung
 
-Diese Seite dokumentiert die Biografie von Ernst-August Fillies. Sein Lebensweg markiert den endgültigen Bruch mit der ländlichen Handwerkstradition des Lipperlandes und legte über die Leitung der Winterthur-Geschäftsstelle in Kassel das Fundament für das spätere Bielefelder Versicherungswesen.
+Diese Seite dokumentiert die Biografie von Ernst Fillies. Sein Lebensweg markiert den endgültigen Bruch mit der ländlichen Handwerkstradition des Lipperlandes und legte über die Leitung der Winterthur-Geschäftsstelle in Kassel das Fundament für das spätere Bielefelder Versicherungswesen.
 
 ---
 
-# Ernst-August Fillies: Die kaufmännische Weichenstellung
+# Ernst Fillies: Die kaufmännische Weichenstellung
 
-Diese Seite dokumentiert die biografischen Meilensteine von Ernst-August Fillies. Sein Lebensweg bricht mit der handwerklichen lippischen Ziegelmeister-Tradition und begründet den Einstieg der Familie in das moderne Versicherungswesen.
+Diese Seite dokumentiert die biografischen Meilensteine von Ernst Fillies. Sein Lebensweg bricht mit der handwerklichen lippischen Ziegelmeister-Tradition und begründet den Einstieg der Familie in das moderne Versicherungswesen.
 
 ---
 
@@ -25,7 +25,7 @@ Diese Seite dokumentiert die biografischen Meilensteine von Ernst-August Fillies
 
 ## 🏢 Die kaufmännische Karriere: Kassel und die Winterthur
 
-Ernst-August Fillies verließ das Lipperland, absolvierte eine kaufmännische Ausbildung im Versicherungswesen und verlagerte den Lebensmittelpunkt in die kurhessische Metropole **Kassel**.
+Ernst Fillies verließ das Lipperland, absolvierte eine kaufmännische Ausbildung im Versicherungswesen und verlagerte den Lebensmittelpunkt in die kurhessische Metropole **Kassel**.
 
 * **Die Bezirksleitung:** Er übernahm die Position des angestellten Bezirkschefs der Schweizer *Winterthur-Versicherungs-Gesellschaft*. Seine Geschäftsräume befanden sich in der *Kölnischen Straße 3*.
 * **Das Kasseler Zuhause:** Die Familie bewohnte ein großzügiges Wohnhaus im unversehrten Stadtteil Vorderer Westen im *Heideweg 4*. An dieser Adresse wurde 1938 der Sohn Ernst-Otto geboren.
@@ -61,7 +61,7 @@ Durch das im industriellen Großbetrieb erwirtschaftete Bargeld seines Vaters, d
 
 ## 🏢 Die Kasseler Epoche: Bezirkschef der Winterthur-Versicherung
 
-In der Zwischenkriegszeit verließ Ernst-August Fillies das Lipperland und verlagerte seinen Lebensmittelpunkt in die hessische Regierungsmetropole **Kassel**, um in der aufstrebenden Dienstleistungsbranche Fuß zu fassen.
+In der Zwischenkriegszeit verließ Ernst Fillies das Lipperland und verlagerte seinen Lebensmittelpunkt in die hessische Regierungsmetropole **Kassel**, um in der aufstrebenden Dienstleistungsbranche Fuß zu fassen.
 
 * **Die Führungsposition:** Er stieg zum angestellten Bezirkschef der renommierten Schweizer **Winterthur-Versicherung** auf. Er leitete die wichtige regionale Geschäftsstelle, die für die gesamte Schadensregulierung und den Vertrieb im Raum Kurhessen zuständig war.
 * **Das Büro:** Die offiziellen Geschäftsräume befanden sich im Zentrum Kassels in der *Kölnische Straße 3*.
@@ -71,13 +71,13 @@ In der Zwischenkriegszeit verließ Ernst-August Fillies das Lipperland und verla
 * **Quelle:** *Kasseler Adressbuch, Ausgabe 1938*, Teil I (Einwohner nach Namen) und Teil IV (Geschäftsanzeiger). Digitale Bestände verwahrt in der *[Orka-Datenbank der Universitätsbibliothek Kassel](https://orka.bibliothek.uni-kassel.de/viewer/image/1382947338432_1938/230/LOG_0062/).
 <img width="298" height="179" alt="kassel" src="https://github.com/user-attachments/assets/65e3ec2a-2edc-4e60-af74-c6e58873ab60" />
 
-* **Faktum:** Amtlicher Nachweis von Ernst-August Fillies als Bezirksleiter der Winterthur-Versicherungs-Gesellschaft, wohnhaft im Heideweg 4, mit den Geschäftsräumen in der Kölnischen Straße 3. 
+* **Faktum:** Amtlicher Nachweis von Ernst Fillies als Bezirksleiter der Winterthur-Versicherungs-Gesellschaft, wohnhaft im Heideweg 4, mit den Geschäftsräumen in der Kölnischen Straße 3. 
 
 ---
 
 ## ⚖️ Die Kriegsjahre (1939–1945)
 
-Während des Zweiten Weltkriegs blieb Ernst-August Fillies von einem direkten Fronteinsatz an den umkämpften Abschnitten der Ost- oder Westfront verschont.
+Während des Zweiten Weltkriegs blieb Ernst Fillies von einem direkten Fronteinsatz an den umkämpften Abschnitten der Ost- oder Westfront verschont.
 
 * **Die UK-Stellung:** Aufgrund seines fortgeschrittenen Alters und seiner Funktion in einem für die Infrastruktur der Zivilbevölkerung wichtigen Sektor (Regulierung von kriegsbedingten Brand- und Haftpflichtschäden der Winterthur) besaß er eine sogenannte **UK-Stellung** (unabkömmlich). Er verblieb bis zum Zusammenbruch 1945 im Dienst in Kassel.
 
