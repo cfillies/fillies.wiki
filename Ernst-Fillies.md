@@ -4,15 +4,6 @@ Diese Seite dokumentiert die Biografie von Friedrich Adolf Ernst Fillies. Sein L
 
 ---
 
-<<<<<<<< HEAD:Ernst.md
-# Ernst Fillies: Die kaufmännische Weichenstellung
-
-Diese Seite dokumentiert die biografischen Meilensteine von Ernst Fillies. Sein Lebensweg bricht mit der handwerklichen lippischen Ziegelmeister-Tradition und begründet den Einstieg der Familie in das moderne Versicherungswesen.
-
----
-
-========
->>>>>>>> a9c100427a6f487af7870c0187d94b430fbf2936:Ernst-Fillies.md
 ![alt](images/ernst.jpg)
 
 ## 📜 Biografische Kerndaten

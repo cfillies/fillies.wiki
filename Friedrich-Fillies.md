@@ -1,6 +1,6 @@
 # Friedrich ("Fritz") Fillies: Das Branderbe an der Waldstraße
 
-Diese Seite dokumentiert die Biografie von Friedrich „Fritz“ Fillies. Sein Lebensweg bildet die dramatische Zäsur der lippischen landwirtschaftlichen Stammlinie im frühen 20. Jahrhundert. Als jüngster Sohn übernahm er den geschichtsträchtigen Stammhof Hörste Nr. 53, dessen vollständige Zerstörung im Jahr 1910 eine tiefe generationenübergreifende Zäsur für die Familie bedeutete.
+Diese Seite dokumentiert die Biografie von Friedrich „Fritz“ Fillies. Sein Lebensweg bildet die dramatische Zäsur der lippischen landwirtschaftlichen Stammlinie im frühen 20. Jahrhundert. Als jüngster Sohn übernahm er den geschichtsträchtigen Stammhof Hörste Nr. 53, dessen Zerstörung im Jahr 1910 eine tiefe generationenübergreifende Zäsur für die Familie bedeutete.
 
 ---
 
