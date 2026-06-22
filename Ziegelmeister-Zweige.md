@@ -12,6 +12,10 @@ Durch das unerbittliche lippische *Minoratsrecht* (Jüngstenrecht) wurden älter
 
 ## 🏭 1. Der Ruhrgebiets-Zweig (Bochum)
 
+https://www.lippe-haeuser-wiki.de/wiki/Hiddentruper_Stra%C3%9Fe_15_(H%C3%B6rste)
+
+Gottlieb August Fillies *(1864) war ein Sohn von Fritz Fillies und
+
 Zu einem Gottlieb Fillies aus Ehrentrup kann keine Verbindung nachgewiesen werden, aber es ist trotzdem eine interessante Quelle: [Auf den Spuren der Ziegelbäcker in Grumme, Vöde und Bochum, Stadt und Land ](https://www.kortumgesellschaft.de/tl-files/kortumgesellschaft/content/download-ocr/zeitpunkte/Zeitpunkte-26-2011OCR.pdf)
 
 ---

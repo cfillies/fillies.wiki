@@ -5,9 +5,9 @@ Diese Seite dokumentiert die mitteleuropäische Flucht- und Vertriebenenbiografi
 ## 📜 Historische Fakten
 
 ### Die 1920er-Jahre: Die Düsseldorfer Wirtschafts-Promotion und Heirat
-* **Dr. Fritz Schultze:** Absolvierte seine akademische Ausbildung in den Staatswissenschaften und erlangte seinen Doktortitel (Dr. rer. pol.) in **Düsseldorf**. Seine volkswirtschaftliche Promotionsschrift analysierte vorausschauend die ökonomischen Strukturen und die zukünftige Entwicklung der **deutschen Ölindustrie**. 
+* **Dr. Fritz Erich Schultze:** Absolvierte seine akademische Ausbildung in den Staatswissenschaften und erlangte seinen Doktortitel (Dr. rer. pol.) in **Düsseldorf**. Seine volkswirtschaftliche Promotionsschrift analysierte vorausschauend die ökonomischen Strukturen und die zukünftige Entwicklung der **deutschen Ölindustrie**. 
 
-* **Lilli Schultze (geborene Köhler):** Stammte aus der nordhessischen Linie Köhler (Ober-Ense bei Korbach). Sie lebte und arbeitete im rheinischen Raum, wo sie Fritz Schultze während dessen Promotionsphase kennenlernte. Die Eheschließung des Paares fand ebenfalls im Raum Düsseldorf statt.
+* **Lilli Karola Schultze (geborene Köhler):** Stammte aus der nordhessischen Linie Köhler (Ober-Ense bei Korbach). Sie lebte und arbeitete im rheinischen Raum, wo sie Fritz Schultze während dessen Promotionsphase kennenlernte. Die Eheschließung des Paares fand ebenfalls im Raum Düsseldorf statt.
 * **Der unheilbare Düsseldorfer Familienbruch:** Fritz Schultzes aktiver Eintritt in die NSDAP und sein darauffolgender beruflicher Wechsel in den Osten nach Königsberg führten zum unheilbaren moralischen Bruch mit den vor Ort verbleibenden, bürgerlich-antifaschistischen Geschwistern seiner Ehefrau Lilli im Düsseldorfer Kernraum. Die rheinische Verwandtschaft lehnte Fritz und seine Ideologie zeitlebens radikal ab.
 
 * **Die Namensänderung:** Lange vor Einführung des Internets beantragte er aus Prestigegründen zur Abgrenzung vom allgemeinen Namen die offizielle Namensänderung von *Schulze* zu *Schultze* mit einem zusätzlichen "**t**".

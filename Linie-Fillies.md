@@ -8,6 +8,9 @@ Diese Seite dokumentiert den nachweisbaren Werdegang der väterlichen Stammlinie
 * **Quelle:** *Salbücher der Grafschaft Lippe (Amt Lage)*, ediert von Herbert Stöwer und Fritz Verdenhalven, **Registernummer 1033**.
 * **Faktum:** **[Herman Fillius](Herman-Fillius)** ist als freier Mann und Kötter (*"Herman Fillius ist frey"*) am Waldrand im Amt Lage steuerlich fixiert. Er leistet Abgaben direkt an die gräfliche Rentkammer im Schloss zu Detmold und ist zu lediglich 3 Tagen Handfrondienst pro Jahr verpflichtet.
 
+Diese Stätte war historisch ein sogenannter Binnenkötter, der in Erbpacht an den großen Haupthof Meier zu Stapelage gebunden war.
+
+
 ### Ab 1704: Die Stapelager Kirchenbuch-Ära
 * **Quelle:** *Kirchenbücher des reformierten Kirchspiels Stapelage* (Band 1).
 * **Faktum:** Erster lückenloser Stammvater ist **[Joannes Henricus Fillius](Joannes-Henricus-Fillies)** (Johann Heinrich). Die nachfolgenden Generationen leben über 150 Jahre als bodenständige, rein landwirtschaftliche Erbkötter auf der Hausstätte **Hörste Nr. 53** (heute Waldstraße 23).
@@ -22,6 +25,7 @@ Diese Seite dokumentiert den nachweisbaren Werdegang der väterlichen Stammlinie
 * *Richtigstellung:* Er war technischer Leiter, kein "Ziegeleibesitzer".
 
 ![alt](images/hoerste58.jpg)
+
 
 ---
 
