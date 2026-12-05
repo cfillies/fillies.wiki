@@ -17,11 +17,14 @@ Diese Seite dokumentiert die Biografie und die ökonomische Bedeutung von Ernst 
 
 ### 1. Die unmittelbaren Kinder (Ältere Generation des 19. Jahrhunderts)
 Aus der Ehe von Ernst Christoph Obermeier auf dem Krugsitz gingen die unmittelbaren Kinder hervor, darunter:
-* **Friederike Karoline Wilhelmine Amalie Mellies:** Heiratete den Ziegelmeister *Heinrich Adolf Fillies*. Aus dieser Ehe ging am 22. Oktober 1902 der Sohn *Ernst Fillies* hervor.
+// Scheint falsch zu sein **Friederike Karoline Wilhelmine Amalie Mellies:** 
+Heiratete den Ziegelmeister *Heinrich Adolf Fillies*. Aus dieser Ehe ging am 22. Oktober 1902 der Sohn *Ernst Fillies* hervor.
 * **Ernst August Obermeier genannt Mellies (Der Hoferbe):** Er übernahm als rechtmäßiger Anerbe die Nachfolge auf dem herrschaftlichen Krugsitz Hörste Nr. 31.
 
 ### 2. Die Enkelkinder: Die Obermeier-Schwestern
-Aus der Ehe des Hoferben Ernst August stammte die im 20. Jahrhundert prägende Geschwisterreihe der fünf Obermeier-Schwestern. 
+Aus der Ehe des Hoferben Ernst August stammte die im 20. Jahrhundert prägende Geschwisterreihe der fünf Obermeier-Schwestern.
+
+(laut Elisabeth ware die Mutter der Obermeier Schwester Elise Fillies ("deFillies") und Wilma eine uneheliche Tocher 
 
 1. *Martha Obermeier (21.12.1907 – 15.02.1944):* Heiratede ihren leiblichen Cousin 1. Grades Ernst Fillies (Mutter von Ernst-Otto Fillies).
 3. *Wilma Obermeier (1913–2008):* Heiratede Hans Wiegmann (Die Bielefelder Malerin, Rohrteichstraße 56).
